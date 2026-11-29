@@ -1,17 +1,24 @@
 {
- "generated": "2026-11-29T06:23:34+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/46233259333",
- "scanned": 34712,
+ "generated": "2026-11-29T06:43:35+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/46234761591",
+ "scanned": 34695,
  "boards": 336,
- "errors": [],
+ "errors": [
+  {
+   "company": "Dell Technologies",
+   "board": "oracle",
+   "error": "failed after 3 tries: The read operation timed out",
+   "kept": 1
+  }
+ ],
  "dropped": {
   "non-ME discipline": 1190,
   "no mechanical signal": 350,
   "software / data / AI role": 1123,
   "not a student req": 27063,
-  "outside the US": 1499,
-  "master's/PhD only": 800,
-  "no Summer/Fall 2027": 778,
+  "outside the US": 1492,
+  "master's/PhD only": 796,
+  "no Summer/Fall 2027": 773,
   "off-target season in title": 439,
   "degree-level blocker": 4
  },
@@ -61235,7 +61242,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:hitachi:R0144978",
