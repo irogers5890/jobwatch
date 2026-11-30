@@ -1,18 +1,31 @@
 {
- "generated": "2026-11-30T14:46:29+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/46442679210",
- "scanned": 34634,
+ "generated": "2026-11-30T15:06:33+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/46446431541",
+ "scanned": 34440,
  "boards": 337,
- "errors": [],
+ "errors": [
+  {
+   "company": "Entegris",
+   "board": "workday",
+   "error": "failed after 3 tries: The read operation timed out",
+   "kept": 44
+  },
+  {
+   "company": "Qualcomm",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 10
+  }
+ ],
  "dropped": {
-  "non-ME discipline": 1184,
-  "no mechanical signal": 337,
-  "software / data / AI role": 1117,
-  "not a student req": 27050,
-  "outside the US": 1492,
-  "master's/PhD only": 790,
-  "no Summer/Fall 2027": 766,
-  "off-target season in title": 436,
+  "non-ME discipline": 1157,
+  "no mechanical signal": 324,
+  "software / data / AI role": 1077,
+  "not a student req": 27049,
+  "outside the US": 1472,
+  "master's/PhD only": 780,
+  "no Summer/Fall 2027": 757,
+  "off-target season in title": 417,
   "degree-level blocker": 4
  },
  "jobs": [
@@ -2660,7 +2673,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T14:51:04+00:00"
+   "first_seen": "2026-11-12T14:51:04+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54828",
@@ -3101,7 +3115,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-8671",
@@ -4483,7 +4498,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-10T18:20:49+00:00"
+   "first_seen": "2026-11-10T18:20:49+00:00",
+   "stale": true
   },
   {
    "id": "pp:impulsespace:569338",
@@ -8499,7 +8515,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T14:51:04+00:00"
+   "first_seen": "2026-11-12T14:51:04+00:00",
+   "stale": true
   },
   {
    "id": "ab:Etched:f05e3218-5ec7-41d1-bc99-bb7014422229",
@@ -11498,7 +11515,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54666",
@@ -12761,7 +12779,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-10T17:00:40+00:00"
+   "first_seen": "2026-11-10T17:00:40+00:00",
+   "stale": true
   },
   {
    "id": "ab:fab2:96e96a9c-8419-4a67-ba4a-4b28e87b3f16",
@@ -15879,7 +15898,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:10680",
@@ -17272,7 +17292,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T21:49:22+00:00"
+   "first_seen": "2026-11-12T21:49:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:geaerospace:R5042754",
@@ -17626,7 +17647,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7987208003",
@@ -18157,7 +18179,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T15:03:05+00:00"
+   "first_seen": "2026-11-20T15:03:05+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -18220,7 +18243,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "wd:ttc:JR17392",
@@ -18621,7 +18645,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-13T14:42:02+00:00"
+   "first_seen": "2026-11-13T14:42:02+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-14426",
@@ -18684,7 +18709,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:formlabs:8201420",
@@ -19675,7 +19701,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-10T17:20:46+00:00"
+   "first_seen": "2026-11-10T17:20:46+00:00",
+   "stale": true
   },
   {
    "id": "wd:flowserve:R-21743",
@@ -21028,7 +21055,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -22046,7 +22074,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-10T17:20:46+00:00"
+   "first_seen": "2026-11-10T17:20:46+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15874",
@@ -22097,7 +22126,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-10T16:20:38+00:00"
+   "first_seen": "2026-11-10T16:20:38+00:00",
+   "stale": true
   },
   {
    "id": "wd:haier:REQ-27421",
@@ -23055,7 +23085,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T16:50:41+00:00"
+   "first_seen": "2026-11-19T16:50:41+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-14485",
@@ -23110,7 +23141,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-16T18:36:25+00:00"
+   "first_seen": "2026-11-16T18:36:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:flowserve:R-21449",
@@ -25293,7 +25325,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01889105",
@@ -25948,7 +25981,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:iadugs:1799",
@@ -27912,7 +27946,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01869961",
@@ -30365,7 +30400,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15873",
@@ -30412,7 +30448,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "ab:Etched:494546ec-de37-46a2-b450-692c23b7b0c8",
@@ -30684,6 +30721,53 @@
     ]
    },
    "first_seen": "2026-11-20T16:43:15+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:20258",
+   "title": "Flight Test Instrumentation Engineer - Intern",
+   "location": "Fort Worth, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477403428",
+   "posted": "2026-11-18",
+   "body": "Standard Job Description By bringing together people that use their passion for purposeful innovation, at Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide diverse career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. At Lockheed Martin, we place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Your Mission is Ours. Lockheed Martin Aeronautics is seeking a Summer 2027 Intern Aeronautical Engineer. In this role, you will create flight test instrumentation designs, be responsible for releasing engineering drawings, create work instructions and support the modification of aircraft for developmental flight test. The successful candidate will have experience and/or knowledge of aerodynamics, aircraft HW/SW systems and engineering drawings. Must be a US Citizen. This position will require a government security clearance. This position is located at a facility that requires special access. Basic Qualifications - Pursuing a Bachelor's degree in Aerospace, Mechanical, Electrical Engineering or related degree. - Able to read and interpret engineering drawings - Knowledgeable of fighter aircraft - Must be a US Citizen. This position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Familiar with F-16 or F-22 aircraft technical data, maintenance practices, flight operations, and weapons - Familiar with sensor technology utilized in the test of aircraft structures (loads and vibration) and vehicle subsystems (environmental control systems, flight controls, propulsion, and aerodynamics). - Strong communication and people skills with the ability to work in a diverse engineering and technician team environment. - Knowledge of flight test instrumentation Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "ok",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 33,
+    "base": 30,
+    "fit": 21,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 12.6,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-18T18:52:36+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:26398",
@@ -31495,6 +31579,53 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "ef:eaton.com:76908",
+   "title": "Manufacturing Engineer Intern - Mechanical",
+   "location": "Davenport, IA, US",
+   "url": "https://eaton.eightfold.ai/careers/job/687240043647",
+   "posted": "2026-11-30",
+   "body": "Eaton\u2019s AER MSD Mission System Division division is currently seeking a Manufacturing Engineer Intern - Mechanical. The hourly rate for this position is $20.77 - $25.96 per hour. Please note the salary information shown above is a general guideline only. Salaries are based upon candidate skills, experience, and qualifications, as well as market and business considerations. What you\u2019ll do: Key Responsibilities: \u2022 Work on integrated product teams to improve manufacturing processes and procedures \u2022 Participate in capacity improvement, cost-out and/or lean manufacturing projects, analyzing proposed improvements and implementing change \u2022 Update work instructions and procedures to improve the manufacturing process Qualifications: Basic Qualifications: Must be actively enrolled in a bachelor's degree program in engineering or another STEM field at an accredited institution Must be legally authorized to work in the United States without company sponsorship now or in the future Minimum cumulative GPA of 3.0 or higher (please don't round) This position requires use of information or access to hardware which is subject to Export Administration Regulations (EAR) and International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR/EAR or have the ability to be authorized under licenses from Department of State and Department of Commerce. ITAR defines a U.S. person as a U.S. Citizen, U.S. Permanent Resident (i.e. 'Green Card Holder'), Political Asylee, or Refugee Preferred Qualifications: \u2022 Junior/Senior standing towards Bachelor\u2019s Degree in ABET accredited \u2022 Industrial, Manufacturing, or Mechanical Engineering program \u2022 Prior related internship or work experience \u2022 Hands on experience with aircraft or aircraft systems All positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related competencies, and all candidates\u2019 privacy rights and data security will be protected in accordance with applicable laws. We are committed to ensuring equal employment opportunities for all job applicants and employees. Employment decisions are based upon job-related reasons regardless of an applicant's race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, marital status, genetic information, protected veteran status, or any other status protected by law. Eaton believes in second chance employment. Qualified applicants with arrest or conviction history will be considered regardless of their arrest or conviction history, consistent with the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act and other local laws. You do not need to disclose your conviction history or participate in a background check until a conditional job offer is made to you. After making a conditional offer and running a background check, if Eaton is concerned about conviction that is directly related to the job, you will be given the chance to explain the circumstances surrounding the conviction, provide mitigating evidence, or challenge the accuracy of the background report. To request disability-related reasonable accommodation to assist you in your job search, application, or interview process, please call us at 1-800-836-6345 to discuss your specific need. Only accommodation requests will be accepted by this phone number.",
+   "season": "unstated",
+   "company": "Eaton",
+   "src": "Eaton",
+   "score": {
+    "total": 32,
+    "base": 20,
+    "fit": 12,
+    "loc": 0,
+    "traj": 12,
+    "pay": -4,
+    "rate": [
+     20.77,
+     25.96
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: mechanical",
+      12
+     ],
+     [
+      "title: manufacturing",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $23/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-30T15:06:33+00:00"
+  },
+  {
    "id": "wd:entegris:REQ-15867",
    "title": "Quality Engineering Intern",
    "location": "Colorado Springs, CO, United States of America",
@@ -31547,7 +31678,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T17:48:54+00:00"
+   "first_seen": "2026-11-12T17:48:54+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-14460",
@@ -31594,7 +31726,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-14480",
@@ -31653,7 +31786,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:gevernova:R5058568",
@@ -33180,7 +33314,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:generalmatter:5473803008",
@@ -34780,7 +34915,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15862",
@@ -34823,7 +34959,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:gevernova:R5056820",
@@ -35502,7 +35639,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01886102",
@@ -36542,7 +36680,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T17:08:47+00:00"
+   "first_seen": "2026-11-12T17:08:47+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15857",
@@ -36585,7 +36724,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:formlabs:8212703",
@@ -37574,7 +37714,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "ab:Etched:05d67dff-a7a4-4ece-a809-3200d95e7440",
@@ -39890,49 +40031,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "sf:corningjobs.corning.com:1425735900",
-   "title": "Quality Engineering Intern - Summer 2027",
-   "location": "",
-   "url": "https://corningjobs.corning.com/job/Harrodsburg-Quality-Engineering-Intern-Summer-2027-KY-40330/1425735900/",
-   "posted": "",
-   "body": "",
-   "season": "ok",
-   "company": "Corning",
-   "src": "Corning",
-   "score": {
-    "total": 27,
-    "base": 27,
-    "fit": 7,
-    "loc": 0,
-    "traj": 12,
-    "pay": 8,
-    "rate": [
-     40.88,
-     79.62
-    ],
-    "rate_src": "company",
-    "fresh": 0,
-    "age": 31.9,
-    "age_basis": "found",
-    "tier": "B",
-    "why": [
-     [
-      "est. pay $60/hr",
-      8
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "title: quality",
-      3
-     ]
-    ]
-   },
-   "first_seen": "2026-10-29T17:35:30+00:00"
-  },
-  {
    "id": "sf:corningjobs.corning.com:1446924700",
    "title": "Controls Engineering Intern - Summer 2027",
    "location": "",
@@ -40138,7 +40236,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-16T22:47:12+00:00"
+   "first_seen": "2026-11-16T22:47:12+00:00",
+   "stale": true
   },
   {
    "id": "wd:graco:R0023613",
@@ -40467,19 +40566,19 @@
    "first_seen": "2026-11-24T22:47:00+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:27769",
-   "title": "Systems Engineering Intern",
+   "id": "ef:lockheedmartin.com:26620",
+   "title": "College Student - Technical - Summer Intern",
    "location": "Huntsville, AL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478129976",
-   "posted": "2026-11-24",
-   "body": "Standard Job Description Lockheed Martin Rotary and Mission Systems (RMS) is looking for an energetic Systems Engineering Intern pursuing Systems Engineering, Aerospace Engineering, Computer Engineering, Physics or related degree. The selected candidate will be learning and working with System and Software Engineers supporting the C2BMC program for the Missile Defense Agency Responsibilities include: \u2022 Plan, conduct, and coordinate systems engineering activities \u2022 Develop systems engineering products alongside of experienced engineering staff, chiefly: system requirements, system use cases, and systems architecture \u2022 Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Basic Qualifications \u2022 Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. \u2022 College course exposure to Physics and Systems Engineering concepts and skills \u2022 Must possess good problem solving skills \u2022 Highly Motivated; able to perform team tasks with low direct supervision while utilizing virtual collaboration tools to interact with team \u2022 Pursuing Bachelor's degree in Systems Engineering, Aerospace Engineering, Computer Engineering, Physics or related degree. Desired Skills \u2022 Desire to work in a team environment \u2022 Exposure to requirements definition, system modeling, interface design, and use cases \u2022 Prior experience performing systems engineering for DoD information systems \u2022 Formal systems engineering education Additionally, coding experience with Python, Matlab or C # is a plus. Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477971863",
+   "posted": "2026-11-20",
+   "body": "Standard Job Description Join the team that creates Wire Harness and Cable Design for space applications! The team supports multiple lines of business at Lockheed Martin which means you could be designing packaging systems for the next mission to Mars or the next generation of GPS satellites. Alongside a wide-ranging multidisciplinary team, you will design wire harness and cable assembly and installation drawings. As an Electromechanical Engineering Intern , you will be responsible for the wire harness/cable logical schematic design and the 3D physical routing design. Our engineers begin developing the wiring designs from the research, conceptual, and layout phase then end with supporting assembly, installation, and some aftermarket sustainment. The successful candidate will have knowledge of modern CAD tools. The Electromechanical Engineering Intern will support engineers who collate with subsystem, survivability, environmental, and other specialty engineers to develop unique cables for various space products. Our Electromechanical engineers work in a hybrid, geographically dispersed, interactive environment. We partner with industry leading suppliers to develop new components and technologies across the wire, connector, and wiring accessories product lines. We support our product designs at fabrication in various harness shops and we support at installation across various spacecraft assembly sites. Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications \u2022 Currently enrolled in a Bachelors degree program in engineering or other science major in a related discipline at an accredited college \u2022 US Citizenship , as this position requires the ability to obtain and maintain a DoD Secret clearance . Desired Skills \u2022 Manufacturing design experience \u2022 CAD, CREO, or ZUKEN experience Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
    "company": "Lockheed Martin",
    "src": "Lockheed Martin",
    "score": {
     "total": 27,
-    "base": 21,
-    "fit": 12,
+    "base": 24,
+    "fit": 15,
     "loc": 0,
     "traj": 13,
     "pay": -4,
@@ -40488,26 +40587,26 @@
      28.15
     ],
     "rate_src": "stated",
-    "fresh": 6,
-    "age": 6.6,
+    "fresh": 3,
+    "age": 10.6,
     "age_basis": "posted",
-    "tier": "B",
+    "tier": "C",
     "why": [
      [
-      "title: systems",
-      5
+      "body: electromechanical",
+      6
      ],
      [
-      "title: engineering intern",
-      4
+      "body: product design",
+      6
      ],
      [
-      "body: python",
-      4
+      "body: drawings",
+      3
      ],
      [
-      "body: matlab",
-      2
+      "body: creo",
+      3
      ],
      [
       "season not stated",
@@ -40519,7 +40618,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-24T17:09:56+00:00"
+   "first_seen": "2026-11-20T08:05:08+00:00"
   },
   {
    "id": "wd:oshkoshcorporation:R52308",
@@ -40722,12 +40821,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "gh:rocketlab:7990272003",
+   "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
-   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Chantilly, Virginia, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
+   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Tuscon, Arizona, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
    "season": "ok",
    "company": "Rocket Lab",
    "src": "Rocket Lab",
@@ -40781,12 +40880,12 @@
    "first_seen": "2026-10-13T02:04:57+00:00"
   },
   {
-   "id": "gh:rocketlab:7990270003",
+   "id": "gh:rocketlab:7990272003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
-   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Tuscon, Arizona, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
+   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Chantilly, Virginia, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
    "season": "ok",
    "company": "Rocket Lab",
    "src": "Rocket Lab",
@@ -42631,7 +42730,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T14:51:04+00:00"
+   "first_seen": "2026-11-12T14:51:04+00:00",
+   "stale": true
   },
   {
    "id": "wd:gevernova:R5059107",
@@ -42922,6 +43022,61 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:26065",
+   "title": "Manufacturing Engineering Intern",
+   "location": "Courtland, AL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477909840",
+   "posted": "2026-11-16",
+   "body": "Standard Job Description Space is a critical domain, connecting our technologies, our security and our humanity. While others view space as a destination, we see it as a realm of possibilities, where we can do more \u2014 we can innovate, invest, inspire and integrate our capabilities to transform the future. At Lockheed Martin Space, we aim to harness the full potential of space to cultivate innovation, reduce costs, and push the boundaries of what technology can achieve. We\u2019re creating future-ready solutions, focusing on resiliency and urgency through our 21st Century Security\u00ae vision. We\u2019re erasing boundaries and forming partnerships across industries and around the world. We\u2019re advancing spacecraft and the workforce to fuel the next generation. And we\u2019re reimagining how space can connect us, ensuring security and prosperity. Join us in shaping a new era in space and find a career that's built for you. The Lockheed Martin Next Generation Interceptor (NGI) team is seeking a Production Operations Manufacturing (Mechanical or Aerospace) Engineering Intern to be part of a team developing missile defense technology that could forever change our ability to deter and respond to adversity. As a Production Operations Manufacturing Engineering Intern on NGI you will: Perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Perform assignments in accordance with the need of the Manufacturing Engineering manager on tasks that contribute to things such as: manufacturing work instructions, manufacturing processes, tooling, producibility, etc. Typically considered a Sophomore. Basic Qualifications \u2022 Pursing a Bachelor's Degree in Mechanical Engineering, Aerospace Engineering, Manufacturing Engineering, Industrial Engineering, or similar degrees \u2022 Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access \u2022 Possess a strong attention to detail Desired Skills \u2022 Demonstrated work ethic through previous work experience (related and/or non-related) \u2022 Course work in classes such as CAD, Engineering drawings, calculus, and other similar coursework \u2022 Strong analytical and problem solving skills \u2022 Strong organizational skills Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 25,
+    "base": 22,
+    "fit": 13,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 14.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: manufacturing",
+      3
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T19:50:35+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:26076",
@@ -43884,6 +44039,53 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "ef:eaton.com:76899",
+   "title": "Quality Chain Intern",
+   "location": "Davenport, IA, US",
+   "url": "https://eaton.eightfold.ai/careers/job/687240042962",
+   "posted": "2026-11-30",
+   "body": "The hourly rate for this position is $20.77 - $25.96 per hour. Please note the salary information shown above is a general guideline only. Salaries are based upon candidate skills, experience, and qualifications, as well as market and business considerations. What you\u2019ll do: Mission Systems Division in Davenport, Iowa is seeking a Supply Chain \u2013 Intern to work for a dynamic team in a fast-paced, aerospace and defense manufacturing environment. Eaton\u2019s internship program offers real world experience and mentoring through a variety of activities and assignments. The supply chain organization at Mission Systems Division Davenport spans across multiple supply chain disciplines to include sourcing, contracts, procurement, planning, inventory, scheduling, SIOP, & stores. A Supply Chain Intern will be responsible for supply chain management projects. The projects assigned could span across and into other functions. Projects will have moderate complexity. Projects will require strong analytical and presentation abilities as the selected Intern will be required to utilize MRP and other systems to support and develop their project strategy. Mission Systems Division Davenport is particularly interested in candidates who are eager to learn and have an eye for improvements. Priority will be given to those who have an expressed desire to have a future career in Supply Chain within the aerospace field. Principle Duties and Responsibilities \u2022 Lead a project with moderate complexity \u2022 Present and update project status to multiple levels of audience \u2022 Gain knowledge & experience of key systems \u2022 Run and provide metrics and data sets \u2022 Follow up on actions with internal and external customers \u2022 Assist with functional tactics \u2022 Assist with supply chain & planning strategies \u2022 Assist with running reports and/or pulling customer specific information \u2022 Other duties as assigned Qualifications: Required Qualifications \u2022 Must be actively enrolled in a bachelor's degree program in a STEM field at an accredited institution \u2022 Must be legally authorized to work in the United States without company sponsorship now or in the future \u2022 Minimum cumulative GPA of 3.0 or higher (please don't round) \u2022 This position requires the use of information or access to hardware which is subject to the International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR. ITAR defines a U.S. person as a U.S. citizen, U.S. Permanent Resident (i.e. Green Card Holder'), Political Asylee, or Refugee Preferred Qualifications Junior/Senior status towards a Baechlor's degree Intermediate to Advance skills in Excel & PowerPoint Experience using PowerBI All positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related competencies, and all candidates\u2019 privacy rights and data security will be protected in accordance with applicable laws. We are committed to ensuring equal employment opportunities for all job applicants and employees. Employment decisions are based upon job-related reasons regardless of an applicant's race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, marital status, genetic information, protected veteran status, or any other status protected by law. Eaton believes in second chance employment. Qualified applicants with arrest or conviction history will be considered regardless of their arrest or conviction history, consistent with the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act and other local laws. You do not need to disclose your conviction history or participate in a background check until a conditional job offer is made to you. After making a conditional offer and running a background check, if Eaton is concerned about conviction that is directly related to the job, you will be given the chance to explain the circumstances surrounding the conviction, provide mitigating evidence, or challenge the accuracy of the background report. To request disability-related reasonable accommodation to assist you in your job search, application, or interview process, please call us at 1-800-836-6345 to discuss your specific need. Only accommodation requests will be accepted by this phone number.",
+   "season": "unstated",
+   "company": "Eaton",
+   "src": "Eaton",
+   "score": {
+    "total": 24,
+    "base": 12,
+    "fit": 4,
+    "loc": 0,
+    "traj": 12,
+    "pay": -4,
+    "rate": [
+     20.77,
+     25.96
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.6,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $23/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-30T15:06:33+00:00"
+  },
+  {
    "id": "wd:entegris:REQ-15875",
    "title": "Product Development Engineering Intern",
    "location": "Chaska, MN, United States of America",
@@ -43928,7 +44130,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T17:28:50+00:00"
+   "first_seen": "2026-11-12T17:28:50+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15863",
@@ -43971,7 +44174,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T15:51:14+00:00"
+   "first_seen": "2026-11-12T15:51:14+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15835",
@@ -44018,7 +44222,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T15:31:20+00:00"
+   "first_seen": "2026-11-12T15:31:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalfoundries:JR-2604639",
@@ -44218,104 +44423,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:27704",
-   "title": "Aeronautical Engineering Intern",
-   "location": "King of Prussia, PA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478125490",
-   "posted": "2026-11-23",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications - Actively enrolled in a Bachelors or Master's degree program from an accredited university or college majoring in mechanical, aeronautical/aerospace, or systems engineering - Basic knowledge of software utilized in the design/analysis of hardware (CAD - Computer Aided Design) and/or FEM - (Finite Element Analysis, Thermal Desktop, or similar) - Classroom or work experience with the application of thermal design and analysis - Must be a US Citizen Desired Skills - Basic application of aerodynamic or thermal design in real-world/in-class applications - Excellent written and verbal communication skills - Ability to work in a collaborative and team-based environment - Proficient with Microsoft Office - Proficient with MATLAB or other computer coding software Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 24,
-    "base": 18,
-    "fit": 7,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 6,
-    "age": 7.6,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: finite element",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-23T13:17:50+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:17201",
-   "title": "Materials & Processes (M&P) Engineer - Intern",
-   "location": "Marietta, GA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477177954",
-   "posted": "2026-11-16",
-   "body": "Standard Job Description By bringing together people that use their passion for purposeful innovation, at Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. At Lockheed Martin, we place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Your Mission is Ours. Lockheed Martin Aeronautics is seeking a Summer 2027 Intern Materials & Processes (M&P) Engineer. In this role, you will work on our Generalist team in the areas of non-metallic, metallic, and hazardous materials; assist with coordinating engineering activities with other functional teams in order to meet program requirements; support the release of material and process specifications, review of engineering drawings, and approval of suppliers, processors, and products; and provide direct M&P support to assembly and fabrication operations. The successful candidate will have knowledge and/or experience with Microsoft Office, writing technical reports and papers, and giving technical presentations and briefings. Must be a US Citizen. This position is located at a facility that requires special access. Basic Qualifications Pursuing degree in Materials Engineering, Material Science, Mechanical Engineering, Chemical Engineering, or Chemistry Desired Skills Proficient with Microsoft Office Excellent written and verbal communication skills Ability to work in a collaborative and team-based environment Experience with Aerospace materials and processes Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "ok",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 24,
-    "base": 21,
-    "fit": 12,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 14.6,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: engineering drawings",
-      6
-     ],
-     [
-      "title: process",
-      3
-     ],
-     [
-      "body: drawings",
-      3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-11-16T16:56:24+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:21754",
    "title": "Systems Engineer Intern",
    "location": "Huntsville, AL, US",
@@ -44369,6 +44476,104 @@
     ]
    },
    "first_seen": "2026-11-18T15:35:35+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:17201",
+   "title": "Materials & Processes (M&P) Engineer - Intern",
+   "location": "Marietta, GA, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477177954",
+   "posted": "2026-11-16",
+   "body": "Standard Job Description By bringing together people that use their passion for purposeful innovation, at Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. At Lockheed Martin, we place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Your Mission is Ours. Lockheed Martin Aeronautics is seeking a Summer 2027 Intern Materials & Processes (M&P) Engineer. In this role, you will work on our Generalist team in the areas of non-metallic, metallic, and hazardous materials; assist with coordinating engineering activities with other functional teams in order to meet program requirements; support the release of material and process specifications, review of engineering drawings, and approval of suppliers, processors, and products; and provide direct M&P support to assembly and fabrication operations. The successful candidate will have knowledge and/or experience with Microsoft Office, writing technical reports and papers, and giving technical presentations and briefings. Must be a US Citizen. This position is located at a facility that requires special access. Basic Qualifications Pursuing degree in Materials Engineering, Material Science, Mechanical Engineering, Chemical Engineering, or Chemistry Desired Skills Proficient with Microsoft Office Excellent written and verbal communication skills Ability to work in a collaborative and team-based environment Experience with Aerospace materials and processes Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "ok",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 24,
+    "base": 21,
+    "fit": 12,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 14.6,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "title: process",
+      3
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T16:56:24+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:27704",
+   "title": "Aeronautical Engineering Intern",
+   "location": "King of Prussia, PA, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478125490",
+   "posted": "2026-11-23",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications - Actively enrolled in a Bachelors or Master's degree program from an accredited university or college majoring in mechanical, aeronautical/aerospace, or systems engineering - Basic knowledge of software utilized in the design/analysis of hardware (CAD - Computer Aided Design) and/or FEM - (Finite Element Analysis, Thermal Desktop, or similar) - Classroom or work experience with the application of thermal design and analysis - Must be a US Citizen Desired Skills - Basic application of aerodynamic or thermal design in real-world/in-class applications - Excellent written and verbal communication skills - Ability to work in a collaborative and team-based environment - Proficient with Microsoft Office - Proficient with MATLAB or other computer coding software Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 24,
+    "base": 18,
+    "fit": 7,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 6,
+    "age": 7.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: finite element",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-23T13:17:50+00:00"
   },
   {
    "id": "wd:oshkoshcorporation:R51334",
@@ -45156,7 +45361,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T22:29:24+00:00"
+   "first_seen": "2026-11-12T22:29:24+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15865",
@@ -45199,7 +45405,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T22:29:24+00:00"
+   "first_seen": "2026-11-12T22:29:24+00:00",
+   "stale": true
   },
   {
    "id": "wd:gevernova:R5058143",
@@ -45598,10 +45805,10 @@
    "first_seen": "2026-11-20T21:40:55+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:25882",
+   "id": "ef:lockheedmartin.com:27458",
    "title": "Test Engineer Intern",
    "location": "Littleton, CO, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477892880",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478038620",
    "posted": "2026-11-19",
    "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. This is for an intern role on the Conventional Prompt Strike (CPS) program Test and Evaluation (T&E) team. Projects and tasking may include test product development, test execution support, test data analysis, or project management. This role is full time on site at our Deer Creek Facility in Littleton CO. Some travel may be required. Basic Qualifications Pursuing a Bachelor's degree in Aerospace, Mechanical and Software engineering or closely related discipline Proficient with Microsoft Office Suite including Excel and Powerpoint Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access Desired Skills Leadership experience in school projects or clubs STEM-based extra curricular participation Hands-on experience in a laboratory development and/or test environment Maintaining a GPA of 3.0 or better on a 4.0 scale Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
@@ -45638,7 +45845,58 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T21:31:17+00:00"
+   "first_seen": "2026-11-19T21:51:09+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:26063",
+   "title": "Quality Engineering Intern",
+   "location": "Courtland, AL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477909749",
+   "posted": "2026-11-16",
+   "body": "Standard Job Description Space is a critical domain, connecting our technologies, our security and our humanity. While others view space as a destination, we see it as a realm of possibilities, where we can do more \u2014 we can innovate, invest, inspire and integrate our capabilities to transform the future. At Lockheed Martin Space, we aim to harness the full potential of space to cultivate innovation, reduce costs, and push the boundaries of what technology can achieve. We\u2019re creating future-ready solutions, focusing on resiliency and urgency through our 21st Century Security\u00ae vision. We\u2019re erasing boundaries and forming partnerships across industries and around the world. We\u2019re advancing spacecraft and the workforce to fuel the next generation. And we\u2019re reimagining how space can connect us, ensuring security and prosperity. Join us in shaping a new era in space and find a career that's built for you. The Lockheed Martin Next Generation Interceptor (NGI) team is seeking a Production Operations Quality Engineering Intern to be part of a team developing missile defense technology that could forever change our ability to deter and respond to adversity. As a Production Operations Quality Engineering Intern on NGI you will: Perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Perform assignments in accordance with the need of the Quality Engineering manager on tasks that contribute to things such as: defect/non-conformance resolution, root cause/corrective action support, manufacturing and test execution support, etc. Typically considered a Sophomore. Basic Qualifications \u2022 Pursing a Bachelor's Degree in Industrial Engineering, Electrical Engineering, Mechanical Engineering, Aerospace Engineering, or similar degrees \u2022Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access \u2022 Possess a strong attention to detail Desired Skills \u2022 Demonstrated work ethic through previous work experience (related and/or non-related) \u2022 Course work in classes such as calculus, programming, statistics, and other similar coursework \u2022 Strong analytical and problem solving skills \u2022 Strong organizational skills Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 23,
+    "base": 20,
+    "fit": 11,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 14.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: root cause",
+      7
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T19:50:35+00:00"
   },
   {
    "id": "wd:motorolasolutions:R68894",
@@ -46577,6 +46835,49 @@
    "first_seen": "2026-10-13T23:28:52+00:00"
   },
   {
+   "id": "ef:eaton.com:76914",
+   "title": "Environmental Engineer Intern",
+   "location": "Davenport, IA, US",
+   "url": "https://eaton.eightfold.ai/careers/job/687240043983",
+   "posted": "2026-11-30",
+   "body": "The hourly rate for this position is $20.77 - $25.96 per hour. Please note the salary information shown above is a general guideline only. Salaries are based upon candidate skills, experience, and qualifications, as well as market and business considerations. What you\u2019ll do: Eaton's IS AER MSD division is seeking an Environmental Engineer Intern. This role is based in Davenport, IA and offers the opportunity to gain hands-on experience supporting environmental compliance, sustainability initiatives, and EHS programs within a manufacturing environment. The intern will work closely with the Environmental, Safety and Health (EHS) team to support regulatory compliance efforts and continuous improvement initiatives. What You'll Do The Environmental Engineer Intern will work with the Environmental, Safety and Health (EHS) team to support environmental compliance activities, drive sustainability initiatives, and assist with projects that promote a safe and environmentally responsible workplace. Responsibilities \u2022 Assist with environmental compliance activities related to local, state, and federal regulations, including RCRA, Stormwater, Air Emissions, Wastewater, and Chemical Management programs \u2022 Support the development and delivery of environmental compliance training and communications \u2022 Assist with Management of Change (MOC) activities for new processes, equipment, chemicals, and facility modifications \u2022 Participate in environmental audits, inspections, and risk assessments \u2022 Support incident investigations related to spills, waste disposal concerns, and environmental compliance issues \u2022 Assist in tracking environmental metrics and preparing reports required by regulatory agencies \u2022 Support sustainability initiatives and continuous improvement projects \u2022 Assist with environmental management system activities, including ISO 14001 program support \u2022 Participate in safety committee activities, GEMBA walks, and EHS events \u2022 Provide support to the EHS department as needed Qualifications: Basic Qualifications Currently pursuing a Bachelor's degree in one of the following fields from an accredited institution; Environmental Engineering, Occupational and Environmental Health, Environmental Science Must be legally authorized to work in the United States without company sponsorship now or in the future Minimum cumulative GPA of 3.0 or higher (please don't round) This position requires use of information or access to hardware which is subject to Export Administration Regulations (EAR) and International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR/EAR or have the ability to be authorized under licenses from Department of State and Department of Commerce. ITAR defines a U.S. person as a U.S. Citizen, U.S. Permanent Resident (i.e. 'Green Card Holder'), Political Asylee, or Refugee Preferred Qualifications Junior or Senior standing Previous internship, project, laboratory, or research experience related to environmental compliance, sustainability, or EHS Familiarity with environmental regulations and environmental management systems Interest in manufacturing, aerospace, or industrial operations Experience using Microsoft Excel, PowerPoint, and Word Skills: Position Criteria \u2022 Strong analytical, problem-solving, and decision-making skills \u2022 Effective verbal and written communication skills \u2022 Strong organizational skills and attention to detail \u2022 Ability to work independently and in a team environment \u2022 Ability to work in office, manufacturing, and outdoor environments \u2022 Demonstrated leadership through academics, work experience, extracurricular activities, or community involvement All positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related competencies, and all candidates\u2019 privacy rights and data security will be protected in accordance with applicable laws. We are committed to ensuring equal employment opportunities for all job applicants and employees. Employment decisions are based upon job-related reasons regardless of an applicant's race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, marital status, genetic information, protected veteran status, or any other status protected by law. Eaton believes in second chance employment. Qualified applicants with arrest or conviction history will be considered regardless of their arrest or conviction history, consistent with the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act and other local laws. You do not need to disclose your conviction history or participate in a background check until a conditional job offer is made to you. After making a conditional offer and running a background check, if Eaton is concerned about conviction that is directly related to the job, you will be given the chance to explain the circumstances surrounding the conviction, provide mitigating evidence, or challenge the accuracy of the background report. To request disability-related reasonable accommodation to assist you in your job search, application, or interview process, please call us at 1-800-836-6345 to discuss your specific need. Only accommodation requests will be accepted by this phone number.",
+   "season": "unstated",
+   "company": "Eaton",
+   "src": "Eaton",
+   "score": {
+    "total": 22,
+    "base": 10,
+    "fit": 2,
+    "loc": 0,
+    "traj": 12,
+    "pay": -4,
+    "rate": [
+     20.77,
+     25.96
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.6,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: regulator",
+      5
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $23/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-30T15:06:33+00:00"
+  },
+  {
    "id": "ef:eaton.com:76981",
    "title": "Co-op: Manufacturing Engineer",
    "location": "Tom Bean, TX, US",
@@ -46668,7 +46969,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:flowserve:R-21092",
@@ -48633,7 +48935,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:freeformfuturecorp:7907965003",
@@ -50248,7 +50551,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-16T17:36:20+00:00"
+   "first_seen": "2026-11-16T17:36:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15846",
@@ -50291,7 +50595,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T17:48:54+00:00"
+   "first_seen": "2026-11-12T17:48:54+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15871",
@@ -50334,7 +50639,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T17:28:50+00:00"
+   "first_seen": "2026-11-12T17:28:50+00:00",
+   "stale": true
   },
   {
    "id": "wd:flowserve:R-20893",
@@ -50678,6 +50984,57 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "ef:lockheedmartin.com:20161",
+   "title": "Systems Engineer Intern",
+   "location": "Liverpool, NY, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477393665",
+   "posted": "2026-11-16",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. In this role, you will perform system integration, verification, and validation for technical systems. Perform analyses at various levels of total system product. This can include concept, design, test, installation, and operation. The successful candidate will have experience and/or knowledge of linux operating System. Experience troubleshooting hardware/software deficiencies. Basic Qualifications Must be pursuing Bachelor's degree in Electrical Engineering, Mechanical Engineering, Computer Engineering, Applied Mathematics, Physics. Basic knowledge and experience with Linux, including shell scripting Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Knowledge of system design, requirements definition and documentation Familiarity with SysML and Model-Based Systems Engineering toolsets (Cameo, Rhapsody) Familiarity with Analyst Tools such as MATLAB Knowledge of system verification/test documentation and conduct Experience troubleshooting hardware/software deficiencies Ability to work in a cross-functional Agile team Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 20,
+    "base": 17,
+    "fit": 8,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 14.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T21:07:00+00:00"
+  },
+  {
    "id": "ef:lockheedmartin.com:25478",
    "title": "Radar Systems Engineer Intern",
    "location": "Liverpool, NY, US",
@@ -50774,57 +51131,6 @@
     ]
    },
    "first_seen": "2026-11-18T21:12:53+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:20161",
-   "title": "Systems Engineer Intern",
-   "location": "Liverpool, NY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477393665",
-   "posted": "2026-11-16",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. In this role, you will perform system integration, verification, and validation for technical systems. Perform analyses at various levels of total system product. This can include concept, design, test, installation, and operation. The successful candidate will have experience and/or knowledge of linux operating System. Experience troubleshooting hardware/software deficiencies. Basic Qualifications Must be pursuing Bachelor's degree in Electrical Engineering, Mechanical Engineering, Computer Engineering, Applied Mathematics, Physics. Basic knowledge and experience with Linux, including shell scripting Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Knowledge of system design, requirements definition and documentation Familiarity with SysML and Model-Based Systems Engineering toolsets (Cameo, Rhapsody) Familiarity with Analyst Tools such as MATLAB Knowledge of system verification/test documentation and conduct Experience troubleshooting hardware/software deficiencies Ability to work in a cross-functional Agile team Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 20,
-    "base": 17,
-    "fit": 8,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 14.6,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-11-16T21:07:00+00:00"
   },
   {
    "id": "wd:magna:R00270039",
@@ -53290,45 +53596,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "wd:xenergy:R101472",
-   "title": "Safety Analysis Intern",
-   "location": "Rockville, MD, United States of America",
-   "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Rockville-MD/Safety-Analysis-Intern_R101472-1",
-   "posted": "2026-11-25",
-   "body": "X-energy LLC conducts a thorough recruiting process and will never issue offers without interview to discuss qualifications and responsibilities. All applications will be submitted via our company career page, www.x-energy.com/careers/ . We will never ask you to provide payment information as part of the recruiting process. If anyone claiming to represent X-energy directs you in a manner otherwise, please contact us at www.x-energy.com/contact-us . Job Description This role is responsible for supporting professional employees working in an organizational function related to the Intern's area of study. Depending on the internship assignment, the intern may work alongside engineers, scientists, or industry professionals to contribute to various projects related to their area of study. Under guided supervision, interns will assist with various projects and tasks, contributing to the organization's goals while learning from experienced professionals in the field. Job Profile Tasks/Responsibilities Assist with tasks or projects related to the area of study. Assist in system-level thermal-fluid analyses and process design using 1-D system simulation codes. Guide, initiate source term analyses and radiological consequence analysis. Assist in development of models to support licensing basis event analysis and evaluations. Perform elementary mathematical model programming for engineering calculations. Assist in the development of verification and validations plans, including code V&V efforts. Provide support for day-to-day departmental or team operations. Participate in brainstorming sessions, meetings, and project discussions offering input and feedback when appropriate. Attend team meetings and contribute ideas and suggestions to enhance operational efficiency or project outcomes. Help organize and maintain project files, documents, and records. Conduct research and gather information for ongoing initiatives and projects. Help prepare reports, presentations, or other materials as needed. Job Profile Minimum Qualifications Current student pursuing a degree in engineering (nuclear, chemical, mechanical, etc.) from an ABET accredited university required. Proficiency in Microsoft Office Suite (Outlook, Word, Excel, PowerPoint). In addition to a resume, candidates must submit at least one letter of recommendation as part of the application process. Letters should be from a professor, academic advisor, employer, or professional mentor who can speak to the candidate\u2019s qualifications. Location: 9801 Washingtonian Blvd, Gaithersburg, MD Work Site Expectations: 5 days in office Program Dates: Ten (10) week program (June to August 2027). Hours: Standard office hours are 8:00am ET to 5:00pm ET, Monday -Friday Compensation As required by Maryland and other applicable state law, X Energy, LLC (X-energy) lists the expected compensation range for a publicly advertised job opportunity based upon the job requirements (e.g. education/training, experience, skill sets, etc.). Individual candidates who meet the job requirements for the posted position will be offered a salary within this range based on their respective levels of education/training, experience, and other qualifications unique to them. Salary ranges may vary based on the specific office location and region referenced in the posting to take into consideration differences in cost of living and may not be reflective of all regions. Please note that compensation ranges listed for US job postings reflect base salary only and do not include benefits or other incentives. A reasonable estimate for this position at the level of experience required is: Undergrad is $25/hour Graduate is $40/hour Position Job Classification Part time - Non-Exempt",
-   "season": "ok",
-   "company": "X-energy",
-   "src": "X-energy",
-   "score": {
-    "total": 19,
-    "base": 13,
-    "fit": 4,
-    "loc": 0,
-    "traj": 11,
-    "pay": -2,
-    "rate": [
-     25.0,
-     25.0
-    ],
-    "rate_src": "stated",
-    "fresh": 6,
-    "age": 5.6,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "pay $25/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-11-25T22:48:13+00:00"
-  },
-  {
    "id": "wd:flowserve:R-21926",
    "title": "Engineering Co-op",
    "location": "Baton Rouge, Louisiana US, United States of America",
@@ -53813,49 +54080,6 @@
     ]
    },
    "first_seen": "2026-11-20T21:40:55+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:26806",
-   "title": "Systems Engineer Intern",
-   "location": "Littleton, CO, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477987166",
-   "posted": "2026-11-17",
-   "body": "Standard Job Description Space is a critical domain, connecting our technologies, our security and our humanity. While others view space as a destination, we see it as a realm of possibilities, where we can do more \u2014 we can innovate, invest, inspire and integrate our capabilities to transform the future. Lockheed Martin Space is seeking a Summer Intern to be a part of the Artemis and Orion teams taking astronauts to the Moon and beyond. As an Intern on the Orion program, you will provide direct support to active test operations, help drive troubleshooting and discrepency resolution, and be support hardware/software configuration and test readiness in the Orion Integrated Test Laboratory in support of Artemis III and future missions. T he Orion Integrated Test Laboratory (ITL) is a Dynamic High-Fidelity Test Environment that executes testing from Low-Level Component checkouts all the way to full Artemis Mission Simulations with Mission Control and Artemis Crew in the loop. Come join a dedicated team supporting humanity's next steps towards a Lunar Landing and beyond. Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Typically considered a Senior. Basic Qualifications Working towards a B.S. in Engineering or related degree from an accredited college/university Internship hardware and software troubleshooting experience US Citizen required to perform the task Desired Skills Knowledge of the Orion spacecraft Understanding of automated test scripts and configuration management Capable of working in a fast-paced environment with evolving requirements and dynamic schedules Works effecively independently and as part of a team Pay Information Full-Time Salary Range: $30.16 - $34.84 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 18,
-    "base": 15,
-    "fit": 2,
-    "loc": 0,
-    "traj": 13,
-    "pay": 0,
-    "rate": [
-     30.16,
-     34.84
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 13.6,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "pay $32/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-17T17:01:31+00:00"
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394338",
@@ -54599,7 +54823,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-13T15:01:58+00:00"
+   "first_seen": "2026-11-13T15:01:58+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15868",
@@ -54638,7 +54863,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T22:29:24+00:00"
+   "first_seen": "2026-11-12T22:29:24+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15853",
@@ -54677,7 +54903,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T17:28:50+00:00"
+   "first_seen": "2026-11-12T17:28:50+00:00",
+   "stale": true
   },
   {
    "id": "ab:Etched:7d400861-c124-475f-8cef-73b9fd5199cf",
@@ -58495,7 +58722,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:generac:JR16276",
@@ -59828,7 +60056,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:gevernova:R5056404",
@@ -59997,49 +60226,6 @@
     ]
    },
    "first_seen": "2026-11-20T21:40:55+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:19320",
-   "title": "Manufacturing Support Team Member (F-35) - Intern",
-   "location": "Fort Worth, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477335974",
-   "posted": "2026-11-18",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. In this role, you will perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. KNOWLEDGE - Requires a comprehensive understanding of general and technical aspects of the job. Applies knowledge to solve common problems and handle typical situations. COMPLEXITY - Independently handles non-routine and moderately complex assignments. Proficiently utilizes computer systems for data access, manipulation, and maintenance. In technical or production positions, may determine methods, operations, and sequences, as well as develop or modify products and equipment to meet requirements. AUTONOMY - Receives limited supervision. No instructions for routine work, and only general instructions are provided for new lines of work. Basic Qualifications Pursuing a Bachelor\u2019s degree in Manufacturing Technology, Manufacturing Engineering, Industrial Engineering, Operations Engineering, or other related STEM field from an accredited college. Proficient with Microsoft Office. Must be a US Citizen. This position will require a government security clearance. This position is at a facility that requires special access. Desired Skills Excellent written and verbal communication skills. Self-motivated team player with a strong work ethic who can work both independently and as part of a team. Capable of managing complex tasks and driving them to successful outcomes. Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 12,
-    "base": 9,
-    "fit": 0,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 12.6,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: manufacturing",
-      3
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-11-18T02:18:17+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:26937",
@@ -61110,7 +61296,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:regalrexnord:R26_04714",
@@ -65235,7 +65422,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-14418",
@@ -65274,7 +65462,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:generac:JR17128",
@@ -70056,97 +70245,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Entegris",
-   "title": "Automation and Controls Intern",
-   "location": "Rockrimmon, Colorado Springs, CO, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Automation-and-Controls-Interns_REQ-15858-1",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Entegris",
-   "title": "Filtration Portfolio Automation Intern",
-   "location": "Billerica, MA, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Global Service Intern",
-   "location": "Billerica, MA, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Global-Service-Intern_REQ-15854",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Human Resources Co-Op",
-   "location": "Bloomington, MN, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bloomington-MN/Human-Resources-Co-Op_REQ-14404-1",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Entegris",
-   "title": "Internal Audit Co-Op",
-   "location": "Billerica, MA, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Internal-Audit-Co-Op_REQ-14475",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Entegris",
-   "title": "Internal Audit Intern",
-   "location": "Billerica, MA, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Internal-Audit-Intern_REQ-15845",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Entegris",
-   "title": "Microanalysis Scientist Intern",
-   "location": "Billerica, MA, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Microanalysis-Scientist-Intern_REQ-15842",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Nanoparticle Research Associate Co-Op",
-   "location": "Aurora, IL, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Nanoparticle-Research-Associate-Co-Op_REQ-14493",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Organic Scientist Intern",
-   "location": "Billerica, MA, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Organic-Scientist-Intern_REQ-15872",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Research Associate Co-Op - ICPS",
-   "location": "Aurora, IL, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Research Associate Intern - Summer 2027",
-   "location": "Aurora, IL, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Research Associate Intern - Summer 2027",
-   "location": "Aurora, IL, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15849",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Entegris",
-   "title": "Technical Training Co-Op",
-   "location": "Chaska, MN, United States of America",
-   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Technical-Training-Co-Op_REQ-14459",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Etched",
    "title": "DV Intern",
    "location": "San Jose",
@@ -71787,13 +71885,6 @@
   {
    "company": "Lockheed Martin",
    "title": "College Student - Technical - N3",
-   "location": "Owego, NY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477973152",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
    "location": "Manassas, VA, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477362690",
    "reason": "no mechanical signal"
@@ -71803,6 +71894,13 @@
    "title": "College Student - Technical - N3",
    "location": "Manassas, VA, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477503175",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "College Student - Technical - N3",
+   "location": "Owego, NY, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477973152",
    "reason": "no mechanical signal"
   },
   {
@@ -71886,13 +71984,6 @@
    "company": "Lockheed Martin",
    "title": "Post Grad Student - Technical Intern",
    "location": "Littleton, CO, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478059368",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Post Grad Student - Technical Intern",
-   "location": "Littleton, CO, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478059907",
    "reason": "no mechanical signal"
   },
@@ -71901,6 +71992,13 @@
    "title": "Post Grad Student - Technical Intern",
    "location": "Littleton, CO, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478059987",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Post Grad Student - Technical Intern",
+   "location": "Littleton, CO, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478059368",
    "reason": "no mechanical signal"
   },
   {
@@ -72786,83 +72884,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Qualcomm",
-   "title": "Enterprise Business Development Intern (Mexico City)",
-   "location": "M\u00e9xico D.F., CDMX, MX",
-   "url": "https://careers.qualcomm.com/careers/job/446721241959",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
-   "location": "CO; Remote",
-   "url": "https://careers.qualcomm.com/careers/job/446719378698",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Engineering Systems - 6 Months, Nuremberg",
-   "location": "Nord, BY, DE",
-   "url": "https://careers.qualcomm.com/careers/job/446722246976",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Government Affairs Intern \u2013 Middle East & Africa (MEA) - 6 months, Riyadh",
-   "location": "Riyadh, Riyadh Province, SA",
-   "url": "https://careers.qualcomm.com/careers/job/446722113331",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern \u2013 Automated Driving Functions - 6 months, Munich,\u00a0Germany",
-   "location": "Munich, BY, DE",
-   "url": "https://careers.qualcomm.com/careers/job/446722334540",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Finance & Accounting Internship - Summer 2027",
-   "location": "San Diego, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446721159170",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
-   "location": "San Diego, CA, US; Austin, TX, US; Boxborough, MA, US; Tempe, AZ, US; Santa Clara, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720740649",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Intern - Marketing Operations - Sao Paulo",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446720395154",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Intern - Purchasing Intern - (Sao Paolo)",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446715938373",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Product Management Internship - Summer 2027",
-   "location": "San Diego, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720741706",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-   "location": "San Diego, CA, US; Tempe, AZ, US; Irvine, CA, US; Santa Clara, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720740912",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "REGENT",
    "title": "Defense Team - Business Development Co-Op (Spring Co-Op)",
    "location": "North Kingstown, Rhode Island, USA",
@@ -73481,15 +73502,15 @@
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
    "reason": "non-ME discipline"
   },
   {
@@ -73530,13 +73551,6 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
    "reason": "non-ME discipline"
@@ -73546,6 +73560,13 @@
    "title": "Supply Chain Intern Summer 2027",
    "location": "Middle River, MD",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
@@ -73638,13 +73659,6 @@
    "location": "Needham, MA, United States",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727554006",
    "reason": "non-ME discipline"
-  },
-  {
-   "company": "SharkNinja",
-   "title": "Summer 2027: ESG Strategy Intern (May to August)",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727543006",
-   "reason": "no mechanical signal"
   },
   {
    "company": "SharkNinja",
