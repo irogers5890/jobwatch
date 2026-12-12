@@ -87,6 +87,10 @@
   "trajectory": 13,
   "verified": true
  },
+ "Acquired Data Solutions": {
+  "board": null,
+  "trajectory": 11
+ },
  "AeroVironment": {
   "board": "workday",
   "host": "wd1",
@@ -354,6 +358,13 @@
   "slug": "aurora-operations-inc",
   "source": "simplify",
   "trajectory": 13,
+  "verified": true
+ },
+ "Austin Sensing Company": {
+  "board": "ashby",
+  "slug": "austinsensing",
+  "source": "simplify",
+  "trajectory": 11,
   "verified": true
  },
  "Avery Dennison": {
@@ -718,6 +729,13 @@
   "board": null,
   "trajectory": 11
  },
+ "Cerebras": {
+  "board": "ashby",
+  "slug": "cerebras",
+  "source": "simplify",
+  "trajectory": 11,
+  "verified": true
+ },
  "CesiumAstro": {
   "board": "lever",
   "postings": 339,
@@ -949,6 +967,13 @@
   "trajectory": 12,
   "verified": true
  },
+ "Echodyne": {
+  "board": "greenhouse",
+  "slug": "echodyneinternships",
+  "source": "simplify",
+  "trajectory": 11,
+  "verified": true
+ },
  "Edwards Lifesciences": {
   "board": "workday",
   "host": "wd5",
@@ -1088,11 +1113,16 @@
   "verified": true
  },
  "Firefly Aerospace": {
-  "board": null,
+  "board": "workday",
+  "host": "wd115",
   "rejected": [
    "ClearCompany HRMDirect HTML; no adapter"
   ],
-  "trajectory": 11
+  "site": "firefly",
+  "source": "simplify",
+  "tenant": "fireflyspace",
+  "trajectory": 11,
+  "verified": true
  },
  "Flex": {
   "board": "greenhouse",
@@ -1911,6 +1941,13 @@
   ],
   "trajectory": 12
  },
+ "Microchip Technology": {
+  "board": "smartrecruiters",
+  "postings": 9,
+  "slug": "microchip",
+  "trajectory": 11,
+  "weak": "one-word name, owner 'Microchip'"
+ },
  "Micron": {
   "board": "workday",
   "host": "wd1",
@@ -2027,6 +2064,10 @@
   "slug": "neuralink",
   "trajectory": 17,
   "verified": true
+ },
+ "Noblis": {
+  "board": null,
+  "trajectory": 11
  },
  "Nokia": {
   "board": "oracle",
@@ -2622,6 +2663,13 @@
   "board": null,
   "trajectory": 12
  },
+ "Scout AI": {
+  "board": "ashby",
+  "slug": "scout-ai",
+  "source": "simplify",
+  "trajectory": 11,
+  "verified": true
+ },
  "Scout Space": {
   "board": "greenhouse",
   "slug": "scoutspace",
@@ -2731,6 +2779,13 @@
   "trajectory": 13,
   "verified": true
  },
+ "Skyworks": {
+  "base": "https://careers.skyworksinc.com",
+  "board": "successfactors",
+  "source": "simplify",
+  "trajectory": 11,
+  "verified": true
+ },
  "Solar Turbines": {
   "board": null,
   "trajectory": 11
@@ -2760,6 +2815,13 @@
  "Space Dynamics Laboratory": {
   "board": null,
   "trajectory": 11
+ },
+ "Space Kinetic": {
+  "board": "greenhouse",
+  "slug": "spacekinetic",
+  "source": "simplify",
+  "trajectory": 11,
+  "verified": true
  },
  "SpaceX": {
   "board": "greenhouse",
@@ -2899,6 +2961,13 @@
   ],
   "trajectory": 11
  },
+ "TE Connectivity": {
+  "base": "https://careers.te.com",
+  "board": "successfactors",
+  "source": "simplify",
+  "trajectory": 11,
+  "verified": true
+ },
  "TTM Technologies": {
   "board": "workday",
   "host": "wd5",
@@ -3023,6 +3092,15 @@
   "site": "tel-careers",
   "source": "simplify",
   "tenant": "tel",
+  "trajectory": 11,
+  "verified": true
+ },
+ "Torch Technologies": {
+  "board": "workday",
+  "host": "wd501",
+  "site": "Careers",
+  "source": "simplify",
+  "tenant": "starfish",
   "trajectory": 11,
   "verified": true
  },
