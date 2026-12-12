@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T07:17:22+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/48946095520",
- "scanned": 31091,
+ "generated": "2026-12-12T07:57:20+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/48949650535",
+ "scanned": 31273,
  "boards": 356,
  "errors": [
   {
@@ -25,7 +25,7 @@
   {
    "company": "Abbott",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 500",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
@@ -37,19 +37,19 @@
   {
    "company": "AeroVironment",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 500",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 19
   },
   {
    "company": "Aerospace Corporation",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 6
   },
   {
    "company": "Agilent Technologies",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
@@ -67,13 +67,13 @@
   {
    "company": "Alfa Laval",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 1
   },
   {
    "company": "Analog Devices",
    "board": "workday",
-   "error": "failed after 3 tries: The read operation timed out",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 3
   },
   {
@@ -91,7 +91,7 @@
   {
    "company": "Axcelis",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 1
   },
   {
@@ -103,7 +103,7 @@
   {
    "company": "Azenta",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
@@ -115,7 +115,7 @@
   {
    "company": "Baker Hughes",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 9
   },
   {
@@ -157,14 +157,8 @@
   {
    "company": "Boston Dynamics",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 3
-  },
-  {
-   "company": "Boston Metal",
-   "board": "workable",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 0
   },
   {
    "company": "Bracco",
@@ -181,14 +175,8 @@
   {
    "company": "CACI",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
-   "kept": 5
-  },
-  {
-   "company": "Carnegie Mellon University (workday)",
-   "board": "workday",
    "error": "failed after 3 tries: HTTP 429",
-   "kept": 1
+   "kept": 5
   },
   {
    "company": "Carrier",
@@ -205,7 +193,7 @@
   {
    "company": "Cognex",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
@@ -223,20 +211,14 @@
   {
    "company": "Danaher",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 3
   },
   {
    "company": "Dexcom",
    "board": "workday",
-   "error": "failed after 3 tries: The read operation timed out",
-   "kept": 0
-  },
-  {
-   "company": "Digital Control",
-   "board": "workable",
    "error": "failed after 3 tries: HTTP 429",
-   "kept": 2
+   "kept": 0
   },
   {
    "company": "Donaldson",
@@ -247,13 +229,13 @@
   {
    "company": "Draper",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 5
   },
   {
    "company": "DuPont",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
@@ -265,31 +247,31 @@
   {
    "company": "Edwards Lifesciences",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
    "company": "Ensign-Bickford Industries",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 1
   },
   {
    "company": "Entegris",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 43
   },
   {
    "company": "Eos Energy",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 1
   },
   {
@@ -301,7 +283,7 @@
   {
    "company": "GE Aerospace",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 6
   },
   {
@@ -319,7 +301,7 @@
   {
    "company": "GE Vernova",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 16
   },
   {
@@ -331,19 +313,19 @@
   {
    "company": "General Motors",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 3
   },
   {
    "company": "GlobalFoundries",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 21
   },
   {
    "company": "Globus Medical",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
@@ -355,55 +337,55 @@
   {
    "company": "HP Inc. (workday)",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Hamilton Company",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
    "company": "Hewlett Packard Enterprise",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 17
   },
   {
    "company": "Hexcel",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
    "company": "Hitachi Energy",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 17
   },
   {
    "company": "IDEX",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
    "company": "Illumina",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Instron",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Insulet",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
@@ -421,7 +403,7 @@
   {
    "company": "Johnson Controls",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
@@ -433,25 +415,25 @@
   {
    "company": "KLA",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 14
   },
   {
    "company": "KLA (workday)",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "KLA Corporation",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Leidos",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 1
   },
   {
@@ -463,7 +445,7 @@
   {
    "company": "Littelfuse",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
@@ -475,13 +457,13 @@
   {
    "company": "MKS Instruments",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Magna International",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 12
   },
   {
@@ -503,12 +485,6 @@
    "kept": 25
   },
   {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 3
-  },
-  {
    "company": "Moog",
    "board": "workday",
    "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
@@ -523,7 +499,7 @@
   {
    "company": "Munters",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
@@ -589,7 +565,7 @@
   {
    "company": "Regal Rexnord",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 7
   },
   {
@@ -601,7 +577,7 @@
   {
    "company": "ResMed",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
@@ -619,7 +595,7 @@
   {
    "company": "Rolls-Royce",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
@@ -631,7 +607,7 @@
   {
    "company": "Sartorius",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
@@ -643,7 +619,7 @@
   {
    "company": "Sierra Nevada Corporation",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 5
   },
   {
@@ -673,7 +649,7 @@
   {
    "company": "Stryker",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
@@ -691,13 +667,13 @@
   {
    "company": "Thales",
    "board": "workday",
-   "error": "failed after 3 tries: HTTP 429",
+   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
    "kept": 0
   },
   {
    "company": "The Toro Company",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 12
   },
   {
@@ -715,19 +691,13 @@
   {
    "company": "Trimble",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
-   "kept": 4
-  },
-  {
-   "company": "Umbra",
-   "board": "workable",
    "error": "failed after 3 tries: HTTP 429",
-   "kept": 0
+   "kept": 4
   },
   {
    "company": "Vermeer",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 3
   },
   {
@@ -745,25 +715,25 @@
   {
    "company": "Woodward",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "X-energy",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 2
   },
   {
    "company": "Xylem",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 0
   },
   {
    "company": "Zurn Elkay Water Solutions",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 5
   },
   {
@@ -780,13 +750,13 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 182,
-  "non-ME discipline": 734,
-  "master's/PhD only": 304,
-  "outside the US": 337,
-  "not a student req": 27604,
-  "no Summer/Fall 2027": 269,
-  "software / data / AI role": 562,
+  "no mechanical signal": 186,
+  "non-ME discipline": 745,
+  "master's/PhD only": 371,
+  "outside the US": 340,
+  "not a student req": 27667,
+  "no Summer/Fall 2027": 276,
+  "software / data / AI role": 579,
   "off-target season in title": 214,
   "degree-level blocker": 1
  },
@@ -5726,58 +5696,6 @@
    "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
-   "id": "ef:microsoft.com:200057343",
-   "title": "Product Design: Internship Opportunities for University Students",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557004807",
-   "posted": "2026-12-01",
-   "body": "Overview Come build community , explore your passions and do your best work at Microsoft with thousands of University interns from every corner of the world. This opportunity will allow you to bring your aspirations, talent, potential\u2014and excitement for the journey ahead. AI agents are changing how every person and organization gets work done. At Microsoft, the Copilot, Agents, and Platform (CAP) team builds the applications, AI experiences, and foundational platforms that power the next generation of productivity and business solutions to help people and organizations thrive in the AI era. Our Design & Research team brings researchers, designers, product managers, and engineers together to understand the people we build for and to shape what should exist next. As an intern, you'll work on real product questions with experienced researchers and see your insights shape experiences that organizations around the world rely on. As a Product Design Intern, you will define specific product needs based on user insights and ideate to define solutions to meet user needs. You will create and develop design concepts and specifications that optimize the emotional and functional experience of a product, software, device, or service. You will focus on the end-to-end user experience, empathizing and balancing experiences with business and technical tradeoffs. You will produce visual designs from concept through delivery and sustainment, supporting interaction designs for hardware and/or software-based experiences. You will contribute to the broader design system, increasing its adoption and consistent usage. At Microsoft, Interns work on real-world projects in collaboration with teams across the world, while having fun along the way. You\u2019ll be empowered to build community , explore your passions and achieve your goals. This is your chance to bring your solutions and ideas to life while working on cutting-edge technology. This is for a summer 2027 internship. Microsoft\u2019s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond. Responsibilities Creates wireframes, journey maps, user jobs and scenarios, task flows, and personas in support of interaction designs for hardware and/or software-based experiences under the direction of a senior team member. Conceptualizes and delivers artifacts at various levels of fidelity. Participates in the development and enhancement of product user experience via creation of interaction models and detailed designs for new and existing product features. Collaborates with key stakeholders (team, Engineering, PM, User Research, Security Experts, etc.) to successfully align design solutions to business, technical, security, and user requirements. Collaborates with Engineering to ensure implemented designs align to design and security specifications. Works with developers to iterate further on designs during implementation to ensure optimal designs. Prototypes for new products as efficiently as possible, including integration and testing security measures, under the guidance of senior team members. Aligns prototype fidelity to each stage of the design process: low fidelity for early concepting , high fidelity for later-stage solutions. Helps present to teams (e.g., Design and Engineering) and/or customers to receive feedback and understand user needs. Uses digital and physical tools to demonstrate design to stakeholders and then gauge customer perceptions. Contributes to visual designs from concept to delivery under the guidance of senior team members. Facilitates the creative visual design process and secure design practices by aligning designs to product and/or Microsoft's Design language. Creates a variety of visual design documents including mood boards, storyboards, creative briefs, iconography, illustrations, layouts, and redlines for an assigned product, tool, or service. Qualifications Required Qualifications: Currently pursuing a Bachelor's Degree in Human Computer Interaction, Interaction Design, User Experience, Product Design, Industrial Design, or related field Must have at least one additional quarter/semester of school remaining following the completion of the internship. Candidate must be enrolled in a full time bachelor's, masters, MBA, or PhD program in area relevant for the role during the academic term immediately before their internship. #EiP The base pay range for this internship is USD $5,690.00 - $11,210.00 per month. There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $7,410.00 - $12,250.00 per month. Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here: https://careers.microsoft.com/us/en/us-intern-pay Microsoft accepts applications and processes offers for these roles on an ongoing basis throughout the academic calendar (September - April) This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
-   "season": "ok",
-   "company": "Microsoft",
-   "src": "Microsoft",
-   "score": {
-    "total": 69,
-    "base": 60,
-    "fit": 27,
-    "loc": 8,
-    "traj": 19,
-    "pay": 6,
-    "rate": [
-     32.89,
-     70.81
-    ],
-    "rate_src": "stated",
-    "fresh": 9,
-    "age": 4.9,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: product design",
-      14
-     ],
-     [
-      "body: product design",
-      6
-     ],
-     [
-      "pay $52/hr",
-      6
-     ],
-     [
-      "body: prototype",
-      4
-     ],
-     [
-      "body: fea",
-      3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
-  },
-  {
    "id": "wd:asml:J-00357103",
    "title": "Internship -  Mechanical Engineer",
    "location": "Wilton, CT, USA, United States of America",
@@ -7853,6 +7771,57 @@
    "stale": true
   },
   {
+   "id": "ef:microsoft.com:200057343",
+   "title": "Product Design: Internship Opportunities for University Students",
+   "location": "Redmond, WA, US",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557004807",
+   "posted": "2026-12-01",
+   "body": "Overview Come build community , explore your passions and do your best work at Microsoft with thousands of University interns from every corner of the world. This opportunity will allow you to bring your aspirations, talent, potential\u2014and excitement for the journey ahead. AI agents are changing how every person and organization gets work done. At Microsoft, the Copilot, Agents, and Platform (CAP) team builds the applications, AI experiences, and foundational platforms that power the next generation of productivity and business solutions to help people and organizations thrive in the AI era. Our Design & Research team brings researchers, designers, product managers, and engineers together to understand the people we build for and to shape what should exist next. As an intern, you'll work on real product questions with experienced researchers and see your insights shape experiences that organizations around the world rely on. As a Product Design Intern, you will define specific product needs based on user insights and ideate to define solutions to meet user needs. You will create and develop design concepts and specifications that optimize the emotional and functional experience of a product, software, device, or service. You will focus on the end-to-end user experience, empathizing and balancing experiences with business and technical tradeoffs. You will produce visual designs from concept through delivery and sustainment, supporting interaction designs for hardware and/or software-based experiences. You will contribute to the broader design system, increasing its adoption and consistent usage. At Microsoft, Interns work on real-world projects in collaboration with teams across the world, while having fun along the way. You\u2019ll be empowered to build community , explore your passions and achieve your goals. This is your chance to bring your solutions and ideas to life while working on cutting-edge technology. This is for a summer 2027 internship. Microsoft\u2019s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond. Responsibilities Creates wireframes, journey maps, user jobs and scenarios, task flows, and personas in support of interaction designs for hardware and/or software-based experiences under the direction of a senior team member. Conceptualizes and delivers artifacts at various levels of fidelity. Participates in the development and enhancement of product user experience via creation of interaction models and detailed designs for new and existing product features. Collaborates with key stakeholders (team, Engineering, PM, User Research, Security Experts, etc.) to successfully align design solutions to business, technical, security, and user requirements. Collaborates with Engineering to ensure implemented designs align to design and security specifications. Works with developers to iterate further on designs during implementation to ensure optimal designs. Prototypes for new products as efficiently as possible, including integration and testing security measures, under the guidance of senior team members. Aligns prototype fidelity to each stage of the design process: low fidelity for early concepting , high fidelity for later-stage solutions. Helps present to teams (e.g., Design and Engineering) and/or customers to receive feedback and understand user needs. Uses digital and physical tools to demonstrate design to stakeholders and then gauge customer perceptions. Contributes to visual designs from concept to delivery under the guidance of senior team members. Facilitates the creative visual design process and secure design practices by aligning designs to product and/or Microsoft's Design language. Creates a variety of visual design documents including mood boards, storyboards, creative briefs, iconography, illustrations, layouts, and redlines for an assigned product, tool, or service. Qualifications Required Qualifications: Currently pursuing a Bachelor's Degree in Human Computer Interaction, Interaction Design, User Experience, Product Design, Industrial Design, or related field Must have at least one additional quarter/semester of school remaining following the completion of the internship. Candidate must be enrolled in a full time bachelor's, masters, MBA, or PhD program in area relevant for the role during the academic term immediately before their internship. #EiP The base pay range for this internship is USD $5,690.00 - $11,210.00 per month. There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $7,410.00 - $12,250.00 per month. Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here: https://careers.microsoft.com/us/en/us-intern-pay Microsoft accepts applications and processes offers for these roles on an ongoing basis throughout the academic calendar (September - April) This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "season": "ok",
+   "company": "Microsoft",
+   "src": "Microsoft",
+   "score": {
+    "total": 63,
+    "base": 60,
+    "fit": 27,
+    "loc": 8,
+    "traj": 19,
+    "pay": 6,
+    "rate": [
+     32.89,
+     70.81
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 11.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: product design",
+      14
+     ],
+     [
+      "body: product design",
+      6
+     ],
+     [
+      "pay $52/hr",
+      6
+     ],
+     [
+      "body: prototype",
+      4
+     ],
+     [
+      "body: fea",
+      3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-01T08:04:13+00:00"
+  },
+  {
    "id": "gh:ruggedrobotics:4730900005",
    "title": "Mechanical Engineering Intern/Co-op (Spring or Summer 2027)",
    "location": "Houston, TX",
@@ -8105,6 +8074,57 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ef:microsoft.com:200069675",
+   "title": "Product Design INTERN",
+   "location": "Redmond, WA, US",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114189",
+   "posted": "2026-12-07",
+   "body": "Overview Come build community, explore your passions and do your best work at Microsoft with thousands of University interns from every corner of the world. This opportunity will allow you to bring your aspirations, talent, potential\u2014and excitement for the journey ahead. By joining our team, you will be at the heart of envisioning, creating, and crafting what's next for Windows -- the world\u2019s most widely used desktop operating system--within a center of excellence for customer engagement. As a product design intern, you\u2019ll explore real user needs, prototype ideas, and collaborate with designers, researchers, and engineers on software experiences used around the world. You\u2019ll tackle the challenge of making powerful technology feel simple, intuitive, and accessible. This role defines specific product needs based on user insights and ideates to define solutions to meet user needs. It creates and develops design concepts and specifications that optimize the emotional and functional experience of a software. It focuses on end-to-end user experiences, empathizing and balancing experiences with business and technical tradeoffs. You will produce visual designs from concept through delivery, and support interaction designs for software-based experiences. You'll contribute to the broader design system, increasing its adoption and consistent usage. At Microsoft, Interns work on real-world projects in collaboration with teams across the world, while having fun along the way. You\u2019ll be empowered to build community, explore your passions and achieve your goals. This is your chance to bring your solutions and ideas to life while working on cutting-edge technology. Microsoft\u2019s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond. Responsibilities Seeks information about the customer through research (e.g., reads customer publications, speaks with peers and customers) to learn about their business, needs, and strategy and keeps up to date with customer business and business outcomes. Communicates customer insights to internal teams. Engages with and/or leverages relevant partners to support customer & business outcomes as appropriate. Identifies appropriate partner and jointly develops a plan for the play based on a shared understanding of the customer. Coordinates internal peers across functions to support business outcomes and enable execution of customer success through One Microsoft. Identifies and begins developing relationships with customer team members. Acts as the voice of the customer (VOC) and Partner by learning to identify and share feedback around technical capabilities, blockers, and insights that relate to the customer with internal teams (e.g., Engineering). Responds to feedback and supports positive change within Microsoft. Leverages development opportunities (e.g., mentorships, role-based resources, trainings) and builds partnerships with technical teams to build own Customer Success discipline expertise, including product and required technical skills. Qualifications Required Qualifications Currently pursuing a Bachelor's Degree in Design, Engineering, Technology, HCI, or related field Must have at least 1 semester/term remaining following the completion of the internship This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "season": "unstated",
+   "company": "Microsoft",
+   "src": "Microsoft",
+   "score": {
+    "total": 62,
+    "base": 56,
+    "fit": 21,
+    "loc": 8,
+    "traj": 19,
+    "pay": 8,
+    "rate": [
+     39.36,
+     84.45
+    ],
+    "rate_src": "company",
+    "fresh": 6,
+    "age": 5.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: product design",
+      14
+     ],
+     [
+      "est. pay $62/hr",
+      8
+     ],
+     [
+      "body: product design",
+      6
+     ],
+     [
+      "body: prototype",
+      4
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "gh:andurilindustries:5302147007",
@@ -19640,66 +19660,6 @@
    "stale": true
   },
   {
-   "id": "wk:digital-control:2A497E0393",
-   "title": "Manufacturing Engineering Intern",
-   "location": "Kent, Washington, United States",
-   "url": "https://apply.workable.com/j/2A497E0393",
-   "posted": "2026-12-05",
-   "body": "Digital Control Incorporated (DCI) is the world\u2019s leading supplier of underground locating and steering products for the horizontal directional drilling (HDD) industry. Since the introduction of this revolutionary technology 30 years ago, Digital Control has been at the forefront of trenchless technologies that enable the efficient installation of underground utilities such as fiber optic, telecom, gas, and water lines world-wide. DCI\u2019s products are valued for their durable design, ease of use and uncompromising commitment to customer service. We have an exciting opportunity for a full-time Summer 2027 Intern on the Manufacturing Design Engineering (MDE) team . This internship will be based at our headquarters in Kent, WA . As an Engineering Intern on our MDE team, you\u2019ll apply course concepts and tools to a real-world manufacturing environment. You\u2019ll gain knowledge and skills through direct exposure to the functional areas of engineering, quality, and production. You\u2019ll turn your designs into improved manufacturing systems and assist in ongoing engineering, efficiency, equipment maintenance, and technical documentation initiatives. If you\u2019re an innovative, solutions-oriented student looking for an opportunity to add meaningful expertise to your college experience, then DCI could be a perfect fit for you! What You\u2019ll Do: Collaborate with cross-functional teams to investigate and improve manufacturing processes Help design and improve custom tooling and designs Partner with engineers across multiple disciplines to develop technical designs and solutions Gather and analyze data to support efficiency and quality improvements Create and maintain technical documentation Support manufacturing engineering, automation, quality and production projects Assist with equipment maintenance program activities Present project results and recommendations to management Requirements Junior or Senior undergrad student pursuing a Mechanical or Mechatronics Engineering degree Industrial, mechanical, and electrical engineering knowledge with hands-on aptitude Strong interest in process innovation and practical experience Ability to work cross-functionally with various manufacturing and engineering groups Clear written and verbal communication, including technical writing and presentations 3D printing and/or design experience Proficiency in MS Office; familiarity with SolidWorks and Visio Strong problem-solving and critical thinking skills with attention to detail Benefits Paid internship - $27 per hour PTO (accrue 6.77 hours per bi-weekly paycheck) Paid holidays plus 1 floating holiday Free convenient parking and commuter benefits Located in a quiet business park near walking trail Why DCI? Work hard, play often... DCI employees are innovative and creative. Our open (forest-like) work environment creates free flowing conversations across all functions. We have gaming days; Lego challenges and ping pong matches to build on our creativity when one hits a roadblock. If that is not enough, our employees bring their four-legged companions (dogs) to work and can take them for a walk around the Green River trail. DCI takes pride in caring a lot about our employees. We believe that employees should not be burdened with benefits expenses, so we provide lucrative health care plans unmatched in most other companies. We also like to eat at DCI and find any excuse to celebrate the most random holidays (Pi Day, Chocolate Ice Cream Day, etc.) We have monthly catered lunches, a fully stocked snack area, sporting tickets, wellness competitions, and most importantly a team of people who will tell you that DCI is the best place they've ever worked. This is evident by our long service team and low turnover. We Celebrate Inclusion: DCI is an equal opportunity employer. Employment at DCI is based solely on a person's merit and qualifications directly related to professional competence. DCI does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. It is DCI\u2019s policy to comply with all applicable national, state and local laws pertaining to nondiscrimination and equal opportunity. The Company's EEO policy includes the full & complete support of the Company and all levels of leadership. Because it's just the right thing to do. We hope you think so, too.",
-   "season": "ok",
-   "company": "Digital Control",
-   "src": "Digital Control",
-   "score": {
-    "total": 45,
-    "base": 33,
-    "fit": 24,
-    "loc": 0,
-    "traj": 11,
-    "pay": -2,
-    "rate": [
-     27.0,
-     27.0
-    ],
-    "rate_src": "stated",
-    "fresh": 12,
-    "age": 0.9,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "body: mechatronics",
-      6
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: 3d printing",
-      4
-     ],
-     [
-      "body: solidworks",
-      4
-     ],
-     [
-      "title: manufacturing",
-      3
-     ],
-     [
-      "body: doe",
-      3
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
-  },
-  {
    "id": "wd:entegris:REQ-15866",
    "title": "Mechanical Engineering Intern - Summer 2027",
    "location": "San Luis Obispo, CA, United States of America",
@@ -20763,7 +20723,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.9,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20781,8 +20741,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00",
-   "stale": true
+   "first_seen": "2026-10-15T09:17:02+00:00"
   },
   {
    "id": "ab:persona.ai:1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
@@ -29359,6 +29318,49 @@
    "stale": true
   },
   {
+   "id": "ef:microsoft.com:200069959",
+   "title": "AV Producer INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
+   "posted": "2026-12-08",
+   "body": "Overview Microsoft Research India is looking for a creative and self-driven AV Producer Intern to support the lab's storytelling, media production, event communications and event support efforts. This role is ideal for someone passionate about video creation, content production, photography, and digital storytelling. You will work with researchers, event organizers, leadership, and communications teams to create engaging visual content that showcases research, people, events, and lab culture. You will gain hands-on experience across the media production lifecycle, from planning and recording to editing, publishing, and archiving. Responsibilities Support the planning, recording, and production of videos for research projects, talks, interviews, events, and internal communications. Assist with video editing, audio cleanup, color correction, captioning, and packaging content for approved publishing channels. Capture photographs, video footage, and b-roll during lab events, workshops, research showcases, and leadership engagements. Create short-form edits, highlight reels, thumbnails, and supporting promotional assets. Organize, archive, and maintain video, photo, project, and release-related assets using established content-management processes. Help maintain recording equipment, studio facilities, and AV inventory, including basic readiness checks and setup or teardown support. Coordinate with researchers, program managers, event leads, vendors, and communications teams to collect inputs and meet agreed production timelines. Assist in developing storyboards, scripts, interview questions, shot lists, and production plans. Support live and hybrid event production activities, including recording, dry runs, and post-event media preparation. Contribute to improving templates, documentation, production workflows, accessibility practices, and reusable content standards. Qualifications Currently pursuing a Bachelor's or Master's degree in Media, Multimedia, Mass Communication, Journalism, Design, Visual Communication, Film Production, or a related discipline. Strong interest in videography, photography, video editing, and digital storytelling. Familiarity with the video-editing platform such as Adobe Premiere Pro or Final Cut Pro. Good written and verbal communication skills. Ability to manage multiple tasks, follow production processes, and work effectively with diverse stakeholders. Strong organizational skills, attention to detail, and willingness to learn. Preferred Qualifications Experience creating videos, podcasts, reels, social content, interviews, or event coverage projects. Working knowledge of Adobe Creative Cloud applications such as Premiere Pro, After Effects, Photoshop, Illustrator, or Audition. Basic understanding of camera operation, lighting, framing, composition, and audio-recording techniques. Familiarity with Microsoft 365 applications, including Teams, SharePoint, PowerPoint, and OneDrive. Experience operating cameras, microphones, lighting equipment, or streaming and recording platforms. A portfolio, demo reel, channel, or work samples demonstrating relevant creative and technical skills. This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "season": "unstated",
+   "company": "Microsoft",
+   "src": "Microsoft",
+   "score": {
+    "total": 37,
+    "base": 28,
+    "fit": 1,
+    "loc": 0,
+    "traj": 19,
+    "pay": 8,
+    "rate": [
+     39.36,
+     84.45
+    ],
+    "rate_src": "company",
+    "fresh": 9,
+    "age": 4.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "est. pay $62/hr",
+      8
+     ],
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:57:20+00:00"
+  },
+  {
    "id": "or:fa-evmr-saasfaprod1:41935",
    "title": "New Product Introduction (NPI) Specialist Co-Op",
    "location": "United States",
@@ -31633,6 +31635,57 @@
      [
       "est. pay $32/hr",
       0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "sf:jobs.l3harris.com:1413331900",
+   "title": "Systems Engineering Intern",
+   "location": "Salt Lake City, UT, US, 84116",
+   "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Systems-Engineering-Intern-UT-84116/1413331900/",
+   "posted": "2026-12-12",
+   "body": "> Job Title: Systems Engineer Intern Job Code: 41216 Job Location: Salt Lake City, UT Job Description: Perform operational analysis and develo p concept of operations , design and implementation plans Develop test plans, procedures & cases Conduct tests and document results U se software tools, scripting and software/hardware troubleshooting Analyze systems requirements from end systems and users Supports development and evaluation of complex system designs and architectures Develop and deliver presentations to communicate design activity plans and status to internal and external customers Qualifications: Pursuing a b achelor's degree in systems engine ering , Electrical Engineering, Mechanica l Engineering, Computer Engineering, Computer Science, Physics, Mat hematics , Aviation, Aerospace Engineering , or related field Preferred Skills: Coursework and/or experience in systems engineering, systems architecture, systems analysis and design, system performance modeling, integration and/or project management, and/or model-based systems engineering Familiar with Rhapsody <span",
+   "season": "unstated",
+   "company": "L3Harris Technologies",
+   "src": "L3Harris Technologies",
+   "score": {
+    "total": 35,
+    "base": 23,
+    "fit": 12,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     24.0,
+     36.5
+    ],
+    "rate_src": "company",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: test plan",
+      6
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $30/hr",
+      0
+     ],
+     [
+      "season not stated",
+      -3
      ]
     ]
    },
@@ -34798,42 +34851,6 @@
     ]
    },
    "first_seen": "2026-11-19T17:30:39+00:00"
-  },
-  {
-   "id": "ef:microsoft.com:200069057",
-   "title": "Solution Area Specialists INTERN",
-   "location": "DE",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106748",
-   "posted": "2026-11-30",
-   "body": "Overview Program start: February 2027 Type of Employment: Student Worker (20 hours/week) Duration: 6 months Come build community, explore your passions and do your best work at Microsoft with thousands of University interns from every corner of the world. This opportunity will allow you to bring your aspirations, talent, potential\u2014and excitement for the journey ahead. As a Solution Area Specialist Student Worker, you will uncover and qualify new leads while driving consumption with both new and existing customers. You will identify customer and market needs, orchestrating deals with multiple stakeholders and positioning Microsoft solutions effectively in the evolving landscape. As a Solution Area Specialist Student Worker, you will develop and manage pipelines for territory and forecast resource needs and meet with customers on site to deepen relationships and solution development. At Microsoft, Student Workers work on real-world projects in collaboration with teams across the world, while having fun along the way. You\u2019ll be empowered to build community, explore your passions and achieve your goals. This is your chance to bring your solutions and ideas to life while working on cutting-edge technology. Microsoft\u2019s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond. Responsibilities Positions Microsoft solutions in evolving landscape through research and collaboration utilizing industry expertise to differentiate Microsoft solutions. Reaches out to peers and experienced team members within the subsidiary to gain technical knowledge in a solution area. Learns how Microsoft's 3-cloud-platform can enable digital transformation areas. Supports team members on digital transformation opportunities in an assigned area by applying established processes and activities. Identifies market and customer needs and collaborates with internal teams to devise solutions to meet those needs. Develops and manages pipeline for territory and forecasts resource needs. Meets with customers on site to deepen relationships and solution development. Qualifications Required Qualifications: Currently enrolled in a Bachelor's or Master\u2019s Degree in Information Technology, or related field. Must have at least one semester/term of school remaining following the completion of employment. You must be legally authorised to work in Germany to be eligible for this role. (Legally authorised = has citizenship or has been granted a valid visa or work permit). Proficiency in English, both written and spoken Proficiency in German, both written and spoken. Preferred Qualifications: Interest in business operations, sales management, and business performance analysis. Familiarity with sales reporting, data analysis, and performance tracking, gained through academic projects, internships, or other relevant experiences. The base pay for this internship is \u20ac 1,500.00 per month. Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here: https://careers.microsoft.com/v2/global/en/corporate-pay/interns-corporate-pay.html This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
-   "season": "ok",
-   "company": "Microsoft",
-   "src": "Microsoft",
-   "score": {
-    "total": 33,
-    "base": 27,
-    "fit": 0,
-    "loc": 0,
-    "traj": 19,
-    "pay": 8,
-    "rate": [
-     39.36,
-     84.45
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 5.9,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "est. pay $62/hr",
-      8
-     ]
-    ]
-   },
-   "first_seen": "2026-11-30T12:26:15+00:00",
-   "stale": true
   },
   {
    "id": "gh:muonspace:5253474007",
@@ -40613,57 +40630,6 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
-   "id": "sf:jobs.l3harris.com:1428462900",
-   "title": "Systems Engineering Intern",
-   "location": "Salt Lake City, UT, US, 84116",
-   "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Systems-Engineering-Intern-UT-84116/1428462900/",
-   "posted": "2026-12-06",
-   "body": "> Job Title: Intern, Systems Engineering Job Code: 41787 Job Location: Salt Lake City, UT Job Schedule: 9/80: Employees work 9 out of every 14 days \u2013 totaling 80 hours worked, and have every other Friday off Job Description: Perform operational analysis and develop concept of operations, design and implementation plans Develop test plans, procedures & cases Conduct tests and document results Use software tools, scripting and software/hardware troubleshooting Analyze systems requirements from end systems and users Supports development and evaluation of complex system designs and architectures Develop and deliver presentations to communicate design activity plans and status to internal and external customers Qualifications: Must be pursuing a Bachelor\u2019s degree in Systems Engineering, Electrical Engineering, Mechanical Engineering, Computer Engineering, Computer Science, Physics, Mathematics, Aviation, Aerospace Engineering, or related field at an accredited university. Preferred Skills: Coursework and/or experience in systems engineering, systems architecture, systems analysis and design, system performance modeling, integration and/or project management, and/or model-based systems engineering Familiar with Rhapsody <span",
-   "season": "unstated",
-   "company": "L3Harris Technologies",
-   "src": "L3Harris Technologies",
-   "score": {
-    "total": 29,
-    "base": 23,
-    "fit": 12,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     24.0,
-     36.5
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 6.3,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "body: test plan",
-      6
-     ],
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "est. pay $30/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-12T00:33:22+00:00"
-  },
-  {
    "id": "sf:jobs.l3harris.com:1428462000",
    "title": "Systems Engineering Intern (SLC, UT)",
    "location": "Salt Lake City, UT, US, 84116",
@@ -44122,7 +44088,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 10.9,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -44148,8 +44114,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-26T19:00:08+00:00",
-   "stale": true
+   "first_seen": "2026-11-26T19:00:08+00:00"
   },
   {
    "id": "wd:entegris:REQ-15856",
@@ -52655,12 +52620,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:28447",
-   "title": "Systems Engineer (Design) - Intern",
+   "id": "ef:lockheedmartin.com:28575",
+   "title": "Systems Engineer (Modeling & Simulation) - Intern",
    "location": "Moorestown, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247197",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257710",
    "posted": "2026-12-01",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin is seeking a part time Systems Engineer-Intern. In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin is seeking a part time Systems Engineer- Intern. In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
    "company": "Lockheed Martin",
    "src": "Lockheed Martin",
@@ -52706,12 +52671,12 @@
    "first_seen": "2026-12-01T21:00:46+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:28575",
-   "title": "Systems Engineer (Modeling & Simulation) - Intern",
+   "id": "ef:lockheedmartin.com:28447",
+   "title": "Systems Engineer (Design) - Intern",
    "location": "Moorestown, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257710",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247197",
    "posted": "2026-12-01",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin is seeking a part time Systems Engineer- Intern. In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin is seeking a part time Systems Engineer-Intern. In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
    "company": "Lockheed Martin",
    "src": "Lockheed Martin",
@@ -59398,45 +59363,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:18850",
-   "title": "Engineering Intern",
-   "location": "Mt Laurel Township, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477287212",
-   "posted": "2026-12-01",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin Rotary and Systems Mission in Mount Laurel, New Jersey is seeking a Systems Engineer Intern for Summer 2027. You will perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. You will have the opportunity to design, integrate/test and conduct data analysis to assess system performance of the Command, Control and Communications (C3) systems. The C3 systems perform multiple critical functions such as radar and sensor management, track filtering, track management including correlation/association, control of multiple communication links, threat evaluation and prioritization, and command of weapon systems for target engagement or assignment. The successful candidate will have experience and/or knowledge of systems engineering principles, algorithm development, and data analysis to troubleshoot and evaluate. Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Basic Qualifications Pursuing BS Degree in Engineering or related STEM field Strong organizational and time management abilities Team-based experience Able to work independently and handle confidential information appropriately Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Demonstrated analytical, applied mathematics and problem-solving skills Active security clearance Previous experience working in defense industry Previous experience in JIRA and/or Confluence Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "ok",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 18,
-    "base": 15,
-    "fit": 4,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 11.3,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-01T19:40:36+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:23188",
    "title": "Architecture or Engineering Intern",
    "location": "King of Prussia, PA, US",
@@ -59478,6 +59404,45 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:18850",
+   "title": "Engineering Intern",
+   "location": "Mt Laurel Township, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477287212",
+   "posted": "2026-12-01",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin Rotary and Systems Mission in Mount Laurel, New Jersey is seeking a Systems Engineer Intern for Summer 2027. You will perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. You will have the opportunity to design, integrate/test and conduct data analysis to assess system performance of the Command, Control and Communications (C3) systems. The C3 systems perform multiple critical functions such as radar and sensor management, track filtering, track management including correlation/association, control of multiple communication links, threat evaluation and prioritization, and command of weapon systems for target engagement or assignment. The successful candidate will have experience and/or knowledge of systems engineering principles, algorithm development, and data analysis to troubleshoot and evaluate. Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Basic Qualifications Pursuing BS Degree in Engineering or related STEM field Strong organizational and time management abilities Team-based experience Able to work independently and handle confidential information appropriately Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Demonstrated analytical, applied mathematics and problem-solving skills Active security clearance Previous experience working in defense industry Previous experience in JIRA and/or Confluence Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "ok",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 18,
+    "base": 15,
+    "fit": 4,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 11.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-01T19:40:36+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:27234",
@@ -63524,49 +63489,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:13637",
-   "title": "Sustainment Engineer Intern",
-   "location": "Jacksonville, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476935153",
-   "posted": "2026-11-30",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Typically considered a Senior. The Jacksonville (Jax) Depot is seeking a motivated, detail oriented intern to support day to day operations in a fast paced logistics and maintenance environment. Working closely with depot managers, engineers, and supply chain specialists, the intern will gain hands on experience in inventory control, equipment inspection, data analysis, and continuous improvement initiatives. This summer internship is designed to bridge classroom learning with real world applications, providing exposure to federal/industry regulations, safety protocols, and the technology platforms that keep the depot running efficiently. The intern will contribute to project teams, prepare reports for senior leadership, and help identify opportunities to streamline processes and reduce costs. Basic Qualifications \u2022 Pursuing a bachelors degree in Industrial Engineering, Systems Engineering, or a related discipline. \u2022 Experience (classroom projects, part time work, or volunteering) with inventory management systems (e.g., SAP, Oracle, Maximo) or other ERP tools. \u2022 Ability to analyze data, create dashboards, and present actionable insights to non technical audiences. Desired Skills \u2022 Basic knowledge of transportation, warehousing, or aircraft/vehicle maintenance processes. \u2022 Familiarity with Lean Six Sigma, Kaizen, or other continuous improvement methodologies. \u2022 Strong problem solving mindset; comfortable asking \u201cwhy\u201d and proposing practical solutions. \u2022 Demonstrated teamwork and collaboration in multi disciplinary groups. \u2022 High level of organizational skills with the ability to manage multiple tasks and meet deadlines. Pay Information Full-Time Salary Range: $26.81 - $30.97 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 15,
-    "base": 12,
-    "fit": 1,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     26.81,
-     30.97
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 12.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: inventor",
-      4
-     ],
-     [
-      "pay $29/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-30T21:07:15+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:26091",
    "title": "Manufacturing Intern",
    "location": "Titusville, FL, US",
@@ -63612,6 +63534,49 @@
     ]
    },
    "first_seen": "2026-11-30T16:46:43+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:13637",
+   "title": "Sustainment Engineer Intern",
+   "location": "Jacksonville, FL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476935153",
+   "posted": "2026-11-30",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Typically considered a Senior. The Jacksonville (Jax) Depot is seeking a motivated, detail oriented intern to support day to day operations in a fast paced logistics and maintenance environment. Working closely with depot managers, engineers, and supply chain specialists, the intern will gain hands on experience in inventory control, equipment inspection, data analysis, and continuous improvement initiatives. This summer internship is designed to bridge classroom learning with real world applications, providing exposure to federal/industry regulations, safety protocols, and the technology platforms that keep the depot running efficiently. The intern will contribute to project teams, prepare reports for senior leadership, and help identify opportunities to streamline processes and reduce costs. Basic Qualifications \u2022 Pursuing a bachelors degree in Industrial Engineering, Systems Engineering, or a related discipline. \u2022 Experience (classroom projects, part time work, or volunteering) with inventory management systems (e.g., SAP, Oracle, Maximo) or other ERP tools. \u2022 Ability to analyze data, create dashboards, and present actionable insights to non technical audiences. Desired Skills \u2022 Basic knowledge of transportation, warehousing, or aircraft/vehicle maintenance processes. \u2022 Familiarity with Lean Six Sigma, Kaizen, or other continuous improvement methodologies. \u2022 Strong problem solving mindset; comfortable asking \u201cwhy\u201d and proposing practical solutions. \u2022 Demonstrated teamwork and collaboration in multi disciplinary groups. \u2022 High level of organizational skills with the ability to manage multiple tasks and meet deadlines. Pay Information Full-Time Salary Range: $26.81 - $30.97 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 15,
+    "base": 12,
+    "fit": 1,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     26.81,
+     30.97
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 12.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "pay $29/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-30T21:07:15+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1455609733",
@@ -70033,46 +69998,6 @@
    "stale": true
   },
   {
-   "id": "wd:cmu:2024112",
-   "title": "Foreign Student/Scholar Advisor \u2013 Office of International Education",
-   "location": "Pittsburgh, PA, United States of America",
-   "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Foreign-Student-Scholar-Advisor---Office-of-International-Education_2024112",
-   "posted": "2026-11-03",
-   "body": "Carnegie Mellon University (CMU) is a global research university with more than 14,000 students. CMU has been a birthplace of innovation since its founding in 1900. Our award-winning faculty members are renowned for working closely with students to solve major scientific, technological and societal challenges. We put a strong emphasis on creating things\u2014from art to robots. Our students are recruited by some of the world\u2019s most innovative companies. We have campuses in Pittsburgh, Qatar and Silicon Valley, and degree-granting programs around the world, including Africa, Asia, Australia, the Middle East, Europe and Latin America. The Office of International Education (OIE) invites applications for the position of Foreign Student/Scholar Advisor. We especially welcome qualified candidates, with experience in the field, who can contribute through their work/life experiences to the diversity and excellence of the academic community. US citizenship or lawful permanent residence is required in order to be considered for this position. Core responsibilities include: Shared responsibilities for advising the 8,000+ international students and scholars on Carnegie Mellon visa documents. Performing duties focused on immigration-related matters, including immigration advising and precise record-keeping as required by federal law while following university policies and procedures. providing on-going coordination with university departments before and after student and scholar arrival, program development and implementation, policy development, advocacy, and special projects. collaborating closely with other OIE staff in addition to university colleagues in various units including academic and administrative departments, as well as with other units within Enrollment Services. Adaptability, excellence, and passion are vital qualities within Carnegie Mellon University. We are in search of a team member who can effectively interact with a varied population of internal and external partners at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work. You should demonstrate: Excellent writing, editing, and speaking skills, plus organization and keen attention to detail. Ability to work cooperatively and productively in a professional setting. Can initiate and lead, including big-picture perspective and implementation of detailed plans. Ability to work well with faculty, staff, and students throughout the university. Qualifications: Bachelor's Degree or equivalent combination of training and experience. education and relevant experience from which comparable knowledge is demonstrated may be considered. One to two years\u2019 experience in international student/scholar advising. Cross-cultural sensitivity, patience, and comfort in presenting before a large audience. Understanding of F and J non-immigrant regulations and importance of sensitive deadlines, and knowledge of SEVIS A combination of education and relevant experience from which comparable knowledge is demonstrated may be considered. Preferred Qualifications: Master's degree in relevant educational discipline and two to three years\u2019 experience in foreign student/scholar advising. Experience working, living, and/or studying abroad. Current knowledge of F, J and H-1B regulations, SEVIS functionality, reporting requirements, and Advisor duties. Experienced cross-cultural trainer and knowledge of Carnegie Mellon academic programs a plus. Requirements : Successful pre-employment background check Must be legal US citizen or US legal permanent resident (green card holder) Joining the CMU team opens the door to an array of exceptional benefits. Benefits eligible employees enjoy a wide array of benefits including comprehensive medical, prescription, dental, and vision insurance as well as a generous retirement savings program with employer contributions. Unlock your potential with tuition benefits , take well-deserved breaks with ample paid time off and observed holidays , and rest easy with life and accidental death and disability insurance. Additional perks include a free Pittsburgh Regional Transit bus pass, access to our Family Concierge Team to help navigate childcare needs, fitness center access , and much more! For a comprehensive overview of the benefits available, explore our Benefits page . At Carnegie Mellon, we value the whole package when extending offers of employment. Beyond credentials, we evaluate the role and responsibilities, your valuable work experience, and the knowledge gained through education and training. We appreciate your unique skills and the perspective you bring. Your journey with us is about more than just a job; it\u2019s about finding the perfect fit for your professional growth and personal aspirations. Are you interested in an exciting opportunity with an exceptional organization?! Apply today! Location Pittsburgh, PA Job Function Student Programs Position Type Staff \u2013 Regular Full Time/Part time Full time Pay Basis Salary More Information: Please visit \u201c Why Carnegie Mellon \u201d to learn more about becoming part of an institution inspiring innovations that change the world. Click here to view a listing of employee benefits Carnegie Mellon University is an Equal Opportunity Employer/Disability/Veteran . Statement of Assurance",
-   "season": "unstated",
-   "company": "Carnegie Mellon University (workday)",
-   "src": "Carnegie Mellon University (workday)",
-   "score": {
-    "total": 8,
-    "base": 8,
-    "fit": -3,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 0,
-    "age": 32.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "est. pay $32/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-15T20:44:37+00:00",
-   "stale": true
-  },
-  {
    "id": "ef:eaton.com:71494",
    "title": "Continuous Improvement - Intern / Co-op",
    "location": "Pinckneyville, IL, US",
@@ -72379,6 +72304,45 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "wd:cmu:2024112",
+   "title": "Foreign Student/Scholar Advisor \u2013 Office of International Education",
+   "location": "Pittsburgh, PA, United States of America",
+   "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Foreign-Student-Scholar-Advisor---Office-of-International-Education_2024112",
+   "posted": "2026-11-03",
+   "body": "Carnegie Mellon University (CMU) is a global research university with more than 14,000 students. CMU has been a birthplace of innovation since its founding in 1900. Our award-winning faculty members are renowned for working closely with students to solve major scientific, technological and societal challenges. We put a strong emphasis on creating things\u2014from art to robots. Our students are recruited by some of the world\u2019s most innovative companies. We have campuses in Pittsburgh, Qatar and Silicon Valley, and degree-granting programs around the world, including Africa, Asia, Australia, the Middle East, Europe and Latin America. The Office of International Education (OIE) invites applications for the position of Foreign Student/Scholar Advisor. We especially welcome qualified candidates, with experience in the field, who can contribute through their work/life experiences to the diversity and excellence of the academic community. US citizenship or lawful permanent residence is required in order to be considered for this position. Core responsibilities include: Shared responsibilities for advising the 8,000+ international students and scholars on Carnegie Mellon visa documents. Performing duties focused on immigration-related matters, including immigration advising and precise record-keeping as required by federal law while following university policies and procedures. providing on-going coordination with university departments before and after student and scholar arrival, program development and implementation, policy development, advocacy, and special projects. collaborating closely with other OIE staff in addition to university colleagues in various units including academic and administrative departments, as well as with other units within Enrollment Services. Adaptability, excellence, and passion are vital qualities within Carnegie Mellon University. We are in search of a team member who can effectively interact with a varied population of internal and external partners at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work. You should demonstrate: Excellent writing, editing, and speaking skills, plus organization and keen attention to detail. Ability to work cooperatively and productively in a professional setting. Can initiate and lead, including big-picture perspective and implementation of detailed plans. Ability to work well with faculty, staff, and students throughout the university. Qualifications: Bachelor's Degree or equivalent combination of training and experience. education and relevant experience from which comparable knowledge is demonstrated may be considered. One to two years\u2019 experience in international student/scholar advising. Cross-cultural sensitivity, patience, and comfort in presenting before a large audience. Understanding of F and J non-immigrant regulations and importance of sensitive deadlines, and knowledge of SEVIS A combination of education and relevant experience from which comparable knowledge is demonstrated may be considered. Preferred Qualifications: Master's degree in relevant educational discipline and two to three years\u2019 experience in foreign student/scholar advising. Experience working, living, and/or studying abroad. Current knowledge of F, J and H-1B regulations, SEVIS functionality, reporting requirements, and Advisor duties. Experienced cross-cultural trainer and knowledge of Carnegie Mellon academic programs a plus. Requirements : Successful pre-employment background check Must be legal US citizen or US legal permanent resident (green card holder) Joining the CMU team opens the door to an array of exceptional benefits. Benefits eligible employees enjoy a wide array of benefits including comprehensive medical, prescription, dental, and vision insurance as well as a generous retirement savings program with employer contributions. Unlock your potential with tuition benefits , take well-deserved breaks with ample paid time off and observed holidays , and rest easy with life and accidental death and disability insurance. Additional perks include a free Pittsburgh Regional Transit bus pass, access to our Family Concierge Team to help navigate childcare needs, fitness center access , and much more! For a comprehensive overview of the benefits available, explore our Benefits page . At Carnegie Mellon, we value the whole package when extending offers of employment. Beyond credentials, we evaluate the role and responsibilities, your valuable work experience, and the knowledge gained through education and training. We appreciate your unique skills and the perspective you bring. Your journey with us is about more than just a job; it\u2019s about finding the perfect fit for your professional growth and personal aspirations. Are you interested in an exciting opportunity with an exceptional organization?! Apply today! Location Pittsburgh, PA Job Function Student Programs Position Type Staff \u2013 Regular Full Time/Part time Full time Pay Basis Salary More Information: Please visit \u201c Why Carnegie Mellon \u201d to learn more about becoming part of an institution inspiring innovations that change the world. Click here to view a listing of employee benefits Carnegie Mellon University is an Equal Opportunity Employer/Disability/Veteran . Statement of Assurance",
+   "season": "unstated",
+   "company": "Carnegie Mellon University (workday)",
+   "src": "Carnegie Mellon University (workday)",
+   "score": {
+    "total": 4,
+    "base": 8,
+    "fit": -3,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -4,
+    "age": 39.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "est. pay $32/hr",
+      0
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-15T20:44:37+00:00"
   },
   {
    "id": "or:icfcjb:124619",
@@ -75143,10 +75107,45 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Boston Scientific",
+   "title": "Customer Care Representative Intern- Tamheer",
+   "location": "Riyadh, Riyadh Province, SA",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813430931",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Carnegie Mellon University",
    "title": "Agentic Development Intern",
    "location": "Pittsburgh, PA, United States of America",
    "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Agentic-Development-Intern_2025292-1",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Carnegie Mellon University (workday)",
+   "title": "Agentic Development Intern",
+   "location": "Pittsburgh, PA, United States of America",
+   "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Agentic-Development-Intern_2025292",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Carnegie Mellon University (workday)",
+   "title": "Athletics Personal Trainer - Athletics, Division of Student Affairs",
+   "location": "Pittsburgh, PA, United States of America",
+   "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Athletics-Personal-Trainer---Athletics--Division-of-Student-Affairs_2024623",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Carnegie Mellon University (workday)",
+   "title": "Senior Financial Administrator - Department of Student Affairs",
+   "location": "Pittsburgh, PA, United States of America",
+   "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Senior-Financial-Administrator---Department-of-Student-Affairs_2025105",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Carnegie Mellon University (workday)",
+   "title": "Student Services Specialist - The Hub, Enrollment Management",
+   "location": "Pittsburgh, PA, United States of America",
+   "url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Student-Services-Specialist---The-Hub--Enrollment-Management_2025293",
    "reason": "non-ME discipline"
   },
   {
@@ -75609,13 +75608,6 @@
    "title": "Engineering Technician Intern",
    "location": "Dayton, Minnesota, USA, United States of America",
    "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Graco",
-   "title": "Marketing Analytics Intern",
-   "location": "Dayton, Minnesota, USA (French Lake), United States of America",
-   "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Marketing-Analytics-Intern_R0023534",
    "reason": "non-ME discipline"
   },
   {
@@ -76436,6 +76428,41 @@
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "Santiago de Quer\u00e9taro, Qro., MX",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Product Management Student Worker",
+   "location": "BG, RS",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Muon Space",
