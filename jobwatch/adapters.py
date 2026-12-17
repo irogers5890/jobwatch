@@ -23,7 +23,22 @@ def _text(url):
     raise RuntimeError(f"failed after {RETRIES} tries: {last}")
 
 
+# Workday's Cloudflare front end answers HTTP 429 to every request from data-centre
+# networks (GitHub's runners included) since 2026-12. Waiting it out per request made a
+# scan outlast its 60-minute limit, so the first Workday 429 marks Workday blocked for
+# the rest of the run and every later Workday request fails at once.
+BLOCKED = {}
+BLOCK_SECONDS = 3600
+
+
+def _blocked_family(url):
+    return "workday" if "myworkdayjobs.com" in url else None
+
+
 def _req(url, data=None, headers=None):
+    fam = _blocked_family(url)
+    if fam and BLOCKED.get(fam, 0) > time.time():
+        raise RuntimeError("Workday is refusing this network (HTTP 429); skipped, last postings kept")
     h = {"User-Agent": UA, "Accept": "application/json"}
     if data is not None:
         h["Content-Type"] = "application/json"
@@ -39,6 +54,9 @@ def _req(url, data=None, headers=None):
             if e.code in (400, 401, 403, 404, 422):
                 raise RuntimeError(f"HTTP {e.code} — check slug/tenant/site") from None
             last = f"HTTP {e.code}"
+            if e.code == 429 and fam:
+                BLOCKED[fam] = time.time() + BLOCK_SECONDS
+                raise RuntimeError("Workday is refusing this network (HTTP 429); skipped, last postings kept") from None
             if e.code == 429 and waits < 6:        # Eightfold rate-limits; wait it out
                 waits += 1                         # (up to ~2.5 min) without using a retry
                 time.sleep(min(float(e.headers.get("Retry-After") or 0) or 8 * waits, 45))
@@ -598,9 +616,12 @@ def listings(c):
     import os
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "resolved.json")
     res = json.load(open(path))
-    scanned_names = {n.lower() for n, v in res.items() if v.get("board") and v["board"] != "listings"}
-    scanned_keys = {k for v in res.values() if v.get("board") and v["board"] != "listings"
-                    for k in board_dedupe_keys(v)}
+    # boards that failed this run (c["down"]) count as unscanned, so their companies'
+    # feed postings fill in while the board is unreachable
+    down = {n.lower() for n in c.get("down") or []}
+    live = {n: v for n, v in res.items() if v.get("board") and v["board"] != "listings" and n.lower() not in down}
+    scanned_names = {n.lower() for n in live}
+    scanned_keys = {k for v in live.values() for k in board_dedupe_keys(v)}
     out = []
     for feed in c.get("feeds") or LISTING_FEEDS:
         for x in _req(feed):

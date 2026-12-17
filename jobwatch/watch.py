@@ -438,6 +438,24 @@ def run(dry=False, explain=False, only=None, skip=None, quiet=False):
                 print(f"[{k:>3}/{len(todo)}] {name:<30} {v['board']:<16} {msg}", flush=True)
             results.append(r)
 
+    # boards that failed (Workday refusing the network, a site in maintenance): pull their
+    # companies' postings from the internship feed, title-only, so they are not just stale
+    down = [name for name, v, jobs, err, _ in results if err and v["board"] != "listings"]
+    feed_entry = next((n for n, v in boards if v["board"] == "listings"), None)
+    if down and feed_entry:
+        t0 = time.time()
+        try:
+            extra = ADAPTERS["listings"]({"name": feed_entry, "down": down})
+            extra = [j for j in extra if j["company"].lower() in {d.lower() for d in down}
+                     or any(j["company"].lower().startswith(d.lower().split()[0]) for d in down)]
+            results.append(("Internship feed (boards down)", {"board": "listings", "trajectory": 10},
+                            extra, None, time.time() - t0))
+            if not quiet:
+                print(f"[ + ] internship feed for {len(down)} failed boards: {len(extra)} postings", flush=True)
+        except Exception as e:
+            if not quiet:
+                print(f"[ + ] internship feed for failed boards: ERROR {e}", flush=True)
+
     # each company's stated pay, so its postings that state none can borrow it
     import statistics
     stated = {}
