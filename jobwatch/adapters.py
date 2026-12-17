@@ -548,10 +548,12 @@ LISTING_FEEDS = ["https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Inte
                  ".github/scripts/listings.json"]
 
 
-def listing_ok(x):
-    """Active, hardware, and for Summer or Fall 2027."""
+def listing_ok(x, any_category=False):
+    """Active, for Summer or Fall 2027, and in the hardware category unless any_category
+    (used for companies whose own board is unreachable: the feed files many mechanical
+    roles under other categories, and the scan's own gates drop software and grad roles)."""
     return bool(x.get("active") and x.get("is_visible", True)
-                and "hardware" in (x.get("category") or "").lower()
+                and (any_category or "hardware" in (x.get("category") or "").lower())
                 and any(t in ("Summer 2027", "Fall 2027") for t in x.get("terms") or []))
 
 
@@ -625,9 +627,9 @@ def listings(c):
     out = []
     for feed in c.get("feeds") or LISTING_FEEDS:
         for x in _req(feed):
-            if not listing_ok(x):
-                continue
             name = re.sub(r"\s*&\s*", " and ", x.get("company_name") or "").strip()
+            if not listing_ok(x, any_category=name.lower() in down):
+                continue
             b = board_from_url(x.get("url") or "")
             if name.lower() in scanned_names or (b and board_dedupe_key(b) in scanned_keys):
                 continue
