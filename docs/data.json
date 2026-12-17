@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T16:10:43+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50097331034",
- "scanned": 31449,
+ "generated": "2026-12-17T16:30:58+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50101771235",
+ "scanned": 31315,
  "boards": 361,
  "errors": [
   {
@@ -15,6 +15,12 @@
    "board": "greenhouse",
    "error": "HTTP 404 \u2014 check slug/tenant/site",
    "kept": 1
+  },
+  {
+   "company": "AMD",
+   "board": "jibe",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
   },
   {
    "company": "ASML",
@@ -467,6 +473,12 @@
    "kept": 0
   },
   {
+   "company": "Keysight Technologies",
+   "board": "jibe",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 21
+  },
+  {
    "company": "Leidos",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -689,6 +701,12 @@
    "kept": 0
   },
   {
+   "company": "Spirit AeroSystems",
+   "board": "jibe",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
+  },
+  {
    "company": "Stanley Black and Decker",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -846,14 +864,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 199,
-  "non-ME discipline": 701,
-  "outside the US": 334,
-  "master's/PhD only": 402,
-  "software / data / AI role": 703,
-  "not a student req": 27820,
-  "no Summer/Fall 2027": 213,
-  "off-target season in title": 189,
+  "no mechanical signal": 190,
+  "non-ME discipline": 686,
+  "not a student req": 27817,
+  "no Summer/Fall 2027": 202,
+  "outside the US": 324,
+  "software / data / AI role": 673,
+  "off-target season in title": 188,
+  "master's/PhD only": 367,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -4279,7 +4297,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-evmr-saasfaprod1:41816",
@@ -4784,6 +4803,69 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "sf:jobs.festo.com:1467410633",
+   "title": "Mechanical Engineer Intern",
+   "location": "",
+   "url": "https://jobs.festo.com/job/Marlborough-Mechanical-Engineer-Intern-PA-01752/1467410633/",
+   "posted": "2026-12-17",
+   "body": "> Founded in 1925, Festo Corporation is the leading worldwide supplier of automation technology and the performance leader in industrial training and education programs. For many years Festo has been providing impetus for factory automation and offers a wide product and service portfolio \u2013 from individual components to complex customized solutions and system. As a family-owned company, we act from a holistic perspective. We take responsibility for our actions globally and locally, we want to contribute to the quality of life and conservation of resources where we operate with new technologies, knowledge and education. At Festo, we hire people who continuously live our five core Values: We are Ambitious We are Determined We are Visionary We Value Each Other We are Dependable Festo is currently seeking enthusiastic Mechanical Engineering Interns to support design, prototyping, and validation activities within the LifeTech Business Unit (Laboratory Automation). This internship is a unique opportunity to work with experienced professionals in an innovative and fast-paced engineering environment. We are committed to providing our interns with hands-on, practical experience that will provide a solid foundation for continued growth in their careers. Duties and Responsibilities Design components and assemblies using CAD (Creo Parametric) Create technical production and assembly drawings. Build samples for testing, proof-of-concept models, mock-ups, and functional/appearance prototypes. Identify and interface with third-party suppliers and integrate their components into designs. Support advanced R&D initiatives and prototyping efforts in collaboration with cross-functional team members. Participate in cross-disciplinary design and development projects. Identify emerging technologies to help define future product development opportunities. Research advanced materials and manufacturing processes. Contribute to project schedules, milestones, and deliverables. Support positive team interactions to achieve program objectives. Experience and Skills Currently enrolled in a Bachelor\u2019s or Master\u2019s degree program in Mechanical Engineering or a related field. Strong CAD skills (preferably Creo Parametric). Ability to work effectively in a team-based environment. Self-motivated with a willingness to learn. Strong analytical and problem-solving skills. Flexibility and comfort working in a fast-paced, evolving environment. Basic understanding of Design for Manufacturability (DFM). Basic knowledge of functional dimensioning and geometric tolerancing (GD&T). Demonstrated knowledge of materials and common manufacturing methods. Experience with or exposure to rapid prototyping processes (e.g., 3D printing). const benefitMap = { \"en-GB\": { development: { text: \"Diverse opportunities for your development\", imgSrc: \"https://rmkcdn.successfactors.com/9645d618/bff96516-c84d-433d-9d1b-2.png\", }, team: { text: \"A strong team by your side\", imgSrc: \"https://rmkcdn.successfactors.com/9645d618/43589b04-5a79-4c9f-ac3e-5.png\", }, ideas: { text: \"Freedom to drive your ideas forward\", imgSrc: \"https://rmkcdn.successfactors.com/9645d618/e910ef53-9608-4192-8ebc-5.png\", }, solutions: { text: \"Develop innovative solutions with real impact\", imgSrc: \"https://rmkcdn.successfactors.com/9645d618/3d0e30e2-37cf-4ae7-9883-0.png\", }, network: { text: \"Be part of a global network \u2013 in a family-owned company\", imgSrc: \"https://rmkcdn.successfactors.com/9645d618/16d8e23d-2f22-4248-996d-5.png\", }, benefits: { text: \"Attractive compensation and additional benefits\", imgSrc: \"https://rmkcdn.successfactors.com/9645d618/4aa1cd8a-abd8-4a2e-8f0a-7.png\", }, }, // \"de-DE\": {}, }; function generateBenefits() { const benefitsContainer = document.querySelector(\".benefits-wrapper\"); if (!benefitsContainer) return; const benefitMapForLang = benefitMap[lang] || benefitMap[\"en-GB\"]; Object.entries(benefitMapForLang).forEach(([key, value]) => { return (benefitsContainer.innerHTML += ` ${value.text} `); }); } Your global benefits at a glance: .headline { font-size: medium; padding: 0 15px; font-family:'Festo'; font-weight: bold; } .benefits-wrapper { width: 100%; display: grid; gap: 8px; margin-bottom: 30px; } .benefit { display: grid; grid-template-columns: 30% 1fr; gap: 16px; align-items: center; } .benefit img { width: 100%; } .benefit-text { margin: 0; font-family: \"Festo\"; } .benefits-wrapper { padding: 0 15px; } @media (min-width: 600px) { .benefits-wrapper { grid-template-columns: repeat(2, 1fr); column-gap: 16px; row-gap: 24px; } } @media (min-width: 900px) { .benefits-wrapper { grid-template-columns: repeat(3, 1fr); } } .buttontext6f481ea0dab97e05 a{ border: 1px solid transparent; } .buttontext6f481ea0dab97e05 a:focus{ border: 1px dashed #999999 !important; outline: none !important; } We look forward to your application and to getting to know you! .videocomponent460399d7d3dfa87f a{ border: 1px solid transparent; } .videocomponent460399d7d3dfa87f a:focus{ border: 1px dashed #999999 !important; outline: none !important; } window.youtubevideos = window.youtubevideos || []; window.youtubevideos.push({'src':'//www.youtube-nocookie.com/embed/-xvOvYwEmww?rel=0&autoplay=0', 'alttext':'','component':'youtube460399d7d3dfa87f-xvOvYwEmww'}) /* Get page language */ const lang = document.getElementsByTagName(\"html\")[0].getAttribute(\"lang\"); console.log(\"Page language\", lang); /* Check if job page */ function checkJobPage() { if (!document.body.classList.contains(\"job-page\")) return; generateJobDetails(); generateBenefits(); } document.addEventListener(\"DOMContentLoaded\", checkJobPage); h1 { font-weight: 700; } <span",
+   "season": "unstated",
+   "company": "Festo",
+   "src": "Festo",
+   "score": {
+    "total": 72,
+    "base": 60,
+    "fit": 53,
+    "loc": 0,
+    "traj": 9,
+    "pay": -2,
+    "rate": [
+     28,
+     28
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.7,
+    "age_basis": "posted",
+    "tier": "A",
+    "why": [
+     [
+      "title: mechanical",
+      12
+     ],
+     [
+      "body: gd&t",
+      8
+     ],
+     [
+      "body: dfm",
+      7
+     ],
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "body: rapid prototyping",
+      5
+     ],
+     [
+      "title: mechanical engineer intern",
+      4
+     ],
+     [
+      "body: 3d printing",
+      4
+     ],
+     [
+      "body: prototype",
+      4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:30:58+00:00"
   },
   {
    "id": "wd:blueorigin:R71433",
@@ -5474,7 +5556,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000166047202",
@@ -10906,7 +10989,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-8372",
@@ -13135,7 +13219,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     21.38,
+     20.77,
      26.0
     ],
     "rate_src": "company",
@@ -15613,69 +15697,6 @@
    "first_seen": "2026-11-14T04:26:31+00:00"
   },
   {
-   "id": "gh:rocketlab:8042092003",
-   "title": "Ground Systems Engineering Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
-   "posted": "2026-11-02",
-   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Grounds Systems Engineering Intern based at Rocket Lab\u2019s site in Middle River, Maryland you will have the opportunity to support the team as they design, build, and implement large tooling, fixtures, and custom lift equipment to support prototype and production of Neutron. The Ground Support Equipment engineering team designs and manufactures production, test, and transport equipment in support of Neutron build and operation. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering discipline such as Manufacturing, Mechanical, Mechatronics or related discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Experience with Solidworks, SiemensNX, Creo, Catia Experience working with hand tools Familiar with structural analysis Familiar with assembling mechanical structures Computer-aided design and manufacturing (CAD/ CAM) experience ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate MD: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs Level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one component of our total rewards package at Rocket Lab. Employees may also receive company equity and access to a robust benefits package including: top tier medical HMO, PPO & a 100% company-sponsored medical HSA plan option, dental and vision coverage, 3 weeks paid vacation and 5 days sick leave per year, 11 paid holidays per year, flexible spending and dependent care savings accounts, paid parental leave, disability insurance, life insurance, and access to a 401(k) retirement plan with company match. Other perks include: discounted employee stock purchase program, and free snacks/drinks onsite. Eligibility for benefits may vary based on employment status, please check with your recruiter for a comprehensive list of the benefits available for this role. Benefit programs are subject to change at the company\u2019s discretion. Base Pay Range (MD Only) $25 \u2014 $25 USD WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
-   "season": "ok",
-   "company": "Rocket Lab",
-   "src": "Rocket Lab",
-   "score": {
-    "total": 50,
-    "base": 54,
-    "fit": 43,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     25.0,
-     25.0
-    ],
-    "rate_src": "stated",
-    "fresh": -4,
-    "age": 45.7,
-    "age_basis": "posted",
-    "tier": "A",
-    "why": [
-     [
-      "body: fixture",
-      8
-     ],
-     [
-      "body: mechatronics",
-      6
-     ],
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: prototype",
-      4
-     ],
-     [
-      "body: solidworks",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "body: creo",
-      3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-03T02:29:18+00:00"
-  },
-  {
    "id": "gh:rocketlab:8007202003",
    "title": "Ground Systems Engineering Intern Summer 2027",
    "location": "Stennis Space Center, MS",
@@ -15737,6 +15758,69 @@
     ]
    },
    "first_seen": "2026-10-20T00:40:49+00:00"
+  },
+  {
+   "id": "gh:rocketlab:8042092003",
+   "title": "Ground Systems Engineering Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+   "posted": "2026-11-02",
+   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Grounds Systems Engineering Intern based at Rocket Lab\u2019s site in Middle River, Maryland you will have the opportunity to support the team as they design, build, and implement large tooling, fixtures, and custom lift equipment to support prototype and production of Neutron. The Ground Support Equipment engineering team designs and manufactures production, test, and transport equipment in support of Neutron build and operation. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering discipline such as Manufacturing, Mechanical, Mechatronics or related discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Experience with Solidworks, SiemensNX, Creo, Catia Experience working with hand tools Familiar with structural analysis Familiar with assembling mechanical structures Computer-aided design and manufacturing (CAD/ CAM) experience ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate MD: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs Level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one component of our total rewards package at Rocket Lab. Employees may also receive company equity and access to a robust benefits package including: top tier medical HMO, PPO & a 100% company-sponsored medical HSA plan option, dental and vision coverage, 3 weeks paid vacation and 5 days sick leave per year, 11 paid holidays per year, flexible spending and dependent care savings accounts, paid parental leave, disability insurance, life insurance, and access to a 401(k) retirement plan with company match. Other perks include: discounted employee stock purchase program, and free snacks/drinks onsite. Eligibility for benefits may vary based on employment status, please check with your recruiter for a comprehensive list of the benefits available for this role. Benefit programs are subject to change at the company\u2019s discretion. Base Pay Range (MD Only) $25 \u2014 $25 USD WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
+   "season": "ok",
+   "company": "Rocket Lab",
+   "src": "Rocket Lab",
+   "score": {
+    "total": 50,
+    "base": 54,
+    "fit": 43,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     25.0,
+     25.0
+    ],
+    "rate_src": "stated",
+    "fresh": -4,
+    "age": 45.7,
+    "age_basis": "posted",
+    "tier": "A",
+    "why": [
+     [
+      "body: fixture",
+      8
+     ],
+     [
+      "body: mechatronics",
+      6
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: prototype",
+      4
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "body: creo",
+      3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-03T02:29:18+00:00"
   },
   {
    "id": "wd:vermeer:REQ-22139",
@@ -22435,7 +22519,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:lightmatter:5473822008",
@@ -23350,7 +23435,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54345",
@@ -23409,7 +23495,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:19508",
@@ -25962,7 +26049,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-20T19:24:41+00:00"
+   "first_seen": "2026-10-20T19:24:41+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.l3harris.com:1435261100",
@@ -31337,7 +31425,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:58524",
@@ -31388,7 +31477,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:55112",
@@ -31443,7 +31533,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394541",
@@ -32300,7 +32391,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:iadugs:2110",
@@ -40023,7 +40115,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:iadugs:2030",
@@ -49623,7 +49716,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:LLNL:3743990017440616",
@@ -52481,7 +52575,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54661",
@@ -52536,7 +52631,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:29912",
@@ -59826,7 +59922,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:LLNL:3743990017161656",
@@ -61810,7 +61907,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.l3harris.com:1412997200",
@@ -63121,7 +63219,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54736",
@@ -63164,7 +63263,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:29929",
@@ -66074,7 +66174,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     21.38,
+     20.77,
      26.0
     ],
     "rate_src": "company",
@@ -66096,7 +66196,7 @@
       3
      ],
      [
-      "est. pay $24/hr",
+      "est. pay $23/hr",
       -4
      ]
     ]
@@ -66291,7 +66391,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:iadugs:2026",
@@ -69249,49 +69350,6 @@
    "stale": true
   },
   {
-   "id": "ef:eaton.com:76912",
-   "title": "Manufacturing Engineer Intern - Nitrogen",
-   "location": "Davenport, IA, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240043977",
-   "posted": "2026-11-30",
-   "body": "Eaton\u2019s AER MSD Mission System Division division is currently seeking a Manufacturing Engineer Intern - Nitrogen. The hourly rate for this position is $20.77 - $25.96 per hour. Please note the salary information shown above is a general guideline only. Salaries are based upon candidate skills, experience, and qualifications, as well as market and business considerations. What you\u2019ll do: Key Responsibilities: \u2022 Work on integrated product teams to improve manufacturing processes and procedures \u2022 Participate in capacity improvement, cost-out and/or lean manufacturing projects, analyzing proposed improvements and implementing change \u2022 Update work instructions and procedures to improve the manufacturing process Qualifications: Basic Qualifications: Must be actively enrolled in a bachelor's degree program in engineering or another STEM field at an accredited institution Must be legally authorized to work in the United States without company sponsorship now or in the future Minimum cumulative GPA of 3.0 or higher (please don't round) This position requires use of information or access to hardware which is subject to Export Administration Regulations (EAR) and International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR/EAR or have the ability to be authorized under licenses from Department of State and Department of Commerce. ITAR defines a U.S. person as a U.S. Citizen, U.S. Permanent Resident (i.e. 'Green Card Holder'), Political Asylee, or Refugee Preferred Qualifications: \u2022 Junior/Senior standing towards Bachelor\u2019s Degree in ABET accredited \u2022 Industrial, Manufacturing, or Mechanical Engineering program \u2022 Prior related internship or work experience \u2022 Hands on experience with aircraft or aircraft systems All positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related competencies, and all candidates\u2019 privacy rights and data security will be protected in accordance with applicable laws. We are committed to ensuring equal employment opportunities for all job applicants and employees. Employment decisions are based upon job-related reasons regardless of an applicant's race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, marital status, genetic information, protected veteran status, or any other status protected by law. Eaton believes in second chance employment. Qualified applicants with arrest or conviction history will be considered regardless of their arrest or conviction history, consistent with the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act and other local laws. You do not need to disclose your conviction history or participate in a background check until a conditional job offer is made to you. After making a conditional offer and running a background check, if Eaton is concerned about conviction that is directly related to the job, you will be given the chance to explain the circumstances surrounding the conviction, provide mitigating evidence, or challenge the accuracy of the background report. To request disability-related reasonable accommodation to assist you in your job search, application, or interview process, please call us at 1-800-836-6345 to discuss your specific need. Only accommodation requests will be accepted by this phone number.",
-   "season": "unstated",
-   "company": "Eaton",
-   "src": "Eaton",
-   "score": {
-    "total": 11,
-    "base": 8,
-    "fit": 0,
-    "loc": 0,
-    "traj": 12,
-    "pay": -4,
-    "rate": [
-     20.77,
-     25.96
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 17.7,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: manufacturing",
-      3
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $23/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-11-30T15:26:36+00:00"
-  },
-  {
    "id": "ef:eaton.com:76984",
    "title": "Manufacturing Engineer Intern - Oxygen",
    "location": "Davenport, IA, US",
@@ -69333,6 +69391,49 @@
     ]
    },
    "first_seen": "2026-12-01T10:44:32+00:00"
+  },
+  {
+   "id": "ef:eaton.com:76912",
+   "title": "Manufacturing Engineer Intern - Nitrogen",
+   "location": "Davenport, IA, US",
+   "url": "https://eaton.eightfold.ai/careers/job/687240043977",
+   "posted": "2026-11-30",
+   "body": "Eaton\u2019s AER MSD Mission System Division division is currently seeking a Manufacturing Engineer Intern - Nitrogen. The hourly rate for this position is $20.77 - $25.96 per hour. Please note the salary information shown above is a general guideline only. Salaries are based upon candidate skills, experience, and qualifications, as well as market and business considerations. What you\u2019ll do: Key Responsibilities: \u2022 Work on integrated product teams to improve manufacturing processes and procedures \u2022 Participate in capacity improvement, cost-out and/or lean manufacturing projects, analyzing proposed improvements and implementing change \u2022 Update work instructions and procedures to improve the manufacturing process Qualifications: Basic Qualifications: Must be actively enrolled in a bachelor's degree program in engineering or another STEM field at an accredited institution Must be legally authorized to work in the United States without company sponsorship now or in the future Minimum cumulative GPA of 3.0 or higher (please don't round) This position requires use of information or access to hardware which is subject to Export Administration Regulations (EAR) and International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR/EAR or have the ability to be authorized under licenses from Department of State and Department of Commerce. ITAR defines a U.S. person as a U.S. Citizen, U.S. Permanent Resident (i.e. 'Green Card Holder'), Political Asylee, or Refugee Preferred Qualifications: \u2022 Junior/Senior standing towards Bachelor\u2019s Degree in ABET accredited \u2022 Industrial, Manufacturing, or Mechanical Engineering program \u2022 Prior related internship or work experience \u2022 Hands on experience with aircraft or aircraft systems All positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related competencies, and all candidates\u2019 privacy rights and data security will be protected in accordance with applicable laws. We are committed to ensuring equal employment opportunities for all job applicants and employees. Employment decisions are based upon job-related reasons regardless of an applicant's race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, marital status, genetic information, protected veteran status, or any other status protected by law. Eaton believes in second chance employment. Qualified applicants with arrest or conviction history will be considered regardless of their arrest or conviction history, consistent with the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act and other local laws. You do not need to disclose your conviction history or participate in a background check until a conditional job offer is made to you. After making a conditional offer and running a background check, if Eaton is concerned about conviction that is directly related to the job, you will be given the chance to explain the circumstances surrounding the conviction, provide mitigating evidence, or challenge the accuracy of the background report. To request disability-related reasonable accommodation to assist you in your job search, application, or interview process, please call us at 1-800-836-6345 to discuss your specific need. Only accommodation requests will be accepted by this phone number.",
+   "season": "unstated",
+   "company": "Eaton",
+   "src": "Eaton",
+   "score": {
+    "total": 11,
+    "base": 8,
+    "fit": 0,
+    "loc": 0,
+    "traj": 12,
+    "pay": -4,
+    "rate": [
+     20.77,
+     25.96
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 17.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: manufacturing",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $23/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-30T15:26:36+00:00"
   },
   {
    "id": "wd:hitachi:R0144978",
@@ -69521,7 +69622,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:396158",
@@ -72218,7 +72320,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     21.38,
+     20.77,
      26.0
     ],
     "rate_src": "company",
@@ -72240,7 +72342,7 @@
       -3
      ],
      [
-      "est. pay $24/hr",
+      "est. pay $23/hr",
       -4
      ]
     ]
@@ -76210,7 +76312,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     21.38,
+     20.77,
      26.0
     ],
     "rate_src": "company",
@@ -76228,7 +76330,7 @@
       -3
      ],
      [
-      "est. pay $24/hr",
+      "est. pay $23/hr",
       -4
      ]
     ]
@@ -77774,6 +77876,13 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Eaton",
+   "title": "Supply Chain Management Intern",
+   "location": "Davenport, IA, US",
+   "url": "https://eaton.eightfold.ai/careers/job/687240055852",
+   "reason": "non-ME discipline"
+  },
+  {
    "company": "Emerson",
    "title": "Customer Experience Intern",
    "location": "Austin, TX, United States",
@@ -78362,97 +78471,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Keysight Technologies",
-   "title": "DevSecOps, Intern",
-   "location": "Colorado Springs, Colorado",
-   "url": "https://jobs.keysight.com/careers-home/jobs/55072",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Intern - Optics Customer Success",
-   "location": "Sacramento, California; Boston, Massachusetts; Pasadena, California; Santa Clara, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/55188",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Marketing Coordinator Intern",
-   "location": "Santa Clara, California; Holmdel, New Jersey",
-   "url": "https://jobs.keysight.com/careers-home/jobs/54662",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "R&D Electrical Engineering, Intern",
-   "location": "Colorado Springs, Colorado",
-   "url": "https://jobs.keysight.com/careers-home/jobs/54664",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "R&D RF/Microwave Engineer Intern",
-   "location": "Calabasas, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/54644",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Service Calibration Intern",
-   "location": "Roseville, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/54719",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Service Calibration Intern",
-   "location": "Roseville, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/54718",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Signal Monitoring & Signal Intelligence Internship",
-   "location": "Santa Rosa, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/59379",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Solutions Engineering, Intern",
-   "location": "Santa Clara, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/55091",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Wireless Engineer,  Intern",
-   "location": "San Diego, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/63869",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Wireless Engineer, Intern",
-   "location": "Santa Clara, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/63868",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Wireless Engineer, Intern",
-   "location": "Santa Rosa, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/63867",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Keysight Technologies",
-   "title": "Wireless Engineer, Intern",
-   "location": "Santa Rosa, California",
-   "url": "https://jobs.keysight.com/careers-home/jobs/63504",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "L3Harris Technologies",
    "title": "Electrical Engineer Intern",
    "location": "Clifton, NJ, US, 07014",
@@ -78623,15 +78641,15 @@
   {
    "company": "Lightmatter",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Boston, MA; Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
    "reason": "non-ME discipline"
   },
   {
    "company": "Lightmatter",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
+   "location": "Boston, MA; Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
    "reason": "non-ME discipline"
   },
   {
@@ -79294,13 +79312,6 @@
   },
   {
    "company": "Ralliant",
-   "title": "Financial Planning & Analysis (FP&A) Intern - Summer 2027",
-   "location": "Beaverton, OR, United States",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10596",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Ralliant",
    "title": "Supply Chain & Procurement Intern - Summer 2027",
    "location": "Plainville, CT, United States",
    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10679",
@@ -79750,15 +79761,15 @@
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
    "reason": "non-ME discipline"
   },
   {
@@ -79785,13 +79796,6 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
    "reason": "non-ME discipline"
@@ -79801,6 +79805,13 @@
    "title": "Supply Chain Intern Summer 2027",
    "location": "Middle River, MD",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
