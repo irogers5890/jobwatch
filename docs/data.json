@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T16:02:25+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50092170081",
- "scanned": 31200,
+ "generated": "2026-12-17T16:10:43+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50097331034",
+ "scanned": 31449,
  "boards": 361,
  "errors": [
   {
@@ -161,12 +161,6 @@
    "kept": 3
   },
   {
-   "company": "Boston Metal",
-   "board": "workable",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 0
-  },
-  {
    "company": "Bracco",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -243,12 +237,6 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 0
-  },
-  {
-   "company": "Digital Control",
-   "board": "workable",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 1
   },
   {
    "company": "Donaldson",
@@ -533,12 +521,6 @@
    "kept": 25
   },
   {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 4
-  },
-  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -791,12 +773,6 @@
    "kept": 5
   },
   {
-   "company": "Umbra",
-   "board": "workable",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 0
-  },
-  {
    "company": "Vermeer",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -870,12 +846,12 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 187,
-  "non-ME discipline": 681,
-  "outside the US": 329,
-  "master's/PhD only": 381,
-  "software / data / AI role": 594,
-  "not a student req": 27754,
+  "no mechanical signal": 199,
+  "non-ME discipline": 701,
+  "outside the US": 334,
+  "master's/PhD only": 402,
+  "software / data / AI role": 703,
+  "not a student req": 27820,
   "no Summer/Fall 2027": 213,
   "off-target season in title": 189,
   "degree-level blocker": 1
@@ -8496,8 +8472,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -13160,7 +13135,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     20.77,
+     21.38,
      26.0
     ],
     "rate_src": "company",
@@ -14685,7 +14660,7 @@
     "fresh": 6,
     "age": 9.7,
     "age_basis": "posted",
-    "tier": "A",
+    "tier": "B",
     "why": [
      [
       "body: root cause",
@@ -14704,7 +14679,7 @@
       4
      ],
      [
-      "body: 3d printing",
+      "body: verification",
       4
      ],
      [
@@ -14721,7 +14696,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-10T20:37:40+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "gh:formlabs:8161800",
@@ -20547,6 +20522,50 @@
    "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
+   "id": "ls:a0cb4ae7-f3b0-46e6-837b-2e442908bf9b",
+   "listing_only": true,
+   "company": "NVIDIA",
+   "title": "Autonomous Vehicles and Robotics Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+   "posted": "2026-08-19",
+   "body": "Autonomous Vehicles and Robotics Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 45,
+    "base": 53,
+    "fit": 23,
+    "loc": 8,
+    "traj": 20,
+    "pay": 2,
+    "rate": [
+     52,
+     52
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 120.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: robotics",
+      9
+     ],
+     [
+      "est. pay $52/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
    "id": "gh:andurilindustries:5257690007",
    "title": "2027 Systems Engineer Intern",
    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
@@ -25314,6 +25333,46 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "ls:09883111-1a30-42d3-96e7-8e745b882866",
+   "listing_only": true,
+   "company": "ASML",
+   "title": "Operational Efficiency Engineer Intern",
+   "location": "San Diego, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
+   "posted": "2026-12-01",
+   "body": "Operational Efficiency Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 41,
+    "base": 38,
+    "fit": 14,
+    "loc": 5,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     44,
+     44
+    ],
+    "rate_src": "trajectory",
+    "fresh": 3,
+    "age": 16.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $44/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
    "id": "wd:asml:J-00358432",
    "title": "Internship - FSE",
    "location": "Dallas, TX, USA, United States of America",
@@ -27951,6 +28010,94 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
+   "listing_only": true,
+   "company": "ASML",
+   "title": "Proto Operations Engineer Intern",
+   "location": "Wilton, CT",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
+   "posted": "2026-12-08",
+   "body": "Proto Operations Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 39,
+    "base": 33,
+    "fit": 14,
+    "loc": 0,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     44,
+     44
+    ],
+    "rate_src": "trajectory",
+    "fresh": 6,
+    "age": 9.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $44/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
+   "id": "ls:c88f2475-ca40-43c0-a5d4-eec34a0d8d5e",
+   "listing_only": true,
+   "company": "HP Inc.",
+   "title": "Personal Systems Engineering Intern",
+   "location": "Spring, TX",
+   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404",
+   "posted": "2026-11-23",
+   "body": "Personal Systems Engineering Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 39,
+    "base": 39,
+    "fit": 23,
+    "loc": 0,
+    "traj": 14,
+    "pay": 2,
+    "rate": [
+     40,
+     40
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 24.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $40/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
    "id": "wd:asml:J-00357869",
@@ -33010,6 +33157,46 @@
    "first_seen": "2026-11-21T16:33:10+00:00"
   },
   {
+   "id": "ls:bdfd9295-6ecb-4e65-944a-d1c5943d2d41",
+   "listing_only": true,
+   "company": "Draper",
+   "title": "Simulation Engineer Intern",
+   "location": "Cambridge, MA",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+   "posted": "2026-11-24",
+   "body": "Simulation Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 35,
+    "base": 35,
+    "fit": 14,
+    "loc": 8,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 23.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
    "id": "ls:e55aaa90-b753-4297-92ee-e5b2204a1c52",
    "listing_only": true,
    "company": "Saab",
@@ -33052,6 +33239,50 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ls:86986b0a-d325-48fc-a76a-2a19e27b7677",
+   "listing_only": true,
+   "company": "HP Inc.",
+   "title": "Personal Systems Engineer Intern",
+   "location": "Spring, TX",
+   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
+   "posted": "2026-11-23",
+   "body": "Personal Systems Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 35,
+    "base": 35,
+    "fit": 19,
+    "loc": 0,
+    "traj": 14,
+    "pay": 2,
+    "rate": [
+     40,
+     40
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 24.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "est. pay $40/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
    "id": "sf:careers.agcocorp.com:1257794000",
@@ -37204,6 +37435,50 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "ls:7bba44fc-29f8-4cbe-8b36-2735184c82cf",
+   "listing_only": true,
+   "company": "Johnson Controls",
+   "title": "Digital Engineering Intern",
+   "location": "New Freedom, PA",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512",
+   "posted": "2026-12-03",
+   "body": "Digital Engineering Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 29,
+    "fit": 18,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 3,
+    "age": 14.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
    "id": "wd:alfalaval:JR0049960",
    "title": "HSS Automation Engineer Intern",
    "location": "Warminster, PA, United States of America",
@@ -41085,45 +41360,6 @@
    "stale": true
   },
   {
-   "id": "ef:eaton.com:79433",
-   "title": "Co-op: Design Engineer Fall 2027",
-   "location": "Jackson, MS, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240740625",
-   "posted": "2026-12-15",
-   "body": "",
-   "season": "ok",
-   "company": "Eaton",
-   "src": "Eaton",
-   "score": {
-    "total": 29,
-    "base": 20,
-    "fit": 12,
-    "loc": 0,
-    "traj": 12,
-    "pay": -4,
-    "rate": [
-     20.77,
-     25.96
-    ],
-    "rate_src": "company",
-    "fresh": 9,
-    "age": 2.7,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: design engineer",
-      12
-     ],
-     [
-      "est. pay $23/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T15:42:19+00:00"
-  },
-  {
    "id": "wd:entegris:REQ-15878",
    "title": "Quality Engineering Intern",
    "location": "Chaska, MN, United States of America",
@@ -42458,6 +42694,50 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "ls:097e5358-9e45-41e0-86bc-5289976e1828",
+   "listing_only": true,
+   "company": "Booz Allen",
+   "title": "Systems Engineer Intern - Summer Games",
+   "location": "San Diego, CA",
+   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366",
+   "posted": "2026-09-01",
+   "body": "Systems Engineer Intern - Summer Games. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 29,
+    "base": 37,
+    "fit": 19,
+    "loc": 5,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 107.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
    "id": "ls:b3c4fc62-5cbd-42be-b9b8-29d4c01e63ff",
    "listing_only": true,
    "company": "Rockwell Automation",
@@ -42500,6 +42780,50 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ls:ec960685-32ba-4b85-a1ed-2584192d31aa",
+   "listing_only": true,
+   "company": "GlobalFoundries",
+   "title": "Systems Engineer Intern",
+   "location": "Richardson, TX",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineering-Intern--Summer-2027-_JR-2604045",
+   "posted": "2026-11-10",
+   "body": "Systems Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 29,
+    "base": 33,
+    "fit": 19,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -4,
+    "age": 37.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
    "id": "ab:Antares:0ba5a72f-35b5-451e-b05a-8f96c9d3101e",
@@ -44294,6 +44618,46 @@
    "first_seen": "2026-11-19T23:49:15+00:00"
   },
   {
+   "id": "ls:42bdd847-2571-4cca-801f-b1585ae84011",
+   "listing_only": true,
+   "company": "Entegris",
+   "title": "Materials Solutions Engineer Intern",
+   "location": "Aurora, IL",
+   "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856",
+   "posted": "2026-11-16",
+   "body": "Materials Solutions Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 28,
+    "base": 28,
+    "fit": 14,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 31.7,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
    "id": "wd:ag:JR10452454",
    "title": "Summer Internship - Field Service / Customer Support",
    "location": "Herndon Area, VA, United States of America",
@@ -45125,58 +45489,6 @@
     ]
    },
    "first_seen": "2026-11-12T04:13:50+00:00",
-   "stale": true
-  },
-  {
-   "id": "wk:digital-control:A481153EA8",
-   "title": "Quality Control Intern",
-   "location": "Kent, Washington, United States",
-   "url": "https://apply.workable.com/j/A481153EA8",
-   "posted": "2026-11-25",
-   "body": "Digital Control Incorporated (DCI) is the world\u2019s leading supplier of underground locating and steering products for the horizontal directional drilling (HDD) industry. Since the introduction of this revolutionary technology 30 years ago, Digital Control has been at the forefront of trenchless technologies that enable the efficient installation of underground utilities such as fiber optic, telecom, gas, and water lines world-wide. DCI\u2019s products are valued for their durable design, ease of use and uncompromising commitment to customer service. We have an exciting opportunity on the Manufacturing team for a full-time Summer 2027 Intern . This internship will be based out of our headquarters in Kent, WA. We are seeking a motivated Quality Control Intern to join our Quality and Manufacturing department to help drive continuous improvement across our manufacturing operations. You will develop knowledge about our product line through direct exposure to functional areas of engineering, quality, and production. Working closely with the Quality and Manufacturing teams, the intern will apply Lean and quality principles to real production challenges, from improving workplace organization to analyzing quality data and streamlining processes. This role offers hands-on experience on the production floor and the chance to see recommendations through from assessment to presentation. What You\u2019ll Do: Lead continuous-improvement projects aligned with Lean Manufacturing and Quality Management principles, from assessment through recommendations Assess production and assembly areas and support workplace organization and visual management improvements Gather and analyze quality data to identify trends, recurring issues, and root causes Recommend corrective and preventive actions to improve product quality and reduce waste Implement visual management improvements such as workstation organization, labeling, shadow boards, and standardized storage locations Use quality tools such as Pareto analysis, 5-Why investigations, and fishbone diagrams to identify root causes of recurring defects Evaluate manufacturing processes to identify inefficiencies and opportunities to improve throughput and lead times Collaborate with operators, technicians, engineers, supervisors, and management Present findings and recommendations to the Quality and Manufacturing management Requirements Junior or Senior level undergrad student pursuing a Bachelor\u2019s degree in Industrial Engineering, Manufacturing Engineering, Mechanical Engineering, Quality Engineering, Supply Chain and Operations Management, or related field. Proficiency in MS Office, familiarity with SolidWorks and Visio Ability to work cross-functionally with various manufacturing and engineering groups Strong analytical and problem-solving skills Strong written and verbal communication skills Preferred Qualifications: Completed Coursework in Lean Manufacturing, Quality Systems, Statistics, or Operations Management Familiarity with Lean tools such as 5S, Value Stream Mapping, or Kaizen concepts Experience using statistical or quality improvement methods Benefits Paid internship: $24 - 27 per hour PTO (accrue 6.77 hours per bi-weekly paycheck) Paid holidays plus 1 floating holiday Free convenient parking and commuter benefits Located in a quiet business park near walking trail Why DCI? Work hard, play often... DCI employees are innovative and creative. Our open (forest-like) work environment creates free flowing conversations across all functions. We have gaming days; Lego challenges and ping pong matches to build on our creativity when one hits a roadblock. If that is not enough, our employees bring their four-legged companions (dogs) to work and can take them for a walk around the Green River trail. DCI takes pride in caring a lot about our employees. We believe that employees should not be burdened with benefits expenses, so we provide lucrative health care plans unmatched in most other companies. We also like to eat at DCI and find any excuse to celebrate the most random holidays (Pi Day, Chocolate Ice Cream Day, etc.) We have monthly catered lunches, a fully stocked snack area, sporting tickets, wellness competitions, and most importantly a team of people who will tell you that DCI is the best place they've ever worked. This is evident by our long service team and low turnover. We Celebrate Inclusion: DCI is an equal opportunity employer. Employment at DCI is based solely on a person's merit and qualifications directly related to professional competence. DCI does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. It is DCI\u2019s policy to comply with all applicable national, state and local laws pertaining to nondiscrimination and equal opportunity. The Company's EEO policy includes the full & complete support of the Company and all levels of leadership. Because it's just the right thing to do. We hope you think so, too.",
-   "season": "ok",
-   "company": "Digital Control",
-   "src": "Digital Control",
-   "score": {
-    "total": 27,
-    "base": 24,
-    "fit": 17,
-    "loc": 0,
-    "traj": 11,
-    "pay": -4,
-    "rate": [
-     24.0,
-     24.0
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 17.4,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: root cause",
-      7
-     ],
-     [
-      "body: solidworks",
-      4
-     ],
-     [
-      "title: quality",
-      3
-     ],
-     [
-      "body: doe",
-      3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-11-26T19:00:08+00:00",
    "stale": true
   },
   {
@@ -46775,6 +47087,46 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ls:4dcd82b7-38d8-4c45-b11f-1d0b3a75a1d0",
+   "listing_only": true,
+   "company": "GE Vernova",
+   "title": "Project Engineer Intern - Summer 2027",
+   "location": "Bellevue, WA",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-1",
+   "posted": "2026-08-21",
+   "body": "Project Engineer Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 27,
+    "base": 35,
+    "fit": 14,
+    "loc": 8,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 118.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
    "id": "ph:jobs.baesystems.com:131389BR",
@@ -50280,6 +50632,57 @@
    "stale": true
   },
   {
+   "id": "wk:digital-control:A481153EA8",
+   "title": "Quality Control Intern",
+   "location": "Kent, Washington, United States",
+   "url": "https://apply.workable.com/j/A481153EA8",
+   "posted": "2026-11-25",
+   "body": "Digital Control Incorporated (DCI) is the world\u2019s leading supplier of underground locating and steering products for the horizontal directional drilling (HDD) industry. Since the introduction of this revolutionary technology 30 years ago, Digital Control has been at the forefront of trenchless technologies that enable the efficient installation of underground utilities such as fiber optic, telecom, gas, and water lines world-wide. DCI\u2019s products are valued for their durable design, ease of use and uncompromising commitment to customer service. We have an exciting opportunity on the Manufacturing team for a full-time Summer 2027 Intern . This internship will be based out of our headquarters in Kent, WA. We are seeking a motivated Quality Control Intern to join our Quality and Manufacturing department to help drive continuous improvement across our manufacturing operations. You will develop knowledge about our product line through direct exposure to functional areas of engineering, quality, and production. Working closely with the Quality and Manufacturing teams, the intern will apply Lean and quality principles to real production challenges, from improving workplace organization to analyzing quality data and streamlining processes. This role offers hands-on experience on the production floor and the chance to see recommendations through from assessment to presentation. What You\u2019ll Do: Lead continuous-improvement projects aligned with Lean Manufacturing and Quality Management principles, from assessment through recommendations Assess production and assembly areas and support workplace organization and visual management improvements Gather and analyze quality data to identify trends, recurring issues, and root causes Recommend corrective and preventive actions to improve product quality and reduce waste Implement visual management improvements such as workstation organization, labeling, shadow boards, and standardized storage locations Use quality tools such as Pareto analysis, 5-Why investigations, and fishbone diagrams to identify root causes of recurring defects Evaluate manufacturing processes to identify inefficiencies and opportunities to improve throughput and lead times Collaborate with operators, technicians, engineers, supervisors, and management Present findings and recommendations to the Quality and Manufacturing management Requirements Junior or Senior level undergrad student pursuing a Bachelor\u2019s degree in Industrial Engineering, Manufacturing Engineering, Mechanical Engineering, Quality Engineering, Supply Chain and Operations Management, or related field. Proficiency in MS Office, familiarity with SolidWorks and Visio Ability to work cross-functionally with various manufacturing and engineering groups Strong analytical and problem-solving skills Strong written and verbal communication skills Preferred Qualifications: Completed Coursework in Lean Manufacturing, Quality Systems, Statistics, or Operations Management Familiarity with Lean tools such as 5S, Value Stream Mapping, or Kaizen concepts Experience using statistical or quality improvement methods Benefits Paid internship: $24 - 27 per hour PTO (accrue 6.77 hours per bi-weekly paycheck) Paid holidays plus 1 floating holiday Free convenient parking and commuter benefits Located in a quiet business park near walking trail Why DCI? Work hard, play often... DCI employees are innovative and creative. Our open (forest-like) work environment creates free flowing conversations across all functions. We have gaming days; Lego challenges and ping pong matches to build on our creativity when one hits a roadblock. If that is not enough, our employees bring their four-legged companions (dogs) to work and can take them for a walk around the Green River trail. DCI takes pride in caring a lot about our employees. We believe that employees should not be burdened with benefits expenses, so we provide lucrative health care plans unmatched in most other companies. We also like to eat at DCI and find any excuse to celebrate the most random holidays (Pi Day, Chocolate Ice Cream Day, etc.) We have monthly catered lunches, a fully stocked snack area, sporting tickets, wellness competitions, and most importantly a team of people who will tell you that DCI is the best place they've ever worked. This is evident by our long service team and low turnover. We Celebrate Inclusion: DCI is an equal opportunity employer. Employment at DCI is based solely on a person's merit and qualifications directly related to professional competence. DCI does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. It is DCI\u2019s policy to comply with all applicable national, state and local laws pertaining to nondiscrimination and equal opportunity. The Company's EEO policy includes the full & complete support of the Company and all levels of leadership. Because it's just the right thing to do. We hope you think so, too.",
+   "season": "ok",
+   "company": "Digital Control",
+   "src": "Digital Control",
+   "score": {
+    "total": 24,
+    "base": 24,
+    "fit": 17,
+    "loc": 0,
+    "traj": 11,
+    "pay": -4,
+    "rate": [
+     24.0,
+     24.0
+    ],
+    "rate_src": "stated",
+    "fresh": 0,
+    "age": 22.7,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: root cause",
+      7
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-26T19:00:08+00:00"
+  },
+  {
    "id": "wd:entegris:REQ-15875",
    "title": "Product Development Engineering Intern",
    "location": "Chaska, MN, United States of America",
@@ -51530,6 +51933,50 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:b8511dba-1f6c-40d2-b3b7-e50e87163026",
+   "listing_only": true,
+   "company": "Booz Allen",
+   "title": "Systems Engineer Intern - University",
+   "location": "Colorado Springs, CO",
+   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University---2027-Summer-Games-Systems-Engineer-Intern---Colorado-Springs--CO_R0248368",
+   "posted": "2026-09-01",
+   "body": "Systems Engineer Intern - University. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 24,
+    "base": 32,
+    "fit": 19,
+    "loc": 0,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 107.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
    "id": "ls:a24fa92a-b961-4436-95e4-01e762b32a0b",
@@ -62290,53 +62737,6 @@
    "stale": true
   },
   {
-   "id": "ef:eaton.com:79348",
-   "title": "Manufacturing Quality Engineer Co-op",
-   "location": "East Providence, RI, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240717184",
-   "posted": "2026-12-08",
-   "body": "",
-   "season": "unstated",
-   "company": "Eaton",
-   "src": "Eaton",
-   "score": {
-    "total": 17,
-    "base": 11,
-    "fit": 3,
-    "loc": 0,
-    "traj": 12,
-    "pay": -4,
-    "rate": [
-     20.77,
-     25.96
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 9.7,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: quality",
-      3
-     ],
-     [
-      "title: manufacturing",
-      3
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $23/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
    "id": "wd:entegris:REQ-15852",
    "title": "Continuous Improvement Intern",
    "location": "Bloomington, MN, United States of America",
@@ -65657,24 +66057,24 @@
    "stale": true
   },
   {
-   "id": "ef:eaton.com:79302",
-   "title": "Manufacturing Engineer Co-op",
-   "location": "East Providence, RI, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240712094",
-   "posted": "2026-12-08",
-   "body": "",
-   "season": "unstated",
+   "id": "ef:eaton.com:73119",
+   "title": "Manufacturing Engineer Co-op - Fall 2027",
+   "location": "Sumter, SC, US",
+   "url": "https://eaton.eightfold.ai/careers/job/687239185228",
+   "posted": "2026-09-18",
+   "body": "What you\u2019ll do: Position Overview: Fall 2027 Start Date: Sophomore - $22.15, Junior - $24.92, Senior - $27.69 The Manufacturing Engineer Co-Op is responsible for providing assistance to the commercial products and assemblies (CPA) engineering team to develop solutions for product and manufacturing problems. This position will contribute to the manufacturing product line with involvement from project initiation thru manufacturing launch, plus ongoing developments. This position will work closely with the Engineering Manager, Program Manager, other Manufacturing Engineers and System Architects, Electrical Engineers, Product Line Marketing Manager, and Operations team members, Sourcing and Manufacturing personnel to support and continuously improve the product line. What you\u2019ll do: \u2022 Provide assistance to line and staff personnel in order to develop solutions for product and manufacturing problems for a complete line of apparatus. \u2022 Assist in training and development of personnel. Assemble, verify, and analyze the results of others, prepare reports and present findings. \u2022 Initiate and prepare specifications for products, equipment, tooling, processes, and systems to obtain optimum cost and quality manufacturability. \u2022 Implement and utilize strategies to ensure concurrent engineering and design for manufacturing concepts with the design engineering team. \u2022 Investigate and develop understanding of new technologies and processes and be able to assess these from a broad perspective in terms of the impact of the total business. \u2022 Design, develop, justify, and guide the installation of new engineering concepts, equipment, tooling, processes, and systems through appropriate procedures so that optimum manufacturing cost can be achieved and maintained. \u2022 Maintain an understanding of JIT, Lean & Agile Manufacturing, Kaizen, TQM, Poka-Yoke and cPQI. \u2022 Participate in project management and engaging with multi-disciplined teams to achieve goals using ProLaunch and other project management tools. \u2022 Participate in Voice of the Customer (VOC) product and market requirements research. \u2022 Ensure timely completion to project commitment dates. \u2022 Other duties, projects as assigned. Qualifications: Basic Qualifications: \u2022 Actively enrolled in a bachelor\u2019s degree or master\u2019s degree program in Mechanical, Electrical, Industrial, or Manufacturing Engineering. \u2022 Minimum of one internship or co-op experience or an equivalent of 3 months work experience completed at the time of this application. \u2022 Eaton will not consider applicants for employment immigration sponsorship or support for this position. This means that Eaton will not support any CPT, OPT, or STEM OPT plans, F-1 to H-1B, H-1B cap registration, O-1, E-3, TN status, I-485 job portability, etc. \u2022 Minimum cumulative GPA of 2.8 or higher (please don't round). \u2022 Must be willing to relocate to the Sumter, SC site for the co-op. Relocation assistance will be provided for candidates that reside outside a 50-mile radius of Sumter, SC. Preferred Qualifications: \u2022 Prior internship experience within a manufacturing environment. \u2022 Candidate with Yellow Belt certification. \u2022 Understanding of Lean Six Sigma concepts preferred. \u2022 Proficiency with Microsoft Office",
+   "season": "ok",
    "company": "Eaton",
    "src": "Eaton",
    "score": {
     "total": 14,
-    "base": 8,
-    "fit": 0,
+    "base": 22,
+    "fit": 14,
     "loc": 0,
     "traj": 12,
     "pay": -4,
     "rate": [
-     20.77,
+     21.38,
      26.0
     ],
     "rate_src": "company",
@@ -65684,20 +66084,24 @@
     "tier": "B",
     "why": [
      [
+      "body: design for manufacturing",
+      7
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
       "title: manufacturing",
       3
      ],
      [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $23/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:graco:R0023360",
@@ -68931,45 +69335,6 @@
    "first_seen": "2026-12-01T10:44:32+00:00"
   },
   {
-   "id": "ef:eaton.com:79328",
-   "title": "Engineering Co-Op",
-   "location": "Kentwood, MI, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240714828",
-   "posted": "2026-12-09",
-   "body": "",
-   "season": "unstated",
-   "company": "Eaton",
-   "src": "Eaton",
-   "score": {
-    "total": 11,
-    "base": 5,
-    "fit": -3,
-    "loc": 0,
-    "traj": 12,
-    "pay": -4,
-    "rate": [
-     20.77,
-     25.96
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 8.7,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $23/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
    "id": "wd:hitachi:R0144978",
    "title": "Applications Engineering Internship/Co-op",
    "location": "Holland, Michigan, United States, United States of America",
@@ -71853,7 +72218,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     20.77,
+     21.38,
      26.0
     ],
     "rate_src": "company",
@@ -71875,55 +72240,12 @@
       -3
      ],
      [
-      "est. pay $23/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
-  },
-  {
-   "id": "ef:eaton.com:77018",
-   "title": "Co-op: Quality",
-   "location": "Tom Bean, TX, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240074534",
-   "posted": "2026-11-13",
-   "body": "",
-   "season": "unstated",
-   "company": "Eaton",
-   "src": "Eaton",
-   "score": {
-    "total": 8,
-    "base": 8,
-    "fit": 0,
-    "loc": 0,
-    "traj": 12,
-    "pay": -4,
-    "rate": [
-     20.77,
-     25.96
-    ],
-    "rate_src": "company",
-    "fresh": 0,
-    "age": 34.7,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: quality",
-      3
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $23/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-11-13T22:05:03+00:00"
   },
   {
    "id": "wd:hexcel:R020731",
@@ -75876,7 +76198,7 @@
    "location": "Bajos de Haina, San Crist\u00f3bal Province, DO",
    "url": "https://eaton.eightfold.ai/careers/job/687239183218",
    "posted": "2026-09-10",
-   "body": "",
+   "body": "Lo que har\u00e1s: FUNCION PRINCIPAL: Asiste al supervisor y/o ingeniero del \u00e1rea en la recolecci\u00f3n y an\u00e1lisis de data, elaboraci\u00f3n de reportes, ejecuci\u00f3n de proyectos. Llevar control individual del trabajo personal de su \u00e1rea y dar seguimiento a programas de trabajo asegur\u00e1ndose de su finalizaci\u00f3n. FUNCIONES ESENCIALES: 1. Elaborar reportes diarios de producci\u00f3n, mantenimiento y/o materiales. 2. Dar seguimiento a los programas de trabajo y garantizar que estos se realicen de acuerdo a lo establecido. 3. Revisar los per\u00edodos de tardanzas en los requerimientos de materiales, producci\u00f3n, y/o mantenimiento. 4. Elaborar informes mensuales sobre los cambios sufridos en los programas de trabajo. 5. Verificar que la producci\u00f3n, materiales, y/o mantenimiento est\u00e9n de acuerdo a los programas e informar cualquier variaci\u00f3n. 6. Llevar control de los trabajos individuales realizados por el personal de su \u00e1rea. 7. Realizar otras labores relacionadas con su puesto. Responsabilidades relacionadas con Salud, Seguridad y Medio Ambiente (EHS): 1. Asistir a todos los entrenamientos de Seguridad, Salud y Medio ambiente que sean asignados. 2. Cumplir con los requerimientos de 5S/MESH. 3. Responsable de velar por las normas de seguridad as\u00ed como las pol\u00edticas establecidas por Eaton. 4. El no-cumplimiento con los procedimientos de seguridad puede derivar en accidentes menores y/o lesiones dependiendo de las funciones. Requisitos: CONOCIMIENTO ESPECIALIZADO: \uf0a7 Estudiante universitario de las \u00e1reas de Ingenier\u00eda Industrial, El\u00e9ctrica, Mec\u00e1nica y/o carreras similares. \uf0a7 Conocimientos intermedios de ingl\u00e9s. \uf0a7 Conocimientos de programas de computadora: Word, Excel \uf0a7 No requiere experiencia Informacion Adicional: \u2022 Responsibility for Materials & Products: Responsable por los materiales propios de su operaci\u00f3n. \u2022 Responsibility for Facilities and Equipment: Responsable por las herramientas que facilitan la elaboraci\u00f3n de sus labores. \u2022 Physical Effort: Esfuerzo f\u00edsico requerido no genera problemas o deriva enfermedades para con el individuo. \u2022 Work environment & conditions: o \u00c1rea con iluminaci\u00f3n requerida. o \u00c1reas con las debidas identificaciones de seguridad.",
    "season": "unstated",
    "company": "Eaton",
    "src": "Eaton",
@@ -75888,7 +76210,7 @@
     "traj": 12,
     "pay": -4,
     "rate": [
-     20.77,
+     21.38,
      26.0
     ],
     "rate_src": "company",
@@ -75906,7 +76228,7 @@
       -3
      ],
      [
-      "est. pay $23/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -76759,6 +77081,13 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "ASML",
+   "title": "AI & Computational Science Intern",
+   "location": "San Diego, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Align Technology",
    "title": "CAD Designer Internship - Align Skill Up Program",
    "location": "Belen",
@@ -76869,6 +77198,13 @@
    "location": "Los Angeles",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Applied Materials",
+   "title": "Product Line Management Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Astranis",
@@ -77158,6 +77494,20 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Carnegie Mellon University",
+   "title": "Enabling Mission Capability at Scale Intern",
+   "location": "Pittsburgh, PA",
+   "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Carnegie Mellon University",
+   "title": "Enabling Mission Capability at Scale Intern",
+   "location": "Pittsburgh, PA",
+   "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Castelion",
    "title": "Intern, Electrical Integration ",
    "location": "Torrance, CA",
@@ -77418,24 +77768,10 @@
   },
   {
    "company": "Eaton",
-   "title": "Internship Program: Applications Engineering",
-   "location": "Asheville, NC, US; Sumter, SC, US; Greenwood, SC, US; Fayetteville, NC, US; El Paso, TX, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687238079282",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Eaton",
    "title": "Internship Program: Field Service Engineer",
    "location": "PA,US; Raleigh, NC, US; Houston, TX, US; Glendale Heights, IL, US; Littleton, CO, US; Chandler, AZ, US; Burien, WA, US; Wilsonville, OR, US; Smyrna, GA, US; MD,US; Mountainside, NJ, US; Pleasanton, CA, US; Boothwyn, PA, US; San Diego, CA, US; Franklin, MA, US; Austin, TX, US; IN,US; San Antonio, TX, US; Salt Lake City, UT, US; Lathrup Village, MI, US; City of Industry, CA, US; El Paso, TX, US; Parma Heights, OH, US; Fenton, MO, US; Nashville, TN, US; Warrendale, PA, US; Manassas, VA, US; Morrisville, NC, US; Las Vegas, NV, US; South Milwaukee, WI, US; Sandston, VA, US; Albuquerque, NM, US; Baton Rouge, LA, US; Grapevine, TX, US; Lafayette, CO, US; Appleton, WI, US; Kennewick, WA, US; Corpus Christi, TX, US; Audubon Park, KY, US; Pelham, AL, US; Lubbock, TX, US; Bend, OR, US; Chanhassen, MN, US; Honolulu, HI, US; Northmoor, MO, US",
    "url": "https://eaton.eightfold.ai/careers/job/687238083412",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Eaton",
-   "title": "Supply Chain Management Intern",
-   "location": "Davenport, IA, US",
-   "url": "https://eaton.eightfold.ai/careers/job/687240055852",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Emerson",
@@ -77470,6 +77806,13 @@
    "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
    "location": "",
    "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Entegris",
+   "title": "Filtration Portfolio Automation Intern",
+   "location": "Billerica, MA",
+   "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840",
    "reason": "no mechanical signal"
   },
   {
@@ -77571,6 +77914,27 @@
    "reason": "non-ME discipline"
   },
   {
+   "company": "GE Aerospace",
+   "title": "Enterprise Optimization Intern",
+   "location": "Niskayuna, NY",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "GE Vernova",
+   "title": "Grid Foundational Models Intern - AGI",
+   "location": "Bellevue, WA",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-3",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "GE Vernova",
+   "title": "Power System Intern",
+   "location": "Bellevue, WA",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-2",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "General Matter",
    "title": "Summer 2027 Internship - Civil Engineering",
    "location": "Los Angeles, CA",
@@ -77597,6 +77961,13 @@
    "location": "Los Angeles, CA",
    "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "GlobalFoundries",
+   "title": "Fab Systems Setup & Routing Intern",
+   "location": "Essex Junction, VT",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Graphcore",
@@ -78455,6 +78826,13 @@
   {
    "company": "Microsoft",
    "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
    "location": "Santiago de Quer\u00e9taro, Qro., MX",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
    "reason": "non-ME discipline"
@@ -78496,9 +78874,23 @@
   },
   {
    "company": "NVIDIA",
+   "title": "Math Libraries Intern",
+   "location": "Canada; Santa Clara, CA; United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "NVIDIA",
    "title": "Mixed Signal Design Intern",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Sparse Linear Algebra Libraries Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429",
    "reason": "no mechanical signal"
   },
   {
@@ -79358,15 +79750,15 @@
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
    "reason": "non-ME discipline"
   },
   {
@@ -79767,6 +80159,13 @@
    "location": "Dallas, TX, United States",
    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017539",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel Computer Science Intern",
+   "location": "Orlando, FL; King of Prussia, PA; Colorado Springs, CO; Lexington, MA; Chantilly, VA; Ann Arbor, MI; Lexington Park, MD; Beavercreek, OH; Huntsville, AL; Kihei, HI; El Segundo, CA",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Computer-Science-Internship_R3001231-1",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Type One Energy",
