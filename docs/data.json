@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T18:24:23+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50360004924",
- "scanned": 31436,
+ "generated": "2026-12-18T18:44:25+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50363679350",
+ "scanned": 31350,
  "boards": 362,
  "errors": [
   {
@@ -533,6 +533,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 3
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -864,14 +870,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 191,
-  "non-ME discipline": 678,
-  "not a student req": 27941,
-  "no Summer/Fall 2027": 200,
-  "outside the US": 326,
-  "software / data / AI role": 671,
+  "no mechanical signal": 190,
+  "non-ME discipline": 667,
+  "not a student req": 27945,
+  "no Summer/Fall 2027": 195,
+  "outside the US": 324,
+  "software / data / AI role": 673,
   "off-target season in title": 185,
-  "master's/PhD only": 383,
+  "master's/PhD only": 313,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -8740,7 +8746,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -23639,53 +23646,6 @@
    "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
-   "id": "ab:shield:87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
-   "title": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
-   "location": "Seattle, WA, US",
-   "url": "https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
-   "posted": "2026-11-20",
-   "body": "Shield AI is a venture-backed defense-tech company with the mission of protecting service members and civilians with intelligent systems. Its products include Hivemind autonomy software, V-BAT and X-BAT aircraft, and Aechelon simulation and synthetic reality technologies. With offices and facilities across the U.S., Europe, the Middle East, and Asia-Pacific, Shield AI\u2019s technology actively supports operations worldwide. For more information, visit www.shield.ai http://www.shield.ai. Follow Shield AI on LinkedIn https://www.linkedin.com/company/shield-ai, X https://x.com/shieldaitech, Instagram https://www.instagram.com/shield_ai, and YouTube https://www.youtube.com/@Shield_AI. Job Description: Our Co-Op program is an excellent opportunity for students to gain deep, hands-on experience in a mission-driven and innovative engineering environment. This paid, full-time program spans multiple months during the academic year, offering extended immersion in real-world hardware development and testing. Shield AI is seeking an exceptional Co-op candidate to join the team in building our autonomous aircraft. You will join a team of highly talented cross-functional engineers that exhibit a culture of mentorship, kindness, ownership, and hard work. The ideal start date is June 2027, and the end is December 2027 This role sits at the intersection of electrical, mechanical and computer engineering. You will partner closely with the Electrical Power Systems (EPS) team and other cross-functional engineering groups throughout design, verification, integration and qualification. The EPS team's efforts are focused on power electronics, battery energy storage, electric motors and high-voltage motor-drive systems. This role will support testing and integration of X-BAT\u2019s EPS sub-systems. Primary responsibilities include setting up, operating, and refining converter and/or dynamometer-based test systems used to characterize SMPS, electric machine and motor-drive performance. What you'll do: - You will be given ownership of a project that is tailored to the start date, duration, and location of your Co-op. - Your work will directly contribute to the success of our novel aircraft development program. You will understand exactly why your project matters and how it ties into our critical path development objectives. - You will be partnered with a senior engineer as mentor and guide for technical input and professional development. Examples of projects: - Design a circuit board involving analog, digital, mixed signal, high speed circuits that enables us to test a prototype flight computer. - Design, simulate, and verify high voltage power electronics (>10kW) DC/DC Converters and DC/AC inverters. - Work with a senior engineer to bring-up and validate a new Avionics system. - Identify bugs and drive changes to fix them. - Build a test rack to deliver fully automated test coverage of a flight critical sub-system. - Run a HALT campaign to ensure a series of new circuit boards are highly reliable. Required qualifications: - Have completed at least the 2nd year of a relevant degree. Typically, Electrical Engineering. - Strong technical fundamentals. - Have been part of an engineering team/club. - Experience with electrical design software and tools such as Altium, KiCAD, an oscilloscope, etc. - Demonstrated history of showing ownership of project outcomes and delivering exceptional results. - Record of working hard, being a trustworthy teammate, holding yourself and others to high standards, and being kind to others. #intern Full-time regular employee offer package: Pay within range listed + Bonus + Benefits + Equity Temporary employee offer package: Pay within range listed above + temporary benefits package (applicable after 60 days of employment) Salary compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, licenses and certifications, and specific work location. All offers are contingent on a cleared background and possible reference check. Military fellows and part-time employees are not eligible for benefits. Please speak to your talent acquisition representative for more information. ### Shield AI is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender identity or Veteran status. If you have a disability or special need that requires accommodation, please let us know. Pay range: $35 \u2013 $75 per hour.",
-   "season": "ok",
-   "company": "Shield AI (ashby)",
-   "src": "Shield AI (ashby)",
-   "score": {
-    "total": 43,
-    "base": 43,
-    "fit": 12,
-    "loc": 8,
-    "traj": 15,
-    "pay": 8,
-    "rate": [
-     35.0,
-     75.0
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 28.8,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "pay $55/hr",
-      8
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: prototype",
-      4
-     ],
-     [
-      "body: verification",
-      4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-01T02:23:37+00:00"
-  },
-  {
    "id": "wd:asml:J-00358559",
    "title": "Internship - Engineer (Mechanical/Industrial)",
    "location": "Wilton, CT, USA, United States of America",
@@ -25847,7 +25807,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00"
+   "first_seen": "2026-10-15T09:17:02+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -39755,7 +39716,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -50239,6 +50201,45 @@
     ]
    },
    "first_seen": "2026-12-01T00:03:23+00:00"
+  },
+  {
+   "id": "sf:jobs.paccar.com:1467947533",
+   "title": "Summer 2027 - Materials Planner Intern 1",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Materials-Planner-Intern-1-WA-98033/1467947533/",
+   "posted": "2026-12-18",
+   "body": "> Company Information PACCAR is a Fortune 500 company recognized as a global leader in the commercial vehicle, financial, and customer service fields with internationally recognized brands such as Kenworth, Peterbilt, and DAF trucks. PACCAR is a global technology leader in the design, manufacture, and customer support of high-quality light-, medium- and heavy-duty trucks under the Kenworth, Peterbilt, and DAF nameplates. PACCAR designs and manufactures advanced diesel engines and also provides customized financial services, information technology, and truck parts related to its principal business. We\u2019re investing in sustainability for the long haul. We are a purpose-led, values-driven company that believes the work we do today makes a difference tomorrow. Whether you are starting out your career or continuing to build upon one, PACCAR provides opportunities for both! Join a community of professionals that is helping build the best in industry products and services that keep our communities running! Kenworth Truck Company: Kenworth Truck Company is the manufacturer of The World\u2019s Best\u00ae heavy and medium duty trucks. Kenworth is an industry leader in providing fuel-saving technology solutions that help increase fuel efficiency and reduce emissions. The company\u2019s dedication to the green fleet includes aerodynamic trucks, compressed and liquefied natural gas trucks, and medium-duty diesel-electric hybrids. Requisition Summary Kenworth Division of PACCAR is looking for a highly motivated Intern who is interested in gaining professional Supply Chain and Logistics experience in an industry-leading manufacturing company to join our Materials team. We are pleased you are seeking an internship with PACCAR and wish you the best of luck! Internships include unique learning opportunities such as: Learn first-hand from the industry\u2019s top professionals Work directly with Senior Managers and Directors Develop mentoring relationships with experienced professionals Gain valuable hands-on experience Job Functions / Responsibilities Work closely with Purchasing, Engineering, Suppliers, and other cross-functional teams to ensure that all material arrives at the plants according to guidelines. Serve as a focal point for Materials\u2019 supplier management, monitor supplier quality, service, and delivery issues. Assist with the identification and disposition of surplus and obsolete material. This includes weekly Surplus and Obsolete (S&O) identification activities, analyzing exception reports and updating the database, initiating or recommending disposal options, and weekly reporting S&O identification/disposition activities Ownership of planning/ordering duties for a set of SKUs purchased from multiple sources ranging in spend value. Issue purchase and/or manual orders to suppliers to meet manufacturing schedules, maintain proper inventory levels, and navigate material planning issues. Develop and apply the skills used in Materials to coordinate engineering product changes. This includes Engineering Change Notice (ECN) review, maintenance of planning databases, supplier communication, and project closure. Coordinate special projects/programs as required. Host conference calls with internal and external personnel to resolve supply chain disruptions and EDI discrepancies. Communicate and escalate issues, information, and resolution to Materials Planner at the plant(s) and/or Corporate Commodity Manager, Directors, and Senior Leadership. Skills / Competencies Strong organizational skills with attention to detail, including the ability to balance multiple priorities. Excellent communication and interpersonal skills. Must be a team player and able to work effectively in a demanding, fast-paced environment. Proficient in Microsoft Office Experience using the Access database system preferred Resourceful Strong Professionalism Education Bachelor's Degree in progress focusing on Business, Supply Chain Management, or other related fields. Junior or senior standing preferred Intern Benefits As a U.S. PACCAR intern, you have a full range of benefit options, including: Competitive salary and 401k with up to a 5% company match Medical, dental, and vision plans for you and your family Sick Leave Flexible spending accounts (FSA) and health savings accounts (HSA) EAP services: including wellness plans, estate planning, financial counseling, and more Global Fortune 500 company with a wide array of growth, training, and development opportunities Work alongside experienced goal-oriented colleagues recognized as experts in their field Additional Job Board Information At PACCAR, we value talent and promote growth and development. We carefully consider numerous compensation factors, including your education, training, or experience. The salary range for internship positions is $25 an hour for undergraduate students and $30 an hour for graduate students. Additionally, this role is eligible for a range of benefit options listed above. PACCAR is an Equal Opportunity Employer/Protected Veteran/Disability and E-Verify Employer. <span",
+   "season": "ok",
+   "company": "Paccar",
+   "src": "Paccar",
+   "score": {
+    "total": 25,
+    "base": 13,
+    "fit": 4,
+    "loc": 0,
+    "traj": 11,
+    "pay": -2,
+    "rate": [
+     25.0,
+     25.0
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.8,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "pay $25/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T18:44:25+00:00"
   },
   {
    "id": "wd:globalhr:01868438",
@@ -78841,59 +78842,10 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "title": "Researcher Intern - Coreai",
+   "location": "Redmond, WA; Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Muon Space",
@@ -79117,13 +79069,6 @@
    "title": "Summer 2027 Controls Electrical Engineer Internship",
    "location": "San Leandro, CA",
    "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505719009",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Pacific Fusion",
-   "title": "Summer 2027 Materials Science Internship",
-   "location": "San Leandro, CA",
-   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505488009",
    "reason": "non-ME discipline"
   },
   {
