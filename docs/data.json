@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T09:14:39+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50264227147",
- "scanned": 31321,
+ "generated": "2026-12-18T09:34:38+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50267477521",
+ "scanned": 31232,
  "boards": 361,
  "errors": [
   {
@@ -533,6 +533,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 3
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -864,14 +870,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 193,
-  "non-ME discipline": 681,
-  "not a student req": 27852,
-  "no Summer/Fall 2027": 200,
-  "outside the US": 323,
-  "software / data / AI role": 664,
+  "no mechanical signal": 194,
+  "non-ME discipline": 676,
+  "not a student req": 27842,
+  "no Summer/Fall 2027": 194,
+  "outside the US": 321,
+  "software / data / AI role": 666,
   "off-target season in title": 185,
-  "master's/PhD only": 373,
+  "master's/PhD only": 302,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -8362,7 +8368,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -15959,65 +15966,6 @@
    "first_seen": "2026-10-14T01:17:06+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:28568",
-   "title": "Systems Engineer (Integration & Test) - Intern",
-   "location": "Moorestown, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
-   "posted": "2026-12-16",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin is seeking a part time Systems Engineer-Intern . In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 49,
-    "base": 40,
-    "fit": 29,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 9,
-    "age": 2.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: test",
-      12
-     ],
-     [
-      "title: integration",
-      9
-     ],
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:24861",
    "title": "Manufacturing Engineering Intern",
    "location": "Sunnyvale, CA, US; Littleton, CO, US",
@@ -16079,6 +16027,65 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:28568",
+   "title": "Systems Engineer (Integration & Test) - Intern",
+   "location": "Moorestown, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
+   "posted": "2026-12-16",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin is seeking a part time Systems Engineer-Intern . In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 49,
+    "base": 40,
+    "fit": 29,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 2.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "title: integration",
+      9
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1451437133",
@@ -23598,6 +23605,53 @@
    "stale": true
   },
   {
+   "id": "ef:lockheedmartin.com:19508",
+   "title": "Flight Test Engineering Intern",
+   "location": "MD,US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477358272",
+   "posted": "2026-12-15",
+   "body": "Standard Job Description By bringing together people that use their passion for purposeful innovation, at Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide diverse career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. At Lockheed Martin, we place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Lockheed Martin Aeronautics is seeking a Summer 2027 Flight Test Engineer Intern. In this role, you will support the F-35B and F-35C aircraft as Flight Test within the F-35 Integrated Test Force, NAS Patuxent River, Maryland. You will develop and publish test plans and flight test cards and determine and communicate aircraft test requirements and configuration to responsible engineering, maintenance, instrumentation, and flight operations personnel to ensure aircraft readiness. The successful candidate will have experience and/or knowledge of being able to evaluate results from flight activities and be able to apply what they learned into future test activities. Must be a U.S. Citizen; this position will require a government security clearance. This position is located at a facility that requires special access Basic Qualifications \u2022 Pursuing a bachelors degree in Aeronautical Engineering or a related engineering degree. \u2022 Proficient in MS Office tools Desired Skills \u2022 Ability to interface with all levels of management \u2022 Above average and effective communication and coordination skills \u2022 Ability to work in a collaborative environment Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "ok",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 42,
+    "base": 33,
+    "fit": 22,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 3.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "body: test plan",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
    "id": "wd:nvidia:JR2028481",
    "title": "Performance Testing Engineering Intern - 2027",
    "location": "Armenia, Yerevan",
@@ -25057,7 +25111,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00"
+   "first_seen": "2026-10-15T09:17:02+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -28100,57 +28155,6 @@
    "stale": true
   },
   {
-   "id": "sf:careers.bwxt.com:1452446200",
-   "title": "Quality Assurance Engineer Intern (Summer 2027)",
-   "location": "",
-   "url": "https://careers.bwxt.com/job/Mt-Vernon-Quality-Assurance-Engineer-Intern-%28Summer-2027%29-IN/1452446200/",
-   "posted": "2026-12-18",
-   "body": "> At BWX Technologies, Inc. (NYSE: BWXT), we are People Strong, Innovation Driven. A U.S.-based company, BWXT is a Fortune 1000 and Defense News Top 100 manufacturing and engineering innovator that provides safe and effective nuclear solutions for global security, clean energy, environmental restoration, nuclear medicine and space exploration. With more than 7,800 employees, BWXT has 14 major operating sites in the U.S., Canada and the U.K. We are the sole manufacturer of naval nuclear reactors for U.S. submarines and aircraft carriers. Our company supplies precision manufactured components, services and fuel for the commercial nuclear power industry across four continents. Our joint ventures provide environmental restoration and operations management at a dozen U.S. Department of Energy and NASA facilities. BWXT\u2019s technology is driving advances in medical radioisotope production in North America and microreactors for various defense and space applications. For more information, visit www.bwxt.com. Follow us on LinkedIn, X, Facebook and Instagram. Welcome to BWXT We believe in empowering our employees and cultivating a dynamic workplace that fosters growth and collaboration. Whether you\u2019re an experienced professional or just starting your career, you'll find opportunities to challenge yourself, learn from seasoned experts, and contribute to nuclear innovation. We required a diverse range of skills to support our work in the markets that drive our business and welcome candidates from all backgrounds and life stages who are passionate about making a difference. Position Overview: We are excited to offer an exceptional opportunity for a Quality Assurance Engineering Intern to join our innovative team, where you will play a vital role in supporting Quality Assurance engineering projects and enhancing operational excellence. As an intern, you will assist the Quality Assurance Engineering Team with a range of responsibilities, including the development of inspection plans, continuous improvement projects and supplier quality oversight. This internship provides a valuable opportunity to gain hands-on experience in a collaborative environment while making meaningful contributions to our Quality processes. Location: On-site in Mount Vernon, IN Your Day to Day as a Quality Assurance Engineer Intern: Improve ISO-9000 quality system procedures and work instructions. Assist with supplier quality/oversight activities. Support supplier quality and system audits. Aid inspection personnel resolving quality issues and non-conformities. Participate in projects that involve data analysis and trending of quality data. Participate in corrective action resolution processes. Required Qualifications: Must be enrolled full time in a Manufacturing, Mechanical, or other engineering or technical discipline program. Must have enough credits to be at least at sophomore status Prior internship experience is preferred but not required. Proficient in fundamental computer skills (Word, Excel, Outlook, etc.) Strong technical problem-solving abilities and interpersonal skills Excellent technical writing and verbal communication skills Preferred Qualifications: Prior internships and/or experience performing Quality related activities in a heavy manufacturing environment is preferred. What We Offer: A competitively paid internship experience. A housing stipend for interns whose home of record is more than 50 miles from Mt. Vernon, IN. An inclusive atmosphere that celebrates new perspectives and supports collaboration between different generations. The chance to be part of a mission-driven organization making a positive impact on the future of energy. Opportunities for continuous learning and training! Pay: $28.59/hr - $29.83/hr The starting hourly rate for this position in Indiana (US-IN) at the start of employment is expected to be between $28.59/hr and $29.83/hr per hour. The hourly rate offered is based on local job market factors and other objective business considerations. Subject to these considerations, the total compensation package for this position may also include other elements, such as a full range of medical, retirement, and/or other benefits. Details of participation in these benefit plans will be provided at such time the selected job candidate receives an offer of employment. If hired, the selected job candidate will be employed 'at-will,\u2019 unless employed at a location and in a position subject to a collective bargaining agreement. The company further reserves the right to modify the hourly rate (as well as any other discretionary payment, compensation, or benefit program) at any time, including for reasons related to individual performance, company or applicable department/team performance, and other market factors. As a federal government contractor, BWX Technologies, Inc. and any subsidiaries, affiliates and related entities (\u201cBWXT\u201d or the \u201cCompany\u201d) complies with all federal, state, and local laws and customer requirements regarding health and safety protocols. As such, all BWXT new hires will be required to adhere to applicable Company health and safety requirements within the workplace as a condition of employment. All candidates must be U.S. citizens. Selected applicants are required to successfully complete a pre-employment check and drug screening. In addition, the position may require the ability to obtain and maintain applicable federal eligibility requirements for access to classified/sensitive information or matter which involves an extensive criminal and financial background investigation, drug test, previous employment, and reference verifications. BWXT is committed to the concept of Equal Employment Opportunity. We have established procedures to ensure that all personnel actions such as recruitment, compensation, career development, benefits, company-sponsored training and social recreational programs are administered without regard to race, color, religion, sex, national origin, citizenship, age, disability, protected veteran or other protected status. BWX Technologies, Inc. and its affiliates and subsidiaries (BWXT) is not responsible for and does not accept any liability for fees or other costs associated with resumes or candidates presented by recruiters or employment agencies, unless a binding, written recruitment agreement between BWXT and the recruiter or agency exists prior to the presentation of candidates or resumes to BWXT and includes the specific services, job openings, and fees to be paid (\u201cAgreement\u201d). BWXT may consider any candidate for whom a recruiter or agency has submitted an unsolicited resume and explicitly reserves the right to hire such candidate(s) without any financial obligation to the recruiter or agency unless an Agreement is in place prior to presentation and such Agreement explicitly encompasses the job opening for which such fees or costs are sought. An email, verbal or other informal contact with any person within BWXT will not create a binding agreement. Agencies or recruiters without an Agreement are directed not to contact any hiring managers of BWXT with recruiting inquiries or resumes. Recruiters and agencies interested in partnering with BWXT may contact BWXT\u2019s Talent Acquisition team at talent_acquisition@bwxt.com. <span",
-   "season": "ok",
-   "company": "BWX Technologies",
-   "src": "BWX Technologies",
-   "score": {
-    "total": 38,
-    "base": 26,
-    "fit": 15,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     28.59,
-     29.83
-    ],
-    "rate_src": "stated",
-    "fresh": 12,
-    "age": 0.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "body: housing stipend",
-      5
-     ],
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "title: quality",
-      3
-     ],
-     [
-      "body: doe",
-      3
-     ],
-     [
-      "pay $29/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-11-19T23:29:11+00:00"
-  },
-  {
    "id": "sf:careers.bwxt.com:1452449200",
    "title": "Quality Control Engineer Intern",
    "location": "",
@@ -28204,6 +28208,57 @@
      [
       "season not stated",
       -3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-19T23:29:11+00:00"
+  },
+  {
+   "id": "sf:careers.bwxt.com:1452446200",
+   "title": "Quality Assurance Engineer Intern (Summer 2027)",
+   "location": "",
+   "url": "https://careers.bwxt.com/job/Mt-Vernon-Quality-Assurance-Engineer-Intern-%28Summer-2027%29-IN/1452446200/",
+   "posted": "2026-12-18",
+   "body": "> At BWX Technologies, Inc. (NYSE: BWXT), we are People Strong, Innovation Driven. A U.S.-based company, BWXT is a Fortune 1000 and Defense News Top 100 manufacturing and engineering innovator that provides safe and effective nuclear solutions for global security, clean energy, environmental restoration, nuclear medicine and space exploration. With more than 7,800 employees, BWXT has 14 major operating sites in the U.S., Canada and the U.K. We are the sole manufacturer of naval nuclear reactors for U.S. submarines and aircraft carriers. Our company supplies precision manufactured components, services and fuel for the commercial nuclear power industry across four continents. Our joint ventures provide environmental restoration and operations management at a dozen U.S. Department of Energy and NASA facilities. BWXT\u2019s technology is driving advances in medical radioisotope production in North America and microreactors for various defense and space applications. For more information, visit www.bwxt.com. Follow us on LinkedIn, X, Facebook and Instagram. Welcome to BWXT We believe in empowering our employees and cultivating a dynamic workplace that fosters growth and collaboration. Whether you\u2019re an experienced professional or just starting your career, you'll find opportunities to challenge yourself, learn from seasoned experts, and contribute to nuclear innovation. We required a diverse range of skills to support our work in the markets that drive our business and welcome candidates from all backgrounds and life stages who are passionate about making a difference. Position Overview: We are excited to offer an exceptional opportunity for a Quality Assurance Engineering Intern to join our innovative team, where you will play a vital role in supporting Quality Assurance engineering projects and enhancing operational excellence. As an intern, you will assist the Quality Assurance Engineering Team with a range of responsibilities, including the development of inspection plans, continuous improvement projects and supplier quality oversight. This internship provides a valuable opportunity to gain hands-on experience in a collaborative environment while making meaningful contributions to our Quality processes. Location: On-site in Mount Vernon, IN Your Day to Day as a Quality Assurance Engineer Intern: Improve ISO-9000 quality system procedures and work instructions. Assist with supplier quality/oversight activities. Support supplier quality and system audits. Aid inspection personnel resolving quality issues and non-conformities. Participate in projects that involve data analysis and trending of quality data. Participate in corrective action resolution processes. Required Qualifications: Must be enrolled full time in a Manufacturing, Mechanical, or other engineering or technical discipline program. Must have enough credits to be at least at sophomore status Prior internship experience is preferred but not required. Proficient in fundamental computer skills (Word, Excel, Outlook, etc.) Strong technical problem-solving abilities and interpersonal skills Excellent technical writing and verbal communication skills Preferred Qualifications: Prior internships and/or experience performing Quality related activities in a heavy manufacturing environment is preferred. What We Offer: A competitively paid internship experience. A housing stipend for interns whose home of record is more than 50 miles from Mt. Vernon, IN. An inclusive atmosphere that celebrates new perspectives and supports collaboration between different generations. The chance to be part of a mission-driven organization making a positive impact on the future of energy. Opportunities for continuous learning and training! Pay: $28.59/hr - $29.83/hr The starting hourly rate for this position in Indiana (US-IN) at the start of employment is expected to be between $28.59/hr and $29.83/hr per hour. The hourly rate offered is based on local job market factors and other objective business considerations. Subject to these considerations, the total compensation package for this position may also include other elements, such as a full range of medical, retirement, and/or other benefits. Details of participation in these benefit plans will be provided at such time the selected job candidate receives an offer of employment. If hired, the selected job candidate will be employed 'at-will,\u2019 unless employed at a location and in a position subject to a collective bargaining agreement. The company further reserves the right to modify the hourly rate (as well as any other discretionary payment, compensation, or benefit program) at any time, including for reasons related to individual performance, company or applicable department/team performance, and other market factors. As a federal government contractor, BWX Technologies, Inc. and any subsidiaries, affiliates and related entities (\u201cBWXT\u201d or the \u201cCompany\u201d) complies with all federal, state, and local laws and customer requirements regarding health and safety protocols. As such, all BWXT new hires will be required to adhere to applicable Company health and safety requirements within the workplace as a condition of employment. All candidates must be U.S. citizens. Selected applicants are required to successfully complete a pre-employment check and drug screening. In addition, the position may require the ability to obtain and maintain applicable federal eligibility requirements for access to classified/sensitive information or matter which involves an extensive criminal and financial background investigation, drug test, previous employment, and reference verifications. BWXT is committed to the concept of Equal Employment Opportunity. We have established procedures to ensure that all personnel actions such as recruitment, compensation, career development, benefits, company-sponsored training and social recreational programs are administered without regard to race, color, religion, sex, national origin, citizenship, age, disability, protected veteran or other protected status. BWX Technologies, Inc. and its affiliates and subsidiaries (BWXT) is not responsible for and does not accept any liability for fees or other costs associated with resumes or candidates presented by recruiters or employment agencies, unless a binding, written recruitment agreement between BWXT and the recruiter or agency exists prior to the presentation of candidates or resumes to BWXT and includes the specific services, job openings, and fees to be paid (\u201cAgreement\u201d). BWXT may consider any candidate for whom a recruiter or agency has submitted an unsolicited resume and explicitly reserves the right to hire such candidate(s) without any financial obligation to the recruiter or agency unless an Agreement is in place prior to presentation and such Agreement explicitly encompasses the job opening for which such fees or costs are sought. An email, verbal or other informal contact with any person within BWXT will not create a binding agreement. Agencies or recruiters without an Agreement are directed not to contact any hiring managers of BWXT with recruiting inquiries or resumes. Recruiters and agencies interested in partnering with BWXT may contact BWXT\u2019s Talent Acquisition team at talent_acquisition@bwxt.com. <span",
+   "season": "ok",
+   "company": "BWX Technologies",
+   "src": "BWX Technologies",
+   "score": {
+    "total": 38,
+    "base": 26,
+    "fit": 15,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     28.59,
+     29.83
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: housing stipend",
+      5
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "pay $29/hr",
+      0
      ]
     ]
    },
@@ -38922,7 +38977,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -43763,57 +43819,6 @@
    "first_seen": "2026-11-24T15:29:48+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:29899",
-   "title": "Systems Engineer (Modeling & Simulation) - Intern",
-   "location": "Moorestown, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382525",
-   "posted": "2026-12-16",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Performs assignments in technical/engineering organizations during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin Rotary and Mission Systems is seeking a Systems Engineer Intern to support the design, analysis, testing, and requirements development and verification of high-performance Radar Signal Simulation systems. In this role, you will work with experienced engineers to help translate customer and system needs into subsystem-level software requirements for radar signal simulation products; perform analysis and trade studies; support modeling and simulation activities; assist with integration and test; and contribute to the definition and evaluation of system interfaces. The successful candidate will have coursework, project experience, and/or introductory knowledge in radar systems, signal processing, MATLAB/Simulink, C++, and related technical disciplines. This position is located at a facility that requires special access and will require a government security clearance. U.S. Citizenship is required. Basic Qualifications Pursuing a Bachelor's degree in Electrical Engineering, Computer Engineering, Systems Engineering, Computer Science, Physics, or Mathematics. Basic knowledge of one or more of the following areas: systems engineering, modeling and simulation, signal processing, radar systems, software development, or integration and test, gained through coursework, academic projects, or internships. Familiarity with MATLAB, Simulink, C++, or a comparable technical computing or programming language. Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Coursework or project experience involving radar systems; digital signal processing; image processing; communication systems; and/or modeling, simulation, and analysis of radar algorithms, radar signal-processing functions, or radar scene environments. Familiarity with systems engineering activities such as requirements development, requirements verification, functional analysis, interface definition, trade studies, integration, and test. Exposure to Model-Based Systems Engineering (MBSE), SysML, DOORS, or similar requirements-management and modeling tools. Experience working in Unix/Linux environments and using version-control tools such as Git. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 28,
-    "base": 19,
-    "fit": 8,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 9,
-    "age": 2.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:28472",
    "title": "Systems Engineer (Design) - Intern",
    "location": "Moorestown, NJ, US",
@@ -43846,6 +43851,57 @@
      ],
      [
       "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:29899",
+   "title": "Systems Engineer (Modeling & Simulation) - Intern",
+   "location": "Moorestown, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382525",
+   "posted": "2026-12-16",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Performs assignments in technical/engineering organizations during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin Rotary and Mission Systems is seeking a Systems Engineer Intern to support the design, analysis, testing, and requirements development and verification of high-performance Radar Signal Simulation systems. In this role, you will work with experienced engineers to help translate customer and system needs into subsystem-level software requirements for radar signal simulation products; perform analysis and trade studies; support modeling and simulation activities; assist with integration and test; and contribute to the definition and evaluation of system interfaces. The successful candidate will have coursework, project experience, and/or introductory knowledge in radar systems, signal processing, MATLAB/Simulink, C++, and related technical disciplines. This position is located at a facility that requires special access and will require a government security clearance. U.S. Citizenship is required. Basic Qualifications Pursuing a Bachelor's degree in Electrical Engineering, Computer Engineering, Systems Engineering, Computer Science, Physics, or Mathematics. Basic knowledge of one or more of the following areas: systems engineering, modeling and simulation, signal processing, radar systems, software development, or integration and test, gained through coursework, academic projects, or internships. Familiarity with MATLAB, Simulink, C++, or a comparable technical computing or programming language. Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Coursework or project experience involving radar systems; digital signal processing; image processing; communication systems; and/or modeling, simulation, and analysis of radar algorithms, radar signal-processing functions, or radar scene environments. Familiarity with systems engineering activities such as requirements development, requirements verification, functional analysis, interface definition, trade studies, integration, and test. Exposure to Model-Based Systems Engineering (MBSE), SysML, DOORS, or similar requirements-management and modeling tools. Experience working in Unix/Linux environments and using version-control tools such as Git. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 28,
+    "base": 19,
+    "fit": 8,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 2.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: verification",
       4
      ],
      [
@@ -50323,6 +50379,45 @@
    "stale": true
   },
   {
+   "id": "ef:bostonscientific.com:637716",
+   "title": "Rhythm Management Process & Programs Intern",
+   "location": "DE",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813927085",
+   "posted": "2026-12-16",
+   "body": "Purpose and Passion \u2022 Comprehensive Benefits \u2022 Life-Work Integration \u2022 Community \u2022 Career Growth At Boston Scientific, you will find a collaborative culture driven by a passion for innovation that keeps us connected on the most essential level. With determination, imagination and a deep caring for human life, we\u2019re solving some of the most important healthcare industry challenges. Together, we\u2019re one global team committed to making a difference in people\u2019s lives around the world. This is a place where you can find a career with meaningful purpose\u2014improving lives through your life\u2019s work For 40 years, Boston Scientific, the world's leading medical device company, has been working to improve patients' lives. Every day, we address the key challenges of the healthcare industry with innovative products, a culture of collaboration and a deep passion for improving human life - making a career at Boston Scientific more than just a job. If you want to be a part of it and follow your call, we should get to know each other. About the Role For our Rhythm Management (RM) business unit, we are looking for an intern to join the EMEA Commercial & Customer Engagement (C&CE) Excellence team in Madrid. In this role, you will gain hands-on experience in our Digital tools, Salesforce, business processes, learning activities, reporting and cross-functional collaboration. Working with colleagues and internal users across EMEA, you will help strengthen commercial and customer engagement capabilities to support commercial execution. The internship is planned for an initial six-month period, with the possibility of a further six-month extension by mutual agreement. The earliest anticipated start is February 2027. Your Responsibilities Support internal users of digital tools and Salesforce applications, including Sales Cloud and AI tools. Support the C&CE Process & Programs on working with Sales, Marketing, Commercial Operations, Learning & Development and Commercial IT to ensure digital capabilities are successfully introduced, adopted and continuously improved across the business. Help prepare and deliver learning sessions for Sales and Marketing teams on Salesforce applications and related processes. Create, maintain and update learning materials such as user guides, presentations and videos. Create reports and dashboards that support business analysis and decision-making, using tools such as Salesforce and Tableau. Contribute to process and program related initiatives within the C&CE Excellence team. Prepare clear communications, presentations, training and coaching materials for different stakeholder groups. What We Are Looking For You have recently completed, or are in the final stages of, a Bachelor\u2019s or Master\u2019s degree in Business Management, Business Administration, IT, Data Analysis, or a related field. You are fluent in English and comfortable working in an international environment. You are confident using Microsoft Office, particularly Excel and PowerPoint. You communicate clearly and are comfortable supporting and presenting to internal users and stakeholders. You use an analytical, structured approach and are comfortable working with reports, dashboards and business information. You can organize your activities, work independently and adapt when priorities or workloads change. You are comfortable asking questions, seeking guidance and learning new tools, processes and topics. Advantages : Knowledge of Salesforce, Tableau or another CRM, reporting or business intelligence tool. Interest on AI tools and new technologies Spanish, French, German, Italian or another European language in addition to English. Relevant academic, project, extracurricular or internship experience. Previous professional experience is not required. A scientific or healthcare-related background What We Can Offer You Hands-on exposure to Salesforce, Tableau, AI tools, business processes, training, reporting, commercial excellence and customer engagement activities. Experience working in an international EMEA environment with colleagues across different functions and markets. Possibility of making an impact and if desired, expand your scope and capabilities. A collaborative and inclusive team where you can learn through practical responsibility and regular stakeholder interaction. An attractive benefits package in line with the local internship framework. A hybrid working arrangement, with the office and home-working pattern agreed with your manager and local team. We, Boston Scientific, are an equal employment opportunity employer. We do not and will not make any personnel decisions (like recruiting, hiring, job assignments, and promotions) based on a person\u2019s age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law.",
+   "season": "ok",
+   "company": "Boston Scientific",
+   "src": "Boston Scientific",
+   "score": {
+    "total": 24,
+    "base": 15,
+    "fit": 3,
+    "loc": 0,
+    "traj": 14,
+    "pay": -2,
+    "rate": [
+     20.85,
+     35.45
+    ],
+    "rate_src": "company",
+    "fresh": 9,
+    "age": 2.4,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: process",
+      3
+     ],
+     [
+      "est. pay $28/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-01T16:20:12+00:00"
+  },
+  {
    "id": "lv:CesiumAstro:ecb287e0-376b-49fd-baef-fe08c0c0234c",
    "title": "Summer 2027 - Systems Engineering Internship",
    "location": "El Segundo, CA",
@@ -52339,49 +52434,6 @@
    "stale": true
   },
   {
-   "id": "ef:lockheedmartin.com:31474",
-   "title": "Systems Safety Engineer Intern",
-   "location": "Grand Prairie, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478573697",
-   "posted": "2026-12-17",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Systems Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications \u2022 Pursuing Bachelor\u2019s degree from an accredited college in an engineering discipline with a preference in systems engineering \u2022 Strong written and oral communication skills \u2022 Ability to make formal presentations to groups \u2022 Interacts well in a team atmosphere with engineers, suppliers, program managers and customers \u2022 Ability to obtain a DoD Secret security clearance Desired Skills \u2022 Experienced with MS Office applications including high level of proficiency with Access and Excel \u2022 Candidate should be a self-starter capable of performing tasks with little direction \u2022 Effective analytical problem solving skills, the ability to perform detail-oriented work with a high degree of accuracy \u2022 Able to learn and work with System Safety specific software tools \u2022 Familiarity with System Safety hazard analyses or Human Factors analyses Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 23,
-    "base": 11,
-    "fit": 2,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 12,
-    "age": 1.4,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T20:19:48+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:29911",
    "title": "Vehicle Systems Integration Engineer - Intern",
    "location": "Fort Worth, TX, US",
@@ -52478,6 +52530,49 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:31474",
+   "title": "Systems Safety Engineer Intern",
+   "location": "Grand Prairie, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478573697",
+   "posted": "2026-12-17",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Systems Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications \u2022 Pursuing Bachelor\u2019s degree from an accredited college in an engineering discipline with a preference in systems engineering \u2022 Strong written and oral communication skills \u2022 Ability to make formal presentations to groups \u2022 Interacts well in a team atmosphere with engineers, suppliers, program managers and customers \u2022 Ability to obtain a DoD Secret security clearance Desired Skills \u2022 Experienced with MS Office applications including high level of proficiency with Access and Excel \u2022 Candidate should be a self-starter capable of performing tasks with little direction \u2022 Effective analytical problem solving skills, the ability to perform detail-oriented work with a high degree of accuracy \u2022 Able to learn and work with System Safety specific software tools \u2022 Familiarity with System Safety hazard analyses or Human Factors analyses Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 23,
+    "base": 11,
+    "fit": 2,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 1.4,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T20:19:48+00:00"
   },
   {
    "id": "wd:motorolasolutions:R68894",
@@ -56045,6 +56140,49 @@
    },
    "first_seen": "2026-12-05T22:18:46+00:00",
    "stale": true
+  },
+  {
+   "id": "ef:lockheedmartin.com:29912",
+   "title": "Contracts Mgmt Asc - Intern",
+   "location": "Fort Worth, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
+   "posted": "2026-12-15",
+   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 21,
+    "base": 12,
+    "fit": 3,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "company",
+    "fresh": 9,
+    "age": 3.4,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "est. pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:29725",
@@ -60663,6 +60801,45 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "ef:bostonscientific.com:639321",
+   "title": "Urology Biostatistics Intern",
+   "location": "Maple Grove, MN, US",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814129935",
+   "posted": "2026-12-16",
+   "body": "Additional Location(s): N/A Diversity - Innovation - Caring - Global Collaboration - Winning Spirit - High Performance At Boston Scientific, we\u2019ll give you the opportunity to harness all that\u2019s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. With access to the latest tools, information and training, we\u2019ll help you in advancing your skills and career. Here, you\u2019ll be supported in progressing \u2013 whatever your ambitions. About the role: We will consider qualified applicants of all ages who are starting or restarting their careers. At Boston Scientific, we value collaboration and synergy. This role follows a remote work model. Boston Scientific will not offer sponsorship or take over sponsorship of an employment visa for this position at this time. Our Purpose As a Biostatistics Intern at Boston Scientific, you will gain hands-on experience applying statistical methods and programming skills within the medical device industry. You will collaborate with experienced biostatisticians and statistical programmers while expanding your technical knowledge and contributing to clinical research initiatives. This opportunity will allow you to build upon your previous internship experience, further develop your analytical capabilities, and apply your academic knowledge in a professional clinical research environment.The Urology Biostatistics team applies statistical and research methodology principles to the design, execution, and analysis of clinical studies that evaluate the safety and efficacy of medical devices. Through high-quality statistical analysis and clinical evidence generation, our team supports meaningful innovation and improved patient outcomes. Your Responsibilities Will Include: Prepare clinical data for summarization and statistical analysis, including merging datasets and deriving analysis variables. Develop and implement automated data quality checks to ensure data accuracy and consistency. Generate data summaries and statistical reports using SAS. Perform statistical analyses under the guidance of experienced biostatisticians. Collaborate with biostatisticians and statistical programmers to support clinical research activities. Apply feedback and continuous improvement practices to enhance the quality and efficiency of statistical programming and analysis. Required Qualifications Currently pursuing a graduate-level degree in Public Health and Biostatistics. Previous internship experience within Boston Scientific's Biostatistics department. Proficiency in SAS programming, including SAS DATA step programming. Must be eligible to work in the United States without company sponsorship, now or in the future, for employment-based work authorization. Preferred Qualifications Experience using SAS to generate data summaries, statistical reports, and statistical analyses. Strong attention to detail and commitment to data accuracy. Strong organizational, written, and verbal communication skills. Interest in clinical research and the medical device industry. Ability to collaborate effectively, incorporate feedback, and apply new knowledge to technical assignments. Requisition ID: 639321 Minimum Salary: $ 43368 Maximum Salary: $ 73736 The anticipated compensation listed above and the value of core and optional employee benefits offered by Boston Scientific (BSC) \u2013 see www.bscbenefitsconnect.com\u2014 will vary based on actual location of the position and other pertinent factors considered in determining actual compensation for the role. Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs. At BSC, it is not typical for an individual to be hired near the bottom or top of the anticipated salary range listed above. Compensation for non-exempt (hourly), non-sales roles may also include variable compensation from time to time (e.g., any overtime and shift differential) and annual bonus target (subject to plan eligibility and other requirements). Compensation for exempt, non-sales roles may also include variable compensation, i.e., annual bonus target and long-term incentives (subject to plan eligibility and other requirements). For MA positions : It is unlawful to require or administer a lie detector test for employment. Violators are subject to criminal penalties and civil liability. Boston Scientific transforms lives through innovative medical technologies that improve the health of patients around the world. As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare. Our portfolio of devices and therapies helps physicians diagnose and treat complex cardiovascular, respiratory, digestive, oncological, neurological and urological diseases and conditions. Learn more at www.bostonscientific.com and follow us on LinkedIn . Boston Scientific Corporation has been and will continue to be an equal opportunity employer. To ensure full implementation of its equal employment policy, the Company will continue to take steps to assure that recruitment, hiring, assignment, promotion, compensation, and all other personnel decisions are made and administered without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, gender expression, veteran status, age, mental or physical disability, genetic information or any other protected class. Please be advised that certain US based positions, including without limitation field sales and service positions that call on hospitals and/or health care centers, require acceptable proof of COVID-19 vaccination status. Candidates will be notified during the interview and selection process if the role(s) for which they have applied require proof of vaccination as a condition of employment. Boston Scientific continues to evaluate its policies and protocols regarding the COVID-19 vaccine and will comply with all applicable state and federal law and healthcare credentialing requirements. As employees of the Company, you will be expected to meet the ongoing requirements for your roles, including any new requirements, should the Company\u2019s policies or protocols change with regard to COVID-19 vaccination. Among other requirements, Boston Scientific maintains specific prohibited substance test requirements for safety-sensitive positions. This role is deemed safety-sensitive and, as such, candidates will be subject to a prohibited substance test as a requirement. The goal of the prohibited substance testing is to increase workplace safety in compliance with the applicable law.",
+   "season": "unstated",
+   "company": "Boston Scientific",
+   "src": "Boston Scientific",
+   "score": {
+    "total": 18,
+    "base": 9,
+    "fit": -3,
+    "loc": 0,
+    "traj": 14,
+    "pay": -2,
+    "rate": [
+     20.85,
+     35.45
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 2.4,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "pay $28/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:ebi:REQ107843",
@@ -76967,6 +77144,13 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Boston Scientific",
+   "title": "Endoscopy Commercial Strategy & Excellence Intern",
+   "location": "Marlboro, MA, US",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814004417",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Carnegie Mellon University",
    "title": "Enabling Mission Capability at Scale Intern",
    "location": "Pittsburgh, PA",
@@ -77089,14 +77273,14 @@
    "company": "Corning",
    "title": "Environmental Health & Safety Intern - Summer 2027",
    "location": "",
-   "url": "https://corningjobs.corning.com/job/Newton-Environmental-Health-&amp;-Safety-Intern-Summer-2027-NC-28658/1452790100/",
+   "url": "https://corningjobs.corning.com/job/Newton-Environmental-Health-&amp;-Safety-Intern-Summer-2027-NC-28658/1454626100/",
    "reason": "non-ME discipline"
   },
   {
    "company": "Corning",
    "title": "Environmental Health & Safety Intern - Summer 2027",
    "location": "",
-   "url": "https://corningjobs.corning.com/job/Newton-Environmental-Health-&amp;-Safety-Intern-Summer-2027-NC-28658/1454626100/",
+   "url": "https://corningjobs.corning.com/job/Newton-Environmental-Health-&amp;-Safety-Intern-Summer-2027-NC-28658/1452790100/",
    "reason": "non-ME discipline"
   },
   {
@@ -78059,6 +78243,13 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Technical Engineering - Intern",
+   "location": "Beaufort, SC, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477103414",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Lucid Motors",
    "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
    "location": "Newark, CA",
@@ -78172,51 +78363,9 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "title": "Researcher Intern - Coreai",
+   "location": "Redmond, WA; Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
    "reason": "no mechanical signal"
   },
   {
