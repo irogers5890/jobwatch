@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T00:31:43+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50193084562",
- "scanned": 31141,
+ "generated": "2026-12-18T00:51:37+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50196110557",
+ "scanned": 31334,
  "boards": 361,
  "errors": [
   {
@@ -533,12 +533,6 @@
    "kept": 25
   },
   {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 3
-  },
-  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -615,12 +609,6 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 10
-  },
-  {
-   "company": "Qualcomm",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 11
   },
   {
    "company": "RTX",
@@ -876,14 +864,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 191,
-  "non-ME discipline": 659,
-  "not a student req": 27823,
-  "no Summer/Fall 2027": 186,
-  "outside the US": 315,
-  "software / data / AI role": 658,
-  "off-target season in title": 167,
-  "master's/PhD only": 295,
+  "no mechanical signal": 195,
+  "non-ME discipline": 683,
+  "not a student req": 27828,
+  "no Summer/Fall 2027": 201,
+  "outside the US": 325,
+  "software / data / AI role": 680,
+  "off-target season in title": 186,
+  "master's/PhD only": 375,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -4373,8 +4361,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00",
-   "stale": true
+   "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
    "id": "wd:rockwellautomation:R26-8671",
@@ -8149,6 +8136,61 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "gh:echodyneinternships:4736983006",
+   "title": "Summer Intern System Integration and Test Engineer",
+   "location": "Kirkland, WA",
+   "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4736983006",
+   "posted": "2026-12-18",
+   "body": "Radar Reinvented. Echodyne offers the world\u2019s first compact solid-state true beam-steering radar for a wide range of industries and applications. Our high-performance radars work in all weather and are designed for autonomous vehicles, uncrewed aircraft & drones, and security of borders, critical infrastructure, and smart cities. The company combines the patented technology of metamaterials with powerful software to create a radar sensor with unprecedented performance at commercial price points. Echodyne offers its radars to companies working in Automotive, Transportation, Critical Infrastructure Protection, Border Security, Smart Cities, Uncrewed Aircraft Systems (UAS), and Airspace Management including Urban Air Mobility (UTM). Echodyne is seeking a Summer Intern System Integration and Test Engineer to join our fast-growing team. ROLE OVERVIEW We are looking for a Summer Intern \u2013 System Integration and Test to support our System Integration and Test team in testing and refining the test environment for performance testing radar systems and the EchoWare product connected to different radars. This role focuses on performing testing with various hardware and software tools to validate a performance lab for the radars and related systems. This will involve end-to-end work from evaluating the test tools to using them on real equipment and developing metrics for evaluating performance. This is an exciting opportunity for students interested in getting into real-world test environments and getting experience with developing and validating a system test pipeline. RESPONSIBILITIES Evaluate performance test tool requirements for verifiability and develop a validation plan. Perform testing of the performance suite with the EchoWare software product. Perform comparative testing with radar systems in both lab and field environments to validate performance tool testing. Analyze data between both and generate a validation report indicating the level of confidence that can be established with simulated vs. real world testing. Present to an audience of stakeholders the findings for the purposes of acceptance and potential updates to the tooling. ESSENTIAL DELIVERABLES Test Plan and Protocol for both simulator tools and the comparison to real world. Performance of tests and the collection of related data for analysis. Structured analysis with clear rationale for conclusions regarding confidence, proposal for acceptance and future improvements. REQUIRED QUALIFICATIONS Currently pursuing a degree in Computer Science, Engineering, Applied Mathematics, Data Science, or a related field, with preference for students in their junior year or above. Strong Python programming skills. Strong problem-solving skills and attention to detail. Ability to work independently and collaborate in a team environment. Eagerness to learn and adapt in a dynamic setting. Echodyne\u2019s technology is export controlled by the U.S. Government and we must evaluate an applicant\u2019s eligibility to handle export-controlled information or obtain required Government authorizations. Therefore, we will ask you as part of the application process to identify whether you are a U.S. Citizen or green card holder, or have asylum/refugee status in the U.S. WHAT WE OFFER Junior $38.00 per hour Senior $42.00 per hour Graduate (BS complete) $44.00 per hour This is a non-exempt role. INTERNSHIP SPECIFIC BENEFITS A collaborative, inclusive, and fun work environment. Opportunities to work on meaningful projects that have a direct impact. Orca Card provided. Free snacks and drinks. Enjoy waffles every Wednesday morning while getting to interact with the rest of the company (Our office smells AMAZING).",
+   "season": "unstated",
+   "company": "Echodyne",
+   "src": "Echodyne",
+   "score": {
+    "total": 63,
+    "base": 51,
+    "fit": 28,
+    "loc": 8,
+    "traj": 11,
+    "pay": 4,
+    "rate": [
+     44.0,
+     44.0
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.0,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "title: integration",
+      9
+     ],
+     [
+      "body: test plan",
+      6
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "pay $44/hr",
+      4
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:51:37+00:00"
+  },
+  {
    "id": "wd:generalmotors:JR-202619411",
    "title": "2027 Summer Manufacturing Intern - Mechanical Engineer",
    "location": "Arlington, Texas, United States of America; Wentzville, Missouri, United States of America; Romulus, Michigan, United States of America; Roanoke, Indiana, United States of America; Lake Orion, Michigan, United States of America; Bedford, Indiana, United States of America; Kansas City, Kansas, United States of America; Bay City, Michigan, United States of America; Wyoming, Michigan, United States of America; Defiance, Ohio, United States of America; Toledo, Ohio, United States of America; Spring Hill, Tennessee, United States of America; Saginaw, Michigan, United States of America; Lansing, Michigan, United States of America; Detroit, Michigan, United States of America; Flint, Michigan, United States of America; Bowling Green, Kentucky, United States of America; Rochester, New York, United States of America; Parma, Ohio, United States of America; Marion, Indiana, United States of America",
@@ -8257,8 +8299,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -17847,8 +17888,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00",
-   "stale": true
+   "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
    "id": "or:ibwujb:10680",
@@ -20210,8 +20250,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00",
-   "stale": true
+   "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
    "id": "or:ibwujb:11206",
@@ -21055,8 +21094,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "ef:qualcomm.com:3100898",
@@ -21115,8 +21153,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -21179,8 +21216,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00",
-   "stale": true
+   "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
    "id": "ab:regent:9e314bda-fce1-444b-9874-bacd332880f9",
@@ -22114,6 +22150,46 @@
     ]
    },
    "first_seen": "2026-10-14T01:17:06+00:00"
+  },
+  {
+   "id": "ls:057f7de6-5970-40df-80d7-39a7a6e502fa",
+   "listing_only": true,
+   "company": "Toshiba America Electronic Components",
+   "title": "Servo Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern",
+   "posted": "2026-12-17",
+   "body": "Servo Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (unscanned companies)",
+   "score": {
+    "total": 43,
+    "base": 31,
+    "fit": 14,
+    "loc": 7,
+    "traj": 10,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 1.0,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:51:37+00:00"
   },
   {
    "id": "wd:kla:2642439",
@@ -24887,8 +24963,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00",
-   "stale": true
+   "first_seen": "2026-10-15T09:17:02+00:00"
   },
   {
    "id": "wd:globalhr:01887900",
@@ -28626,8 +28701,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T15:03:05+00:00",
-   "stale": true
+   "first_seen": "2026-11-20T15:03:05+00:00"
   },
   {
    "id": "wd:globalhr:01889105",
@@ -30234,8 +30308,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00",
-   "stale": true
+   "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
    "id": "ab:regent:068d624a-7ff2-4023-b98c-0de32a84a03a",
@@ -32551,8 +32624,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00",
-   "stale": true
+   "first_seen": "2026-10-13T20:39:35+00:00"
   },
   {
    "id": "ab:regent:ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
@@ -34080,50 +34152,6 @@
    "stale": true
   },
   {
-   "id": "ef:microsoft.com:200069959",
-   "title": "AV Producer INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
-   "posted": "2026-12-08",
-   "body": "Overview Microsoft Research India is looking for a creative and self-driven AV Producer Intern to support the lab's storytelling, media production, event communications and event support efforts. This role is ideal for someone passionate about video creation, content production, photography, and digital storytelling. You will work with researchers, event organizers, leadership, and communications teams to create engaging visual content that showcases research, people, events, and lab culture. You will gain hands-on experience across the media production lifecycle, from planning and recording to editing, publishing, and archiving. Responsibilities Support the planning, recording, and production of videos for research projects, talks, interviews, events, and internal communications. Assist with video editing, audio cleanup, color correction, captioning, and packaging content for approved publishing channels. Capture photographs, video footage, and b-roll during lab events, workshops, research showcases, and leadership engagements. Create short-form edits, highlight reels, thumbnails, and supporting promotional assets. Organize, archive, and maintain video, photo, project, and release-related assets using established content-management processes. Help maintain recording equipment, studio facilities, and AV inventory, including basic readiness checks and setup or teardown support. Coordinate with researchers, program managers, event leads, vendors, and communications teams to collect inputs and meet agreed production timelines. Assist in developing storyboards, scripts, interview questions, shot lists, and production plans. Support live and hybrid event production activities, including recording, dry runs, and post-event media preparation. Contribute to improving templates, documentation, production workflows, accessibility practices, and reusable content standards. Qualifications Currently pursuing a Bachelor's or Master's degree in Media, Multimedia, Mass Communication, Journalism, Design, Visual Communication, Film Production, or a related discipline. Strong interest in videography, photography, video editing, and digital storytelling. Familiarity with the video-editing platform such as Adobe Premiere Pro or Final Cut Pro. Good written and verbal communication skills. Ability to manage multiple tasks, follow production processes, and work effectively with diverse stakeholders. Strong organizational skills, attention to detail, and willingness to learn. Preferred Qualifications Experience creating videos, podcasts, reels, social content, interviews, or event coverage projects. Working knowledge of Adobe Creative Cloud applications such as Premiere Pro, After Effects, Photoshop, Illustrator, or Audition. Basic understanding of camera operation, lighting, framing, composition, and audio-recording techniques. Familiarity with Microsoft 365 applications, including Teams, SharePoint, PowerPoint, and OneDrive. Experience operating cameras, microphones, lighting equipment, or streaming and recording platforms. A portfolio, demo reel, channel, or work samples demonstrating relevant creative and technical skills. This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
-   "season": "unstated",
-   "company": "Microsoft",
-   "src": "Microsoft",
-   "score": {
-    "total": 34,
-    "base": 28,
-    "fit": 1,
-    "loc": 0,
-    "traj": 19,
-    "pay": 8,
-    "rate": [
-     39.36,
-     84.45
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 10.0,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "est. pay $62/hr",
-      8
-     ],
-     [
-      "body: inventor",
-      4
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:57:20+00:00",
-   "stale": true
-  },
-  {
    "id": "wd:globalhr:01873971",
    "title": "Systems Engineering - Summer Intern 2027 - Onsite",
    "location": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105, United States of America",
@@ -34668,50 +34696,6 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
-   "id": "ls:957e6de9-903c-49f3-b5f8-b7c6c67ad8f4",
-   "listing_only": true,
-   "company": "Qualcomm",
-   "title": "Government Technologies Engineering Intern - Qgov",
-   "location": "Boulder, CO; San Diego, CA",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
-   "posted": "2026-09-18",
-   "body": "Government Technologies Engineering Intern - Qgov. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (boards down)",
-   "score": {
-    "total": 34,
-    "base": 42,
-    "fit": 18,
-    "loc": 5,
-    "traj": 17,
-    "pay": 2,
-    "rate": [
-     44,
-     44
-    ],
-    "rate_src": "trajectory",
-    "fresh": -8,
-    "age": 91.0,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "est. pay $44/hr",
-      2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-18T00:31:43+00:00"
   },
   {
    "id": "wd:3m:R01174377",
@@ -38506,6 +38490,49 @@
    "stale": true
   },
   {
+   "id": "ef:microsoft.com:200069959",
+   "title": "AV Producer INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
+   "posted": "2026-12-08",
+   "body": "Overview Microsoft Research India is looking for a creative and self-driven AV Producer Intern to support the lab's storytelling, media production, event communications and event support efforts. This role is ideal for someone passionate about video creation, content production, photography, and digital storytelling. You will work with researchers, event organizers, leadership, and communications teams to create engaging visual content that showcases research, people, events, and lab culture. You will gain hands-on experience across the media production lifecycle, from planning and recording to editing, publishing, and archiving. Responsibilities Support the planning, recording, and production of videos for research projects, talks, interviews, events, and internal communications. Assist with video editing, audio cleanup, color correction, captioning, and packaging content for approved publishing channels. Capture photographs, video footage, and b-roll during lab events, workshops, research showcases, and leadership engagements. Create short-form edits, highlight reels, thumbnails, and supporting promotional assets. Organize, archive, and maintain video, photo, project, and release-related assets using established content-management processes. Help maintain recording equipment, studio facilities, and AV inventory, including basic readiness checks and setup or teardown support. Coordinate with researchers, program managers, event leads, vendors, and communications teams to collect inputs and meet agreed production timelines. Assist in developing storyboards, scripts, interview questions, shot lists, and production plans. Support live and hybrid event production activities, including recording, dry runs, and post-event media preparation. Contribute to improving templates, documentation, production workflows, accessibility practices, and reusable content standards. Qualifications Currently pursuing a Bachelor's or Master's degree in Media, Multimedia, Mass Communication, Journalism, Design, Visual Communication, Film Production, or a related discipline. Strong interest in videography, photography, video editing, and digital storytelling. Familiarity with the video-editing platform such as Adobe Premiere Pro or Final Cut Pro. Good written and verbal communication skills. Ability to manage multiple tasks, follow production processes, and work effectively with diverse stakeholders. Strong organizational skills, attention to detail, and willingness to learn. Preferred Qualifications Experience creating videos, podcasts, reels, social content, interviews, or event coverage projects. Working knowledge of Adobe Creative Cloud applications such as Premiere Pro, After Effects, Photoshop, Illustrator, or Audition. Basic understanding of camera operation, lighting, framing, composition, and audio-recording techniques. Familiarity with Microsoft 365 applications, including Teams, SharePoint, PowerPoint, and OneDrive. Experience operating cameras, microphones, lighting equipment, or streaming and recording platforms. A portfolio, demo reel, channel, or work samples demonstrating relevant creative and technical skills. This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "season": "unstated",
+   "company": "Microsoft",
+   "src": "Microsoft",
+   "score": {
+    "total": 31,
+    "base": 28,
+    "fit": 1,
+    "loc": 0,
+    "traj": 19,
+    "pay": 8,
+    "rate": [
+     39.36,
+     84.45
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 10.0,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "est. pay $62/hr",
+      8
+     ],
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:57:20+00:00"
+  },
+  {
    "id": "wd:ngc:R10262501",
    "title": "2027 Industrial Safety Engineering Intern (Spring) - Magna UT",
    "location": "United States-Utah-Magna, United States of America",
@@ -39731,8 +39758,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:globalhr:01871049",
@@ -40380,46 +40406,6 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
-  },
-  {
-   "id": "ls:58e2a3a7-5769-484d-bdb1-0eb0638a405d",
-   "listing_only": true,
-   "company": "Qualcomm",
-   "title": "Automotive Engineer Intern",
-   "location": "San Diego, CA",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720740553",
-   "posted": "2026-09-18",
-   "body": "Automotive Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (boards down)",
-   "score": {
-    "total": 30,
-    "base": 38,
-    "fit": 14,
-    "loc": 5,
-    "traj": 17,
-    "pay": 2,
-    "rate": [
-     44,
-     44
-    ],
-    "rate_src": "trajectory",
-    "fresh": -8,
-    "age": 91.0,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "est. pay $44/hr",
-      2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-18T00:31:43+00:00"
   },
   {
    "id": "wd:amat:R2626242",
@@ -46553,53 +46539,6 @@
    "stale": true
   },
   {
-   "id": "ef:ralliant.com:11313",
-   "title": "Applications Engineering Intern (Summer 2027)",
-   "location": "Beaverton, OR, US",
-   "url": "https://ralliant.eightfold.ai/careers/job/1133916926134",
-   "posted": "2026-12-01",
-   "body": "Are you a hard-working, dedicated individual and an inquisitive problem solver? If so, then Tektronix might be the place for you! We are seeking a Summer 2027 intern for our Signal Acquisition and Analysis Portfolio team to gain hands-on experience in product line application engineering. This role will immerse you in the design and development of cutting-edge test and measurement solutions, providing a solid foundation in engineering principles and practices. As an Applications Engineer Intern, you will play a pivotal role in bridging the gap between our engineering teams and customers. You will be involved in designing, developing, and implementing electrical, hardware, and software solutions to meet specific customer needs. This position is highly technical and requires a deep understanding of engineering principles, as well as the ability to apply this knowledge to solve complex problems and create innovative solutions. You will work closely with cross-functional teams to ensure the successful implementation of design projects and provide technical support to customers, helping them to optimize their use of our products. Responsibilities: Engineering Design: Participate in the design and development of test and measurement solutions, applying electrical, hardware, and software engineering principles and methodologies. Technical Problem Solving: Work on resolving complex technical issues and projects, utilizing your engineering knowledge and analytical skills. Product Development: Assist in the development and testing of new products, including prototyping, validation, and performance analysis. Technical Documentation: Create and maintain detailed technical documentation, including design specifications, test plans, and user manuals. Collaboration: Work closely with cross-functional teams, including hardware and software engineers, to ensure the successful implementation of design projects. Qualifications: Currently enrolled in an undergraduate or graduate Engineering program such as Electrical Engineering, Computer Engineering, or a related field. Strong foundation in electrical engineering principles and practices. Excellent written, verbal, and listening communication skills with both internal and external stakeholders. Ability to work well in a team to tackle sophisticated challenges. Ability to coordinate, prioritize, and complete sophisticated tasks in a timely manner. Familiarity with C++, Python, C#, Networking, or Software Security is ideal. A strong curiosity about Signal Processing and Embedded Systems is helpful. Experience with oscilloscopes, crafting training and training material, and creating and delivering technical presentations. Project Examples: Designing demo boards and replicating customer end use setups to showcase the capabilities of our solutions (scopes, probes and software). Participating in customer visits and working with customers to resolve issues they are experiencing. Writing test scripts (like SCPI or Python) to automate test routines for higher accuracy and more measurement throughput. #LI-JW2 Ralliant Corporation Overview Ralliant, originally part of Fortive, now stands as a bold, independent public company driving innovation at the forefront of precision technology. With a global footprint and a legacy of excellence, we empower engineers to bring next-generation breakthroughs to life \u2014 faster, smarter, and more reliably. Our high-performance instruments, sensors, and subsystems fuel mission-critical advancements across industries, enabling real-world impact where it matters most. At Ralliant we're building the future, together with those driven to push boundaries, solve complex problems, and leave a lasting mark on the world. About Tektronix Tektronix, a wholly owned subsidiary of Ralliant Corporation, is a place where people are challenged to explore the boundaries of what\u2019s possible, bringing the digital future one step closer every day. Through precision-engineered measurement solutions, we work with our customers to eliminate the barriers between inspiration and realization of world-changing technologies. We believe that cultivating a deeper sense of loyalty and belonging is key to how we attract and retain our best people. This reality inspires our Inclusion & Diversity vision, We Are More Together, and guides our approach as we all work toward creating great places where our teams work and thrive. Realize your true potential at Tektronix \u2013 join us in revolutionizing a better tomorrow! We Are an Equal Opportunity Employer. Ralliant Corporation and all Ralliant Companies are proud to be equal opportunity employers. We value and encourage diversity and solicit applications from all qualified applicants without regard to race, color, national origin, religion, sex, age, marital status, disability, veteran status, sexual orientation, gender identity or expression, or other characteristics protected by law. Ralliant and all Ralliant Companies are also committed to providing reasonable accommodations for applicants with disabilities. Individuals who need a reasonable accommodation because of a disability for any part of the employment application process, please contact us at applyassistance@Ralliant.com. Pay Range The hourly rate for this position is $25.00 - $30.00, with pay determined based on your qualifications, experience, and location. This is a full-time internship, and you'll work 40 hours per week throughout the program.",
-   "season": "ok",
-   "company": "Tektronix",
-   "src": "Tektronix",
-   "score": {
-    "total": 27,
-    "base": 24,
-    "fit": 14,
-    "loc": 0,
-    "traj": 12,
-    "pay": -2,
-    "rate": [
-     25.0,
-     30.0
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 17.0,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "body: test plan",
-      6
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "pay $28/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-05T07:38:20+00:00"
-  },
-  {
    "id": "ef:ralliant.com:11168",
    "title": "System Level Verification Engineer Intern (Summer 2027)",
    "location": "US",
@@ -46645,6 +46584,53 @@
     ]
    },
    "first_seen": "2026-11-19T22:29:07+00:00"
+  },
+  {
+   "id": "ef:ralliant.com:11313",
+   "title": "Applications Engineering Intern (Summer 2027)",
+   "location": "Beaverton, OR, US",
+   "url": "https://ralliant.eightfold.ai/careers/job/1133916926134",
+   "posted": "2026-12-01",
+   "body": "Are you a hard-working, dedicated individual and an inquisitive problem solver? If so, then Tektronix might be the place for you! We are seeking a Summer 2027 intern for our Signal Acquisition and Analysis Portfolio team to gain hands-on experience in product line application engineering. This role will immerse you in the design and development of cutting-edge test and measurement solutions, providing a solid foundation in engineering principles and practices. As an Applications Engineer Intern, you will play a pivotal role in bridging the gap between our engineering teams and customers. You will be involved in designing, developing, and implementing electrical, hardware, and software solutions to meet specific customer needs. This position is highly technical and requires a deep understanding of engineering principles, as well as the ability to apply this knowledge to solve complex problems and create innovative solutions. You will work closely with cross-functional teams to ensure the successful implementation of design projects and provide technical support to customers, helping them to optimize their use of our products. Responsibilities: Engineering Design: Participate in the design and development of test and measurement solutions, applying electrical, hardware, and software engineering principles and methodologies. Technical Problem Solving: Work on resolving complex technical issues and projects, utilizing your engineering knowledge and analytical skills. Product Development: Assist in the development and testing of new products, including prototyping, validation, and performance analysis. Technical Documentation: Create and maintain detailed technical documentation, including design specifications, test plans, and user manuals. Collaboration: Work closely with cross-functional teams, including hardware and software engineers, to ensure the successful implementation of design projects. Qualifications: Currently enrolled in an undergraduate or graduate Engineering program such as Electrical Engineering, Computer Engineering, or a related field. Strong foundation in electrical engineering principles and practices. Excellent written, verbal, and listening communication skills with both internal and external stakeholders. Ability to work well in a team to tackle sophisticated challenges. Ability to coordinate, prioritize, and complete sophisticated tasks in a timely manner. Familiarity with C++, Python, C#, Networking, or Software Security is ideal. A strong curiosity about Signal Processing and Embedded Systems is helpful. Experience with oscilloscopes, crafting training and training material, and creating and delivering technical presentations. Project Examples: Designing demo boards and replicating customer end use setups to showcase the capabilities of our solutions (scopes, probes and software). Participating in customer visits and working with customers to resolve issues they are experiencing. Writing test scripts (like SCPI or Python) to automate test routines for higher accuracy and more measurement throughput. #LI-JW2 Ralliant Corporation Overview Ralliant, originally part of Fortive, now stands as a bold, independent public company driving innovation at the forefront of precision technology. With a global footprint and a legacy of excellence, we empower engineers to bring next-generation breakthroughs to life \u2014 faster, smarter, and more reliably. Our high-performance instruments, sensors, and subsystems fuel mission-critical advancements across industries, enabling real-world impact where it matters most. At Ralliant we're building the future, together with those driven to push boundaries, solve complex problems, and leave a lasting mark on the world. About Tektronix Tektronix, a wholly owned subsidiary of Ralliant Corporation, is a place where people are challenged to explore the boundaries of what\u2019s possible, bringing the digital future one step closer every day. Through precision-engineered measurement solutions, we work with our customers to eliminate the barriers between inspiration and realization of world-changing technologies. We believe that cultivating a deeper sense of loyalty and belonging is key to how we attract and retain our best people. This reality inspires our Inclusion & Diversity vision, We Are More Together, and guides our approach as we all work toward creating great places where our teams work and thrive. Realize your true potential at Tektronix \u2013 join us in revolutionizing a better tomorrow! We Are an Equal Opportunity Employer. Ralliant Corporation and all Ralliant Companies are proud to be equal opportunity employers. We value and encourage diversity and solicit applications from all qualified applicants without regard to race, color, national origin, religion, sex, age, marital status, disability, veteran status, sexual orientation, gender identity or expression, or other characteristics protected by law. Ralliant and all Ralliant Companies are also committed to providing reasonable accommodations for applicants with disabilities. Individuals who need a reasonable accommodation because of a disability for any part of the employment application process, please contact us at applyassistance@Ralliant.com. Pay Range The hourly rate for this position is $25.00 - $30.00, with pay determined based on your qualifications, experience, and location. This is a full-time internship, and you'll work 40 hours per week throughout the program.",
+   "season": "ok",
+   "company": "Tektronix",
+   "src": "Tektronix",
+   "score": {
+    "total": 27,
+    "base": 24,
+    "fit": 14,
+    "loc": 0,
+    "traj": 12,
+    "pay": -2,
+    "rate": [
+     25.0,
+     30.0
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 17.0,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: test plan",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "pay $28/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "or:edbz:25017537",
@@ -73118,8 +73104,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "or:ibwujb:10637",
@@ -78518,9 +78503,51 @@
   },
   {
    "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "location": "Redmond, WA; Mountain View, CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "Santiago de Quer\u00e9taro, Qro., MX",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Product Management Student Worker",
+   "location": "BG, RS",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Security Research: Internship Opportunities, SPEAR Team",
+   "location": "Redmond, WA, US",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
    "reason": "no mechanical signal"
   },
   {
@@ -78809,6 +78836,111 @@
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460944",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "AI & Datacenter Business Development Intern (S\u00e3o Paulo)",
+   "location": "S\u00e3o Paulo, SP, BR",
+   "url": "https://careers.qualcomm.com/careers/job/446722651301",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Enterprise Business Development Intern (Mexico City)",
+   "location": "M\u00e9xico D.F., CDMX, MX",
+   "url": "https://careers.qualcomm.com/careers/job/446721241959",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
+   "location": "CO; Remote",
+   "url": "https://careers.qualcomm.com/careers/job/446719378698",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Engineering Systems - 6 Months, Nuremberg",
+   "location": "Nord, BY, DE",
+   "url": "https://careers.qualcomm.com/careers/job/446722246976",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Government Affairs Intern \u2013 Middle East & Africa (MEA) - 6 months, Riyadh",
+   "location": "Riyadh, Riyadh Province, SA",
+   "url": "https://careers.qualcomm.com/careers/job/446722113331",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Product Security - 6 months, Germany",
+   "location": "Berlin, BE, DE; Amsterdam, NH, NL",
+   "url": "https://careers.qualcomm.com/careers/job/446722784045",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
+   "location": "Tijuana, B.C., MX",
+   "url": "https://careers.qualcomm.com/careers/job/446722688529",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
+   "location": "Kfar Netter, Center District, IL",
+   "url": "https://careers.qualcomm.com/careers/job/446722712848",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern \u2013 Automated Driving Functions - 6 months, Munich,\u00a0Germany",
+   "location": "Munich, BY, DE",
+   "url": "https://careers.qualcomm.com/careers/job/446722334540",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Finance & Accounting Internship - Summer 2027",
+   "location": "San Diego, CA, US",
+   "url": "https://careers.qualcomm.com/careers/job/446721159170",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
+   "location": "San Diego, CA, US; Austin, TX, US; Boxborough, MA, US; Tempe, AZ, US; Santa Clara, CA, US",
+   "url": "https://careers.qualcomm.com/careers/job/446720740649",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Intern - Marketing Operations - Sao Paulo",
+   "location": "S\u00e3o Paulo, SP, BR",
+   "url": "https://careers.qualcomm.com/careers/job/446720395154",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Intern - Purchasing Intern - (Sao Paolo)",
+   "location": "S\u00e3o Paulo, SP, BR",
+   "url": "https://careers.qualcomm.com/careers/job/446715938373",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Product Management Internship - Summer 2027",
+   "location": "San Diego, CA, US",
+   "url": "https://careers.qualcomm.com/careers/job/446720741706",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
+   "location": "San Diego, CA, US; Tempe, AZ, US; Irvine, CA, US; Santa Clara, CA, US",
+   "url": "https://careers.qualcomm.com/careers/job/446720740912",
+   "reason": "non-ME discipline"
   },
   {
    "company": "REGENT",
@@ -79310,15 +79442,15 @@
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Electrical Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
    "reason": "non-ME discipline"
   },
   {
