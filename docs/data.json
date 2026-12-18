@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T16:24:14+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50337463915",
- "scanned": 31350,
+ "generated": "2026-12-18T16:44:14+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50341293664",
+ "scanned": 31330,
  "boards": 362,
  "errors": [
   {
@@ -275,12 +275,6 @@
    "kept": 0
   },
   {
-   "company": "Endress Hauser",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 0
-  },
-  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -303,12 +297,6 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 1
-  },
-  {
-   "company": "Festo",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 2
   },
   {
    "company": "Firefly Aerospace",
@@ -545,6 +533,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 3
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -591,12 +585,6 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 28
-  },
-  {
-   "company": "Paccar",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 21
   },
   {
    "company": "Pentair",
@@ -755,12 +743,6 @@
    "kept": 21
   },
   {
-   "company": "Tecan",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 0
-  },
-  {
    "company": "Teledyne FLIR",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -888,14 +870,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 185,
-  "non-ME discipline": 656,
-  "not a student req": 27925,
-  "no Summer/Fall 2027": 201,
-  "outside the US": 326,
-  "software / data / AI role": 664,
-  "off-target season in title": 181,
-  "master's/PhD only": 377,
+  "no mechanical signal": 191,
+  "non-ME discipline": 668,
+  "not a student req": 27930,
+  "no Summer/Fall 2027": 196,
+  "outside the US": 324,
+  "software / data / AI role": 672,
+  "off-target season in title": 185,
+  "master's/PhD only": 308,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -4889,8 +4871,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:30:58+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:30:58+00:00"
   },
   {
    "id": "sr:BoschGroup:744000167816541",
@@ -7986,67 +7967,67 @@
    "first_seen": "2026-11-24T20:46:47+00:00"
   },
   {
-   "id": "ab:cerebras:088ea695-e264-447a-a5ce-b1534b0bac6b",
-   "title": "System Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
-   "posted": "2026-12-09",
-   "body": "ABOUT CEREBRAS Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds. This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation. About the Role Cerebras Systems is seeking a motivated Hardware Engineering Intern to join our System Hardware team. This internship provides hands-on experience developing, integrating, validating, and debugging advanced AI hardware systems. You will work alongside experienced engineers on real engineering problems involving hardware design, system integration, validation, and testing. The role is designed for someone early in their engineering career who has strong fundamentals, enjoys working directly with hardware, and wants to learn how complex computing systems are designed, built, tested, and improved. The intern will be given meaningful technical responsibilities while receiving mentorship and guidance from the greater Engineering team. What You'll Do - Work on hardware design, bring up, debug, validation and system integration. Execute test plans and experiments on prototype and production hardware. - Collect, organize, and analyze hardware test and system performance data. Help investigate hardware failures and unexpected system behavior. - Use lab equipment such as oscilloscopes, digital multimeters, power supplies, electronic loads, and other diagnostic tools. - Support debugging across boards, components, interconnects, power systems, sensors, and other system-level hardware. - Work with engineers to reproduce issues, isolate root causes, and verify potential fixes. Assist with electrical measurements and basic signal-integrity and power-integrity investigations. - Develop or improve scripts, test procedures, fixtures, and tools that make hardware validation more efficient and repeatable. - Document experiments, test configurations, results, failures, and technical findings clearly. - Participate in design reviews, debugging sessions, and technical discussions with engineers across hardware, firmware, software, manufacturing, and other teams. - Own a defined internship project and present the results and lessons learned to the team at the end of the internship. What We're Looking For - Currently pursuing or recently completed a BS or preferred MS in Electrical Engineering, Computer Engineering, Industrial Engineering, or a related technical field. - Strong understanding of fundamental electrical engineering concepts. Familiarity with digital and analog electronics, computer architecture, or embedded systems. - Some hands-on experience building, testing, or debugging hardware through coursework, labs, research, personal projects, robotics, Formula SAE, internships, or similar activities. - Comfortable working in a hardware laboratory environment. - Basic programming or scripting ability, preferably with Python or a similar language. - Ability to analyze data and approach technical problems systematically. - Strong written and verbal communication skills. - Curiosity and willingness to ask questions, investigate unfamiliar problems, and learn from experienced engineers. - Ability to work collaboratively in a multidisciplinary engineering environment. Nice to Have Experience in one or more of the following is helpful but not required: - PCB design, bring-up, or debugging - Oscilloscopes, logic analyzers, or other laboratory instrumentation - Signal integrity (SI) or power integrity (PI) - High-speed interfaces - Power electronics or power-delivery systems - Thermal / Mechanical testing or system characterization - Python-based test automation or data analysis - Embedded systems, microcontrollers, FPGA development, or firmware - Hardware reliability or failure analysis - Server, datacenter, or high-performance computing hardware What Success Looks Like A successful Hardware Systems Engineering Intern will: - Develop a strong understanding of the system and the engineering problem they are working on. - Become increasingly independent in executing experiments and debugging hardware. - Approach problems methodically and use data to support conclusions. - Ask thoughtful questions and seek help when appropriate. - Communicate progress, results, and blockers clearly. - Incorporate feedback and demonstrate measurable technical growth throughout the internship. - Deliver a meaningful technical contribution to the NPI team. Interns are not expected to arrive knowing Cerebras hardware or every tool used by the team. We are looking for strong engineering fundamentals, hands-on curiosity, a willingness to learn, and evidence that you can take a technical problem and make steady progress toward solving it. Why Join Cerebras People who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we\u2019ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras: 1. Build a breakthrough AI platform beyond the constraints of the GPU. 2. Publish and open source their cutting-edge AI research. 3. Work on one of the fastest AI supercomputers in the world. 4. Enjoy job stability with startup vitality. 5. Our simple, non-corporate work culture that respects individual beliefs. Find out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! Apply today and become part of the forefront of groundbreaking advancements in AI! Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them. This website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
-   "season": "unstated",
-   "company": "Cerebras",
-   "src": "Cerebras",
+   "id": "sf:corningjobs.corning.com:1459959400",
+   "title": "Mechanical Engineering Intern - Summer 2027",
+   "location": "",
+   "url": "https://corningjobs.corning.com/job/Canton-Mechanical-Engineering-Intern-Summer-2027-NY-13617/1459959400/",
+   "posted": "2026-12-18",
+   "body": "> Requisition Number: 78095 The company built on breakthroughs. \u200b Join us.\u200b Corning is one of the world\u2019s leading innovators in glass, ceramic, and materials science. From the depths of the ocean to the farthest reaches of space, our technologies push the boundaries of what\u2019s possible. \u200b How do we do this? With our people. They break through limitations and expectations \u2013 not once in a career, but every day. They help move our company, and the world, forward. \u200b \u200bAt Corning, there are endless possibilities for making an impact. You can help connect the unconnected, drive the future of automobiles, transform at-home entertainment, and ensure the delivery of lifesaving medicines. And so much more.\u200b \u200bCome break through with us. The Specialty Materials segment manufactures products that provide more than 150 material formulations for glass, glass ceramics and fluoride crystals to meet demand for unique customer needs. Consequently, this segment operates in a wide variety of commercial and industrial markets that include display optics and components, semiconductor optics components, aerospace and defense, astronomy, ophthalmic products, telecommunications components and cover glass that is optimized for portable display devices. Role Purpose Summer engineering intern position to support the manufacturing and engineering of world-class, high-precision manufacturing systems. This is a dynamic position for an individual to work as part of Corning Advanced Optics\u2019 division engineering team. Focus will be on new designs for development equipment and process integration in support of developing and improving glass making processes. Responsibilities include completion of entry-level mechanical design tasks, creating and updating mechanical drawings, coordinating repairs with skilled trades personnel as needed, and using basic engineering techniques to support production lines within the plant environment. Duration: Summer 2027, 8-12 weeks Experiences/Education - Required BS or MS Candidate Coursework in Mechanical Engineering/Technology, or Engineering Science Strong organizational skills and detail oriented Good written and oral communication skills Working knowledge of engineering tools such as Solidworks, MATLAB, or Visual Basic programming in Excel US citizenship or Green Card holder This position does not support immigration sponsorship. \u200bThe range for this position is $1,635.00 - $3,185.00 biweekly. Starting pay for the successful applicant is prescribed based on geographic location, nature of position, and year in school. \u200b A job that shapes a life. Corning offers you the total package. We prohibit discrimination on the basis of race, color, gender, age, religion, national origin, sexual orientation, gender identity or expression, disability, veteran status or any other legally protected status. Corning is committed to providing equal employment opportunities and considers requests for reasonable accommodations in accordance with applicable laws. Individuals with disabilities or sincerely held religious beliefs may request reasonable accommodations to participate in the application or interview process, perform essential job functions, or access other benefits and privileges of employment. To submit a request for reasonable accommodation related to disability or religion, please contact us at accommodations@corning.com . <span",
+   "season": "ok",
+   "company": "Corning",
+   "src": "Corning",
    "score": {
     "total": 64,
-    "base": 58,
-    "fit": 39,
-    "loc": 8,
-    "traj": 11,
-    "pay": 0,
+    "base": 52,
+    "fit": 32,
+    "loc": 0,
+    "traj": 12,
+    "pay": 8,
     "rate": [
-     32,
-     32
+     40.88,
+     79.62
     ],
-    "rate_src": "trajectory",
-    "fresh": 6,
-    "age": 9.7,
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.7,
     "age_basis": "posted",
     "tier": "A",
     "why": [
      [
-      "body: fixture",
+      "title: mechanical",
+      12
+     ],
+     [
+      "pay $60/hr",
       8
      ],
      [
-      "body: root cause",
-      7
-     ],
-     [
-      "body: failure analysis",
-      7
-     ],
-     [
-      "body: test plan",
-      6
-     ],
-     [
-      "body: npi",
-      6
-     ],
-     [
-      "body: prototype",
+      "title: engineering intern",
       4
      ],
      [
-      "body: python",
+      "title: mechanical engineering intern",
       4
      ],
      [
-      "est. pay $32/hr",
-      0
+      "body: solidworks",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "body: matlab",
+      2
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-18T16:44:14+00:00"
   },
   {
    "id": "gh:freeformfuturecorp:7894117003",
@@ -8513,7 +8494,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -12969,6 +12951,69 @@
    "stale": true
   },
   {
+   "id": "gh:lucidmotors:5290822007",
+   "title": "AME Intern - Powertrain",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+   "posted": "2026-12-18",
+   "body": "About Lucid At Lucid, we are creating exceptional mobility experiences through innovation to drive the world forward. Built on Lucid\u2019s proprietary technology and software-defined vehicle architecture, our award-winning vehicles bring our \u201cCompromise Nothing\u2122\u201d approach to the global automotive market. That means refusing to choose between performance and sustainability, design and engineering, ambition and integrity. In Lucid Air and Lucid Gravity, we have designed and built vehicles that have redefined their segments, combining exceptional range, performance, design, and expansive space in a single experience. We achieve this through deep vertical integration, with design, engineering, and production happening in-house across our global offices and manufacturing facilities. Our teams come from industries around the world, united by a shared commitment to excellence. By refusing to settle, you can help redefine what\u2019s possible and shape the future of mobility. About the Team The Powertrain Advanced Manufacturing Engineering Team at Lucid plays a key role in developing and launching manufacturing processes, tooling, equipment, and automation systems that support electric vehicle production. Our team works across the full manufacturing lifecycle, from initial concepts and equipment specifications through installation, validation, and production ramp-up. We collaborate closely with Product Engineering, Manufacturing Operations, Quality, Automation and Controls, Maintenance, Facilities, Logistics, Supply Chain, and external equipment suppliers. Together, we develop safe, efficient, and scalable manufacturing solutions that support production quality and operational performance. About the Role Lucid is seeking a Powertrain Advanced Manufacturing Engineering Intern to support the development, implementation, and improvement of manufacturing processes and equipment. Reporting to the Powertrain Advanced Manufacturing Engineering leadership team, this internship provides hands-on experience with manufacturing engineering, tooling and equipment launches, process development, and robotic automation systems. You will work alongside experienced engineers to support equipment validation, troubleshoot manufacturing challenges, and identify opportunities to improve production efficiency. Throughout the 12-week program, you will contribute to engineering projects, collaborate with cross-functional teams, and develop practical experience in an advanced automotive manufacturing environment. This opportunity offers exposure to the complete manufacturing equipment lifecycle, from concept development through production readiness and operational handoff. What You Own Manufacturing Processes: Support the development and improvement of manufacturing processes by evaluating product requirements, participating in DFM/DFA reviews, and identifying opportunities to improve safety, quality, and production efficiency. Equipment Development: Contribute to manufacturing equipment and tooling projects by assisting with technical specifications, equipment requirements, supplier evaluations, and design reviews to support production readiness. Equipment Validation: Assist with equipment qualification, process validation, capability studies, and production trials to verify performance against safety, quality, cycle time, and reliability requirements. Problem Solving: Investigate manufacturing and equipment challenges using structured problem-solving methods, including 5 Why, root cause analysis, and Six Sigma principles, to recommend improvements and corrective actions. Process Optimization: Analyze manufacturing performance data to identify opportunities to reduce scrap, rework, and downtime while improving first-pass yield, throughput, and process consistency. Technical Documentation: Develop and maintain manufacturing instructions, process documentation, troubleshooting guides, and engineering records to support equipment operation, process standardization, and knowledge transfer. Cross-Functional Collaboration: Partner with engineering, manufacturing, quality, and equipment suppliers to track project progress, communicate technical findings, and support equipment launches and production readiness milestones. What You Bring Currently pursuing a bachelor's or master's degree in Mechanical Engineering, Industrial Engineering, Manufacturing Engineering, or a related technical field. Basic understanding of engineering principles and manufacturing processes through academic coursework, projects, or practical experience. Ability to analyze technical information, identify problems, and communicate findings clearly. Ability to manage assigned responsibilities, collaborate with cross-functional teams, and work with guidance. Ability to read, write, speak, and understand English sufficiently to perform the essential duties of the position, including understanding work instructions, safety procedures, and job-related communications. Preferred Qualifications Interest in automotive manufacturing, electric vehicle technology, or advanced manufacturing systems. Familiarity with engineering drawings, materials, manufacturing processes, or equipment design. Experience using Microsoft Excel, Word, or PowerPoint. Exposure to CAD software, 3D modeling, robotics, or manufacturing automation. Familiarity with structured problem-solving methods, data analysis, or process improvement through coursework, academic projects, or previous internship experience. Physical Requirements Standing and Walking: Ability to stand and walk for extended periods while working in a manufacturing environment. Manual Dexterity: Ability to handle tools, equipment, and components as required for assigned engineering activities. Lifting and Carrying: Ability to lift and carry materials or equipment as required for assigned tasks, with assistance or appropriate equipment when needed. Reaching and Bending: Ability to perform occasional reaching, bending, and other movements associated with equipment inspections and manufacturing activities. Work Environment: Ability to work in manufacturing areas where machinery, automated equipment, and production activities are present. PPE Expectations: Must wear required personal protective equipment, including safety shoes, safety glasses, gloves, and hearing protection, as applicable to assigned work areas and company safety standards. Work Requirement This role is fully onsite in both Casa Grande and Phoenix Hub facility . Daily in-person presence is required, and you must be available to work onsite beginning on your first day of employment. Internship Program Information Program Duration: 12 weeks Program Timing: May\u2013August or June\u2013September, depending on academic schedules. Schedule Flexibility: Internship end dates may be adjusted based on individual academic requirements and program needs. Work Location: Phoenix, Arizona Work Arrangement: Fully onsite At Lucid, we don\u2019t just welcome diversity - we celebrate it! Lucid Motors is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity and expression, marital status, and any other characteristic protected under applicable State or Federal laws and regulations. Compensation & Benefits: Lucid offers a comprehensive and competitive benefits package including medical, dental, and vision insurance; life and disability coverage; paid time off; paid holidays, paid sick leave; and a 401(k) retirement plan. Hourly/non-exempt employees accrue up to 120 hours paid time off, and salaried/exempt employee accrue up to 160 hours paid time off. Eligible employees may also participate in Lucid\u2019s equity program and/or a discretionary annual cash incentive program. Incentive and equity awards, if applicable, are determined based on individual performance, role scope, market considerations, and overall company results, in accordance with the terms of the applicable plans. Equal Opportunity: At Lucid, we believe diversity strengthens everything we build. Lucid Motors is proud to be an equal opportunity employer and is committed to providing an inclusive workplace for all. We consider all qualified applicants without regard to race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity or expression, marital status, or any other characteristic protected by applicable state or federal laws and regulations. Accessibility: Lucid Motors is committed to providing reasonable accommodations for qualified individuals with disabilities. If you need any accommodation to participate in the application process, please contact us at TA-Operations lucidmotors.com . This email address is designated solely for accommodation requests and is not monitored for job applications or resume submissions. To be considered for employment, all applications must be submitted through the Lucid Motors Careers website. Candidate Data Privacy: By submitting your application, you understand and agree that your personal data will be processed in accordance with our Candidate Privacy Notice . To all recruitment agencies: Lucid Motors does not accept agency resumes. Please do not forward resumes to Lucid Motors. Lucid Motors is not responsible for any fees related to unsolicited resumes.",
+   "season": "unstated",
+   "company": "Lucid Motors",
+   "src": "Lucid Motors",
+   "score": {
+    "total": 54,
+    "base": 42,
+    "fit": 29,
+    "loc": 0,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: root cause",
+      7
+     ],
+     [
+      "body: dfm",
+      7
+     ],
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T16:44:14+00:00"
+  },
+  {
    "id": "wd:micron:JR114471",
    "title": "Intern - Yield Enhancement  Engineer",
    "location": "Boise, ID - ID1, United States of America",
@@ -15195,8 +15240,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "gh:rocketlab:7989904003",
@@ -16407,8 +16451,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "gh:rocketlab:7984564003",
@@ -18245,8 +18288,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1456162633",
@@ -18305,8 +18347,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "ef:qualcomm.com:3095747",
@@ -19471,8 +19512,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "ab:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96",
@@ -25389,7 +25429,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00"
+   "first_seen": "2026-10-15T09:17:02+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -26584,8 +26625,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1454888033",
@@ -26644,8 +26684,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:philips:596341",
@@ -39299,7 +39338,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -42413,8 +42453,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1464398533",
@@ -42469,8 +42508,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
@@ -49886,8 +49924,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:globalhr:01868438",
@@ -51709,8 +51746,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:pg:R000157846",
@@ -54879,8 +54915,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "gh:pacificfusion:4505730009",
@@ -58517,8 +58552,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "sr:BoschGroup:744000159548369",
@@ -59107,8 +59141,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "ef:fortive.com:11036",
@@ -60010,8 +60043,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:pg:R000160920",
@@ -63456,8 +63488,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "wd:pg:R000157745",
@@ -64720,8 +64751,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1454889533",
@@ -64760,8 +64790,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000167690021",
@@ -67742,8 +67771,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:snc:R0031381",
@@ -68532,8 +68560,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000147075639",
@@ -71781,8 +71808,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1451434733",
@@ -71817,8 +71843,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000141642669",
@@ -77426,13 +77451,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Cerebras",
-   "title": "SI/PI Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "CesiumAstro",
    "title": "Summer 2027 - Flight Dynamics Internship",
    "location": "Huntsville, AL",
@@ -77683,6 +77701,20 @@
    "location": "Austin, TX, United States",
    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010168",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Endress Hauser",
+   "title": "Internship Controlling",
+   "location": "",
+   "url": "https://careers.endress.com/Belgium/job/Brussel-Bruxelles-Internship-Controlling-1140/756233301/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Endress Hauser",
+   "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
+   "location": "",
+   "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Entegris",
@@ -78401,15 +78433,15 @@
   {
    "company": "Lightmatter",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
+   "location": "Boston, MA; Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
    "reason": "non-ME discipline"
   },
   {
    "company": "Lightmatter",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Boston, MA; Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
    "reason": "non-ME discipline"
   },
   {
@@ -78589,51 +78621,9 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "title": "Researcher Intern - Coreai",
+   "location": "Redmond, WA; Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
    "reason": "no mechanical signal"
   },
   {
@@ -78722,17 +78712,129 @@
   },
   {
    "company": "Paccar",
-   "title": "Product & Market Intelligence Intern",
-   "location": "Renton, WA",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
+   "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
    "reason": "no mechanical signal"
   },
   {
    "company": "Paccar",
-   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
-   "location": "Mount Vernon, WA",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
+   "title": "2027 Summer Internship: Field Service Liaison",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Field-Service-Liaison-TX-76205-7864/1453574133/",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "2027 Summer Internship: Industrial Designer",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Accounting Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Accounting-Intern-OH-45601-8829/1455705733/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Facilities Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Facilities-Intern-OH-45601-8829/1454819833/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Facilities MRO Information Systems Summer  2027  Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Columbus-Facilities-MRO-Information-Systems-Summer-2027-Intern-MS-39701/1457573433/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Maintenance Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Maintenance-Intern-OH-45601-8829/1456499133/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Medical Admin Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Medical-Admin-Intern-OH-45601-8829/1454790933/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Operations Management Intern 1",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Operations-Management-Intern-1-OH-45601-8829/1456196433/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Safety Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Safety-Intern-OH-45601-8829/1454838133/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 -  Electrical Design Engineer Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Accounting Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship - Materials / Logistics / Supply Chain Analytics",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Materials-Logistics-Supply-Chain-Analytics-WA-98055/1447842333/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship - Retail Marketing",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Retail-Marketing-WA-98055/1444544433/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Electrical Validation Engineer",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Thermal Management Technician",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Technical Support Analyst Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Winter Internship - Sales Development",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Renton-Winter-Internship-Sales-Development-WA-98055/1458237433/",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Pacific Fusion",
@@ -79451,13 +79553,6 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Supply Chain Intern Summer 2027",
    "location": "Middle River, MD",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
@@ -79467,6 +79562,13 @@
    "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
