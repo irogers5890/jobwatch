@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T14:55:19+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50320505171",
- "scanned": 31415,
+ "generated": "2026-12-18T15:15:18+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50324279546",
+ "scanned": 31330,
  "boards": 362,
  "errors": [
   {
@@ -533,6 +533,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 3
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -864,14 +870,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 194,
-  "non-ME discipline": 684,
-  "not a student req": 27921,
-  "no Summer/Fall 2027": 199,
-  "outside the US": 323,
-  "software / data / AI role": 667,
+  "no mechanical signal": 193,
+  "non-ME discipline": 676,
+  "not a student req": 27919,
+  "no Summer/Fall 2027": 194,
+  "outside the US": 324,
+  "software / data / AI role": 671,
   "off-target season in title": 185,
-  "master's/PhD only": 382,
+  "master's/PhD only": 311,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -8551,7 +8557,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -25149,10 +25156,61 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:24857",
+   "id": "ef:lockheedmartin.com:23317",
+   "title": "Aerospace/Mechanical Engineer (Ground Test)- Intern",
+   "location": "Stratford, CT, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477644857",
+   "posted": "2026-12-07",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Pursuing a Bachelor's degree in Mechanical Engineering, Aerospace Engineering or related discipline from an accredited college. Strong analytical and problem-solving skills. Effective written and verbal communication skills for reporting test results and coordinating with engineering teams. Must be a US Citizen. Desired Skills Demonstrated ability to perform testing in a lab environment. Prior experience writing engineering test plans and reports. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 41,
+    "base": 38,
+    "fit": 27,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 11.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "title: mechanical",
+      12
+     ],
+     [
+      "body: test plan",
+      6
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:24860",
    "title": "Manufacturing Engineering Intern",
    "location": "Littleton, CO, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477797310",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477797301",
    "posted": "2026-12-08",
    "body": "Standard Job Description Performs in a collaborative environment to develop and implement manufacturing processes, procedures and production layouts for assemblies, equipment installation, processing, fabrication, and material handling. Drives adoption of new technologies and processes (automation, robotics, computer aided manufacturing software, etc.) to achieve greater efficiency, cost reduction and quality improvement. Creates and analyzes 3D based model data environment to optimize manufacturing process and digital work instructions. Leverages understanding of materials and automatic processes to define operations procedures and build sequences to drive operational excellence. Evaluates performance (including IoT devices, etc.) of equipment and tools to verify their efficiency and investigates and initiates corrective action of problems and deficiencies to ensure operational excellence. Leverages factory data to develop statistical process control approaches and integrates reporting and data analytics solutions for continuous improvement. Provides input to product design regarding design concepts and specification requirements to best utilize equipment and manufacturing techniques. Basic Qualifications Pursuing a BS degree in mechanical, electrical, aerospace engineering or a related discipline. \u2022 Proficient in MS Office tools (Word, Excel, PowerPoint etc.) \u2022 Knowledge of Manufacturing ERP systems \u2022 Ability to interpret complex engineering drawings \u2022 Manufacturing engineering floor experience. \u2022 Knowledgeable of general manufacturing / integration processes \u2022 Must be a United States citizen Desired Skills Process improvement experience \u2022 Make/Buy experience \u2022 SAP Experience \u2022 Cost / Schedule / Budget Responsibility \u2022 Internal candidates - experience with LM ME processes, practices and procedures, VE-CAMS, SAP, multi-tiered product structure \u2022 Experience in Geometric Dimensioning and Tolerancing (GD&T) \u2022 Knowledgeable of EGSE hardware and Cable Harness design and manufacture Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
@@ -25198,57 +25256,6 @@
      [
       "body: drawings",
       3
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:23317",
-   "title": "Aerospace/Mechanical Engineer (Ground Test)- Intern",
-   "location": "Stratford, CT, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477644857",
-   "posted": "2026-12-07",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Pursuing a Bachelor's degree in Mechanical Engineering, Aerospace Engineering or related discipline from an accredited college. Strong analytical and problem-solving skills. Effective written and verbal communication skills for reporting test results and coordinating with engineering teams. Must be a US Citizen. Desired Skills Demonstrated ability to perform testing in a lab environment. Prior experience writing engineering test plans and reports. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 41,
-    "base": 38,
-    "fit": 27,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 11.6,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: test",
-      12
-     ],
-     [
-      "title: mechanical",
-      12
-     ],
-     [
-      "body: test plan",
-      6
      ],
      [
       "pay $27/hr",
@@ -25422,7 +25429,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00"
+   "first_seen": "2026-10-15T09:17:02+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -39330,7 +39338,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -51420,10 +51429,10 @@
    "stale": true
   },
   {
-   "id": "ef:lockheedmartin.com:21940",
+   "id": "ef:lockheedmartin.com:21946",
    "title": "Systems Engineer Intern",
    "location": "Huntsville, AL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477477400",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477477677",
    "posted": "2026-12-03",
    "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications - Enrolled in Computer Science, Aerospace Engineering or other related degree program from an accredited college/university - Experience with programming languages such as C, C++, or Python - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Experience using or developing systems models or simulations to perform one or more of the following functions: a.) System Trade studies b.) Requirements decomposition c.) Performance Predictions d.) Algorithm prototype development e.) Scripting language experience (e.g., MATLAB, C, C++, etc.) Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
@@ -52786,57 +52795,6 @@
    "stale": true
   },
   {
-   "id": "ef:lockheedmartin.com:20417",
-   "title": "Systems Engineering - Intern",
-   "location": "Huntsville, AL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409635",
-   "posted": "2026-12-10",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Majoring in Engineering (Aerospace, Systems, Mechanical) or Computer Science Familiar with analysis, or modeling and simulations Experience in computer-based analytical tools such as Matlab and Python and office applications / MicroSoft Office Proactive team player and ability to initiate and own tasks Must be a U.S. citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills \u2022 Knowledge in preparing written or oral presentations \u2022 Provide solutions to a variety of technical problems of moderate scope and complexity Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 23,
-    "base": 17,
-    "fit": 8,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 6,
-    "age": 8.6,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:31474",
    "title": "Systems Safety Engineer Intern",
    "location": "Grand Prairie, TX, US",
@@ -52913,6 +52871,57 @@
      [
       "title: systems",
       5
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:20417",
+   "title": "Systems Engineering - Intern",
+   "location": "Huntsville, AL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409635",
+   "posted": "2026-12-10",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Majoring in Engineering (Aerospace, Systems, Mechanical) or Computer Science Familiar with analysis, or modeling and simulations Experience in computer-based analytical tools such as Matlab and Python and office applications / MicroSoft Office Proactive team player and ability to initiate and own tasks Must be a U.S. citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills \u2022 Knowledge in preparing written or oral presentations \u2022 Provide solutions to a variety of technical problems of moderate scope and complexity Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 23,
+    "base": 17,
+    "fit": 8,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 6,
+    "age": 8.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
      ],
      [
       "season not stated",
@@ -77612,13 +77621,6 @@
   },
   {
    "company": "Corning",
-   "title": "Optical Design Intern - Summer 2027",
-   "location": "",
-   "url": "https://corningjobs.corning.com/job/Fairport-Optical-Design-Intern-Summer-2027-NY-14450/1437588500/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Corning",
    "title": "Optical Physics Intern - Summer 2027",
    "location": "",
    "url": "https://corningjobs.corning.com/job/Corning-Optical-Physics-Intern-Summer-2027-NY-14831/1459060600/",
@@ -77861,13 +77863,6 @@
    "location": "Irvine, CA, US",
    "url": "https://fortive.eightfold.ai/careers/job/893397814184",
    "reason": "non-ME discipline"
-  },
-  {
-   "company": "Fortive",
-   "title": "Intern",
-   "location": "Bengaluru, KA, IN; Bengaluru, KA, IN",
-   "url": "https://fortive.eightfold.ai/careers/job/893398845327",
-   "reason": "no mechanical signal"
   },
   {
    "company": "Freeform",
@@ -78676,51 +78671,9 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "title": "Researcher Intern - Coreai",
+   "location": "Redmond, WA; Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
    "reason": "no mechanical signal"
   },
   {
@@ -79036,6 +78989,13 @@
    "title": "FY27 Intern - Engineering Systems - 6 Months, Nuremberg",
    "location": "Nord, BY, DE",
    "url": "https://careers.qualcomm.com/careers/job/446722246976",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Government Affairs Intern \u2013 Middle East & Africa (MEA) - 6 months, Riyadh",
+   "location": "Riyadh, Riyadh Province, SA",
+   "url": "https://careers.qualcomm.com/careers/job/446722113331",
    "reason": "no mechanical signal"
   },
   {
@@ -79657,15 +79617,15 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
