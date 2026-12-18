@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T04:25:17+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50224503776",
- "scanned": 31333,
+ "generated": "2026-12-18T04:45:37+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50226994313",
+ "scanned": 31081,
  "boards": 361,
  "errors": [
   {
@@ -275,6 +275,12 @@
    "kept": 0
   },
   {
+   "company": "Endress Hauser",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
+  },
+  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -297,6 +303,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 1
+  },
+  {
+   "company": "Festo",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 2
   },
   {
    "company": "Firefly Aerospace",
@@ -533,6 +545,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 3
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -581,6 +599,12 @@
    "kept": 28
   },
   {
+   "company": "Paccar",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 21
+  },
+  {
    "company": "Pentair",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -609,6 +633,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 10
+  },
+  {
+   "company": "Qualcomm",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 11
   },
   {
    "company": "RTX",
@@ -735,6 +765,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 21
+  },
+  {
+   "company": "Tecan",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
   },
   {
    "company": "Teledyne FLIR",
@@ -864,14 +900,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 195,
-  "non-ME discipline": 686,
-  "not a student req": 27833,
-  "no Summer/Fall 2027": 200,
-  "outside the US": 322,
-  "software / data / AI role": 677,
-  "off-target season in title": 186,
-  "master's/PhD only": 376,
+  "no mechanical signal": 183,
+  "non-ME discipline": 638,
+  "not a student req": 27832,
+  "no Summer/Fall 2027": 186,
+  "outside the US": 313,
+  "software / data / AI role": 650,
+  "off-target season in title": 163,
+  "master's/PhD only": 292,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -4361,7 +4397,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-8671",
@@ -4739,7 +4776,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:30:58+00:00"
+   "first_seen": "2026-12-17T16:30:58+00:00",
+   "stale": true
   },
   {
    "id": "wd:blueorigin:R71433",
@@ -8299,7 +8337,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -14840,7 +14879,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7989904003",
@@ -15944,7 +15984,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7984564003",
@@ -17825,7 +17866,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1456162633",
@@ -17884,7 +17926,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095747",
@@ -17947,7 +17990,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:10680",
@@ -19049,7 +19093,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "ab:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96",
@@ -20309,7 +20354,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:11206",
@@ -21157,7 +21203,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3090676",
@@ -21212,7 +21259,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -21275,7 +21323,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:9e314bda-fce1-444b-9874-bacd332880f9",
@@ -24978,7 +25027,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00"
+   "first_seen": "2026-10-15T09:17:02+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -26173,7 +26223,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454888033",
@@ -26232,7 +26283,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:596341",
@@ -28716,7 +28768,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T15:03:05+00:00"
+   "first_seen": "2026-11-20T15:03:05+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01889105",
@@ -30323,7 +30376,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:068d624a-7ff2-4023-b98c-0de32a84a03a",
@@ -32639,7 +32693,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
@@ -34711,6 +34766,50 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ls:957e6de9-903c-49f3-b5f8-b7c6c67ad8f4",
+   "listing_only": true,
+   "company": "Qualcomm",
+   "title": "Government Technologies Engineering Intern - Qgov",
+   "location": "Boulder, CO; San Diego, CA",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
+   "posted": "2026-09-18",
+   "body": "Government Technologies Engineering Intern - Qgov. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 34,
+    "base": 42,
+    "fit": 18,
+    "loc": 5,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     44,
+     44
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 91.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $44/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:31:43+00:00"
   },
   {
    "id": "wd:3m:R01174377",
@@ -38545,7 +38644,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -39773,7 +39873,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01871049",
@@ -40421,6 +40522,46 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:58e2a3a7-5769-484d-bdb1-0eb0638a405d",
+   "listing_only": true,
+   "company": "Qualcomm",
+   "title": "Automotive Engineer Intern",
+   "location": "San Diego, CA",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720740553",
+   "posted": "2026-09-18",
+   "body": "Automotive Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 30,
+    "base": 38,
+    "fit": 14,
+    "loc": 5,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     44,
+     44
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 91.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $44/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:31:43+00:00"
   },
   {
    "id": "wd:amat:R2626242",
@@ -41698,7 +41839,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1464398533",
@@ -41753,7 +41895,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
@@ -49338,7 +49481,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01868438",
@@ -51160,7 +51304,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000157846",
@@ -54329,7 +54474,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:pacificfusion:4505730009",
@@ -58119,7 +58265,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000163673129",
@@ -58763,7 +58910,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:fortive.com:10915",
@@ -59665,7 +59813,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000160920",
@@ -63106,7 +63255,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000157745",
@@ -64459,7 +64609,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454889533",
@@ -64498,7 +64649,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167690021",
@@ -67479,7 +67631,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:snc:R0031381",
@@ -67975,6 +68128,49 @@
    "stale": true
   },
   {
+   "id": "ef:bostonscientific.com:636057",
+   "title": "Capital Equipment Intern | Costa Rica",
+   "location": "Escazu, San Jos\u00e9 Province, CR",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813744226",
+   "posted": "2026-10-21",
+   "body": "Additional Locations: N/A Diversity - Innovation - Caring - Global Collaboration - Winning Spirit - High Performance At Boston Scientific, we\u2019ll give you the opportunity to harness all that\u2019s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. With access to the latest tools, information and training, we\u2019ll help you in advancing your skills and career. Here, you\u2019ll be supported in progressing \u2013 whatever your ambitions. About the Role: We are looking for a proactive and organized individual to support the operational and technical management of our third-party services (3PS). Key responsibilities include: Monitoring the performance of the 3PS provider, ensuring compliance with the preventive maintenance schedule. Requesting and controlling spare parts needed for corrective and preventive maintenance. Preparing monthly reports on 3PS management. Ensuring compliance with the tool calibration process. Ensuring the validity and updating of equipment contracts with clients. Managing the GSMS platform: opening and closing cases, work orders, and generating reports. Required qualifications: Advanced proficiency in Microsoft Office, especially Excel. Excellent verbal and written communication skills. Ability to multitask. Teamwork skills and effective communication with different areas of the company. Applicants must be enrolled in a degree program in Electromedicine Engineering or Biomedical Engineering. Preferred qualifications: Intermediate English (A2 level). Ease of mobility within the Greater Metropolitan Area (San Jos\u00e9). Requisition ID: 636057 Boston Scientific transforms lives through innovative medical technologies that improve the health of patients around the world. As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare. Our portfolio of devices and therapies helps physicians diagnose and treat complex cardiovascular, respiratory, digestive, oncological, neurological and urological diseases and conditions. Learn more at www.bostonscientific.com and follow us on LinkedIn .",
+   "season": "unstated",
+   "company": "Boston Scientific",
+   "src": "Boston Scientific",
+   "score": {
+    "total": 12,
+    "base": 16,
+    "fit": 4,
+    "loc": 0,
+    "traj": 14,
+    "pay": -2,
+    "rate": [
+     20.85,
+     35.45
+    ],
+    "rate_src": "company",
+    "fresh": -4,
+    "age": 58.2,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: equipment",
+      7
+     ],
+     [
+      "est. pay $28/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
    "id": "wd:entegris:REQ-14462",
    "title": "Industrial Engineering Co-Op",
    "location": "Billerica, MA, United States of America",
@@ -68225,7 +68421,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000160891971",
@@ -71516,7 +71713,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1451434733",
@@ -71551,7 +71749,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000141642669",
@@ -73033,7 +73232,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:10637",
@@ -77464,20 +77664,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Endress Hauser",
-   "title": "Internship Controlling",
-   "location": "",
-   "url": "https://careers.endress.com/Belgium/job/Brussel-Bruxelles-Internship-Controlling-1140/756233301/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Endress Hauser",
-   "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
-   "location": "",
-   "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Entegris",
    "title": "Filtration Portfolio Automation Intern",
    "location": "Billerica, MA",
@@ -78389,51 +78575,9 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "title": "Researcher Intern - Coreai",
+   "location": "Redmond, WA; Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
    "reason": "no mechanical signal"
   },
   {
@@ -78522,136 +78666,17 @@
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
+   "title": "Product & Market Intelligence Intern",
+   "location": "Renton, WA",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
    "reason": "no mechanical signal"
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship: Field Service Liaison",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Field-Service-Liaison-TX-76205-7864/1453574133/",
+   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+   "location": "Mount Vernon, WA",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "2027 Summer Internship: Industrial Designer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Accounting-Intern-OH-45601-8829/1455705733/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Facilities-Intern-OH-45601-8829/1454819833/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities MRO Information Systems Summer  2027  Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Columbus-Facilities-MRO-Information-Systems-Summer-2027-Intern-MS-39701/1457573433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Maintenance Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Maintenance-Intern-OH-45601-8829/1456499133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Medical Admin Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Medical-Admin-Intern-OH-45601-8829/1454790933/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Operations Management Intern 1",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Operations-Management-Intern-1-OH-45601-8829/1456196433/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Safety Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Safety-Intern-OH-45601-8829/1454838133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 -  Electrical Design Engineer Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 - Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 - Electrical Design Engineer Intern Electrical Architecture",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-Electrical-Architecture-WA-98033/1466532833/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Materials / Logistics / Supply Chain Analytics",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Materials-Logistics-Supply-Chain-Analytics-WA-98055/1447842333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Retail Marketing",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Retail-Marketing-WA-98055/1444544433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Electrical Validation Engineer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Thermal Management Technician",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Technical Support Analyst Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Winter Internship - Sales Development",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Winter-Internship-Sales-Development-WA-98055/1458237433/",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Pacific Fusion",
@@ -78722,111 +78747,6 @@
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460944",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "AI & Datacenter Business Development Intern (S\u00e3o Paulo)",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446722651301",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Enterprise Business Development Intern (Mexico City)",
-   "location": "M\u00e9xico D.F., CDMX, MX",
-   "url": "https://careers.qualcomm.com/careers/job/446721241959",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
-   "location": "CO; Remote",
-   "url": "https://careers.qualcomm.com/careers/job/446719378698",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Engineering Systems - 6 Months, Nuremberg",
-   "location": "Nord, BY, DE",
-   "url": "https://careers.qualcomm.com/careers/job/446722246976",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Government Affairs Intern \u2013 Middle East & Africa (MEA) - 6 months, Riyadh",
-   "location": "Riyadh, Riyadh Province, SA",
-   "url": "https://careers.qualcomm.com/careers/job/446722113331",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Product Security - 6 months, Germany",
-   "location": "Berlin, BE, DE; Amsterdam, NH, NL",
-   "url": "https://careers.qualcomm.com/careers/job/446722784045",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
-   "location": "Tijuana, B.C., MX",
-   "url": "https://careers.qualcomm.com/careers/job/446722688529",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
-   "location": "Kfar Netter, Center District, IL",
-   "url": "https://careers.qualcomm.com/careers/job/446722712848",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern \u2013 Automated Driving Functions - 6 months, Munich,\u00a0Germany",
-   "location": "Munich, BY, DE",
-   "url": "https://careers.qualcomm.com/careers/job/446722334540",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Finance & Accounting Internship - Summer 2027",
-   "location": "San Diego, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446721159170",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
-   "location": "San Diego, CA, US; Austin, TX, US; Boxborough, MA, US; Tempe, AZ, US; Santa Clara, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720740649",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Intern - Marketing Operations - Sao Paulo",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446720395154",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Intern - Purchasing Intern - (Sao Paolo)",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446715938373",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Product Management Internship - Summer 2027",
-   "location": "San Diego, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720741706",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-   "location": "San Diego, CA, US; Tempe, AZ, US; Irvine, CA, US; Santa Clara, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720740912",
-   "reason": "non-ME discipline"
   },
   {
    "company": "REGENT",
