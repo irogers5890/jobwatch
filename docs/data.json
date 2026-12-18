@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T17:04:16+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50345077724",
- "scanned": 31335,
+ "generated": "2026-12-18T17:24:17+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50348889272",
+ "scanned": 31425,
  "boards": 362,
  "errors": [
   {
@@ -533,12 +533,6 @@
    "kept": 25
   },
   {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 3
-  },
-  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -870,14 +864,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 190,
-  "non-ME discipline": 668,
-  "not a student req": 27936,
-  "no Summer/Fall 2027": 195,
-  "outside the US": 324,
-  "software / data / AI role": 672,
+  "no mechanical signal": 191,
+  "non-ME discipline": 678,
+  "not a student req": 27935,
+  "no Summer/Fall 2027": 200,
+  "outside the US": 326,
+  "software / data / AI role": 671,
   "off-target season in title": 185,
-  "master's/PhD only": 309,
+  "master's/PhD only": 381,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -8093,6 +8087,69 @@
    "first_seen": "2026-12-18T16:44:14+00:00"
   },
   {
+   "id": "sf:corningjobs.corning.com:1459976100",
+   "title": "MW Process Engineering Intern - Summer 2027",
+   "location": "",
+   "url": "https://corningjobs.corning.com/job/Glendale-MW-Process-Engineering-Intern-Summer-2027-AZ-85301/1459976100/",
+   "posted": "2026-12-18",
+   "body": "> Requisition Number: 80852 The company built on breakthroughs. \u200b Join us.\u200b Corning is one of the world\u2019s leading innovators in glass, ceramic, and materials science. From the depths of the ocean to the farthest reaches of space, our technologies push the boundaries of what\u2019s possible. \u200b How do we do this? With our people. They break through limitations and expectations \u2013 not once in a career, but every day. They help move our company, and the world, forward. \u200b \u200bAt Corning, there are endless possibilities for making an impact. You can help connect the unconnected, drive the future of automobiles, transform at-home entertainment, and ensure the delivery of lifesaving medicines. And so much more.\u200b \u200bCome break through with us. The Specialty Materials segment manufactures products that provide more than 150 material formulations for glass, glass ceramics and fluoride crystals to meet demand for unique customer needs. Consequently, this segment operates in a wide variety of commercial and industrial markets that include display optics and components, semiconductor optics components, aerospace and defense, astronomy, ophthalmic products, telecommunications components and cover glass that is optimized for portable display devices. Role Purpose The Process Engineer Intern will support the development and enhancement of manufacturing processes for advanced RF products. This position offers the opportunity to work within Corning Advanced Optics\u2019 engineering team, with responsibilities focused on process optimization, fabrication methods, yield improvement, and metrology support. Additional responsibilities may include process development, data analysis, troubleshooting, design of experiments, prototyping support, and contributions to new product introduction activities. Benefits: Competitive salaries Assistance with housing and travel Career networking opportunities Experiences/Education - Required Pursuing a degree in Mechanical, Electrical, or Industrial engineering. Coursework in engineering, manufacturing, process engineering, or automation related subjects Excellent organizational skills and attention to detail Strong written and oral communication skills Working knowledge of engineering or data analysis tools such as Excel, Ansys, MATLAB, SolidWorks, or similar tools Must be available starting in May 2027, with an expected graduation date of December 2027 or later. This position does not support immigration sponsorship. \u200bThe range for this position is $1,635.00 - $3,185.00 biweekly. Starting pay for the successful applicant is prescribed based on geographic location, nature of position, and year in school. \u200b A job that shapes a life. Corning offers you the total package. We prohibit discrimination on the basis of race, color, gender, age, religion, national origin, sexual orientation, gender identity or expression, disability, veteran status or any other legally protected status. Corning is committed to providing equal employment opportunities and considers requests for reasonable accommodations in accordance with applicable laws. Individuals with disabilities or sincerely held religious beliefs may request reasonable accommodations to participate in the application or interview process, perform essential job functions, or access other benefits and privileges of employment. To submit a request for reasonable accommodation related to disability or religion, please contact us at accommodations@corning.com . <span",
+   "season": "ok",
+   "company": "Corning",
+   "src": "Corning",
+   "score": {
+    "total": 64,
+    "base": 52,
+    "fit": 32,
+    "loc": 0,
+    "traj": 12,
+    "pay": 8,
+    "rate": [
+     40.88,
+     79.62
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.7,
+    "age_basis": "posted",
+    "tier": "A",
+    "why": [
+     [
+      "pay $60/hr",
+      8
+     ],
+     [
+      "body: design of experiments",
+      6
+     ],
+     [
+      "body: new product introduction",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "body: metrology",
+      4
+     ],
+     [
+      "title: process",
+      3
+     ],
+     [
+      "body: doe",
+      3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T17:24:17+00:00"
+  },
+  {
    "id": "gh:freeformfuturecorp:7894117003",
    "title": "Mechanical Engineering Intern (Summer 2027)",
    "location": "Los Angeles, CA (On-site)",
@@ -8557,8 +8614,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -25492,8 +25548,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00",
-   "stale": true
+   "first_seen": "2026-10-15T09:17:02+00:00"
   },
   {
    "id": "wd:globalhr:01887900",
@@ -39401,8 +39456,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "wd:ngc:R10262501",
@@ -58228,57 +58282,6 @@
      ],
      [
       "pay $32/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-12T00:33:22+00:00"
-  },
-  {
-   "id": "sf:jobs.l3harris.com:1412926700",
-   "title": "Image Processing Engineer Intern",
-   "location": "Tulsa, OK, US, 74115",
-   "url": "https://jobs.l3harris.com/job/Tulsa-Image-Processing-Engineer-Intern-OK-74115/1412926700/",
-   "posted": "2026-11-29",
-   "body": "> Job Title: Image Processing Engineer Intern (Tulsa, OK) Job Code: 41213 Job Location: Tulsa, OK (Aeromet) Job Schedule: 9/80 Job Description: Be responsible for image processing and algorithm support for Linux and/or Windows applications. Applications are primarily military mission systems or image processing desktop applications. Be hard working, technically competent, possess pride in ownership and a good work ethic. Have a strong desire to learn, possess good interpersonal skills and decision making/critical thinking skills. Be dynamic and adaptable to change. Set the highest ethical standards for self and others. Perform other duties as assigned. Essential Functions: Python, Matlab, C / C++. Application of image and signal processing concepts to develop detection and tracking capability. Understanding of concepts like Spatial / Temporal Filtering, Interpolation, Fourier Analysis, Image Decomposition, Parameter / State Estimation. Object-Oriented Design. Familiarity with software lifecycle process. Containerization (i.e. Docker, Kubernetes) experience is a plus. GPU / CUDA development experience is a plus. AIML experience is a plus. Qualifications: To be qualified, applicants must be pursuing a Bachelor\u2019s or master\u2019s degree in engineering (Computer Science, Electrical Engineering, or Artificial Intelligence preferred) or related field, regardless of age. Preferred Additional Skills: C, C++, and/or CUDA experience. Linux and Window OS experience. <span",
-   "season": "unstated",
-   "company": "L3Harris Technologies",
-   "src": "L3Harris Technologies",
-   "score": {
-    "total": 20,
-    "base": 17,
-    "fit": 6,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     25.0,
-     36.5
-    ],
-    "rate_src": "company",
-    "fresh": 3,
-    "age": 19.7,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: python",
-      4
-     ],
-     [
-      "title: process",
-      3
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "est. pay $31/hr",
       0
      ],
      [
@@ -78633,10 +78636,59 @@
   },
   {
    "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "location": "Redmond, WA; Mountain View, CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "Santiago de Quer\u00e9taro, Qro., MX",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Product Management Student Worker",
+   "location": "BG, RS",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Security Research: Internship Opportunities, SPEAR Team",
+   "location": "Redmond, WA, US",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Cairo, Cairo Governorate, EG",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Muon Space",
@@ -78685,6 +78737,13 @@
    "title": "Histopathology Intern",
    "location": "Austin, Texas, United States",
    "url": "https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Nokia",
+   "title": "Bell Labs RFIC Design Intern",
+   "location": "United States",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011",
    "reason": "non-ME discipline"
   },
   {
