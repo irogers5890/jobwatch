@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T11:54:58+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50289965842",
- "scanned": 31251,
- "boards": 361,
+ "generated": "2026-12-18T12:15:25+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50293111765",
+ "scanned": 31276,
+ "boards": 362,
  "errors": [
   {
    "company": "3M",
@@ -167,6 +167,12 @@
    "kept": 3
   },
   {
+   "company": "Boston Metal",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
+  },
+  {
    "company": "Bracco",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -243,6 +249,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 0
+  },
+  {
+   "company": "Digital Control",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 1
   },
   {
    "company": "Donaldson",
@@ -419,6 +431,12 @@
    "kept": 0
   },
   {
+   "company": "Infleqtion",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
+  },
+  {
    "company": "Instron",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -531,12 +549,6 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 25
-  },
-  {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 3
   },
   {
    "company": "Moog",
@@ -797,6 +809,12 @@
    "kept": 5
   },
   {
+   "company": "Umbra",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Vermeer",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -871,13 +889,13 @@
  ],
  "dropped": {
   "no mechanical signal": 196,
-  "non-ME discipline": 673,
-  "not a student req": 27850,
-  "no Summer/Fall 2027": 194,
-  "outside the US": 324,
-  "software / data / AI role": 670,
+  "non-ME discipline": 682,
+  "not a student req": 27784,
+  "no Summer/Fall 2027": 199,
+  "outside the US": 326,
+  "software / data / AI role": 672,
   "off-target season in title": 185,
-  "master's/PhD only": 306,
+  "master's/PhD only": 378,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -8431,8 +8449,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -14441,7 +14458,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T00:31:43+00:00"
+   "first_seen": "2026-12-18T00:31:43+00:00",
+   "stale": true
   },
   {
    "id": "wk:umbra-1:262E83B331",
@@ -14500,7 +14518,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T00:31:43+00:00"
+   "first_seen": "2026-12-18T00:31:43+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20284957",
@@ -16092,6 +16111,50 @@
    "first_seen": "2026-10-14T01:17:06+00:00"
   },
   {
+   "id": "ls:0d8c708b-71a8-4682-8683-b4a31c7cf0c0",
+   "listing_only": true,
+   "company": "Extant Aerospace",
+   "title": "Test Engineer Intern",
+   "location": "Melbourne, FL",
+   "url": "https://extantaero.bamboohr.com/careers/206/",
+   "posted": "2026-12-17",
+   "body": "Test Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (unscanned companies)",
+   "score": {
+    "total": 49,
+    "base": 37,
+    "fit": 26,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 1.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:11:33+00:00"
+  },
+  {
    "id": "ef:lockheedmartin.com:24861",
    "title": "Manufacturing Engineering Intern",
    "location": "Sunnyvale, CA, US; Littleton, CO, US",
@@ -17337,50 +17400,6 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
-   "id": "ls:0d8c708b-71a8-4682-8683-b4a31c7cf0c0",
-   "listing_only": true,
-   "company": "Extant Aerospace",
-   "title": "Test Engineer Intern",
-   "location": "Melbourne, FL",
-   "url": "https://extantaero.bamboohr.com/careers/206/",
-   "posted": "2026-12-17",
-   "body": "Test Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (unscanned companies)",
-   "score": {
-    "total": 48,
-    "base": 36,
-    "fit": 26,
-    "loc": 0,
-    "traj": 10,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 12,
-    "age": 1.5,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: test",
-      12
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-18T00:11:33+00:00"
   },
   {
    "id": "sf:jobs.l3harris.com:1456092900",
@@ -21304,6 +21323,46 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
+   "id": "ls:057f7de6-5970-40df-80d7-39a7a6e502fa",
+   "listing_only": true,
+   "company": "Toshiba America Electronic Components",
+   "title": "Servo Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern",
+   "posted": "2026-12-17",
+   "body": "Servo Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (unscanned companies)",
+   "score": {
+    "total": 44,
+    "base": 32,
+    "fit": 14,
+    "loc": 7,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 1.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:51:37+00:00"
+  },
+  {
    "id": "gh:lucidmotors:5290917007",
    "title": "Intern, OTA Test and Validation Automation, Summer 2027",
    "location": "Newark, CA",
@@ -22527,46 +22586,6 @@
     ]
    },
    "first_seen": "2026-10-14T01:17:06+00:00"
-  },
-  {
-   "id": "ls:057f7de6-5970-40df-80d7-39a7a6e502fa",
-   "listing_only": true,
-   "company": "Toshiba America Electronic Components",
-   "title": "Servo Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern",
-   "posted": "2026-12-17",
-   "body": "Servo Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (unscanned companies)",
-   "score": {
-    "total": 43,
-    "base": 31,
-    "fit": 14,
-    "loc": 7,
-    "traj": 10,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 12,
-    "age": 1.5,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-18T00:51:37+00:00"
   },
   {
    "id": "wd:kla:2642439",
@@ -25237,8 +25256,7 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00",
-   "stale": true
+   "first_seen": "2026-10-15T09:17:02+00:00"
   },
   {
    "id": "wd:globalhr:01887900",
@@ -39103,8 +39121,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "wd:ngc:R10262501",
@@ -50703,7 +50720,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-26T19:00:08+00:00"
+   "first_seen": "2026-11-26T19:00:08+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15875",
@@ -56447,6 +56465,49 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "sr:BoschGroup:744000167867061",
+   "title": "Extracurricular Internship: Lab Engineer within Heat Pump development - Operations (f/m/div.)",
+   "location": "Aveiro, pt",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167867061",
+   "posted": "2026-12-18",
+   "body": "The Bosch Group has more than 400 000 employees around the world, present in 60 countries, and we are proud to impact people\u2019s lives and to work towards a more sustainable future. In the city of Aveiro, Bosch has one of its biggest production sites for Bosch Home Comfort division, as well as a Research and Development Center for new and improved heating solutions for the residential segment. With more than 1400 employees, focused on innovation, sustainability and collaboration, Bosch Aveiro joins together experts in diverse areas, from mechanical engineering to connectivity and software solutions, as well as industrialization and quality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people\u2019s lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference in mindsets, cultures, generations, identities and perspectives. Everyone should bring their authenticity and work together respectfully. Bosch is an employer that values diversity and equal opportunities. We welcome applications from people with disabilities and we can provide reasonable accommodations during the recruitment process and in the performance of professional activity. By including everyone and ensuring equal opportunities we unleash our full potential. Your contribution to something big: Support the definition of specifications for Lab equipment and infrastructure; Assist in the improvement and maintenance of Lab equipment; Support procurement activities, including supplier selection, requests for quotation (RFQs), and quotation comparisons based on total cost of ownership (TCO); Collaborate with suppliers throughout the development and setup of Lab equipment; Monitor the development progress of Lab equipment to ensure compliance with project requirements and delivery timelines; Support the testing of heat pumps and their components, including system integration and interfaces; Analyze test data and evaluate heat pump operating performance. What distinguishes you: Master\u2019s in Mechanical Engineering, Physics engineering, Industrial Engineering, Electric engineering or similar; Collaborative and proactive mindset; Good communication skills in English, both written and spoken; Enthusiasm for hands-on laboratory work. Dura\u00e7\u00e3o: 12 meses Work #LikeABosch includes: \u2696\ufe0f Condi\u00e7\u00f5es de trabalho flex\u00edveis \ud83d\udcb2 Acesso a grandes descontos em parcerias e produtos Bosch \ud83c\udfcb\ufe0f Atividades desportivas e relacionadas com a sa\u00fade \ud83d\udcb0 Plataforma de benef\u00edcios flex\u00edveis \ud83c\udd7f\ufe0f Parque de estacionamento gratuito \ud83c\udf7d\ufe0f Cantina Success stories don\u00b4t just happen. They are made... Make it happen! We are looking forward to your application!",
+   "season": "unstated",
+   "company": "Robert Bosch Venture Capital",
+   "src": "Robert Bosch Venture Capital",
+   "score": {
+    "total": 21,
+    "base": 9,
+    "fit": 2,
+    "loc": 0,
+    "traj": 11,
+    "pay": -4,
+    "rate": [
+     20.0,
+     27.0
+    ],
+    "rate_src": "company",
+    "fresh": 12,
+    "age": 0.5,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: pump",
+      5
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "est. pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T12:15:25+00:00"
   },
   {
    "id": "sr:BoschGroup:744000166938161",
@@ -78460,9 +78521,44 @@
   },
   {
    "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "location": "Redmond, WA; Mountain View, CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Product Management Student Worker",
+   "location": "BG, RS",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Security Research: Internship Opportunities, SPEAR Team",
+   "location": "Redmond, WA, US",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
    "reason": "no mechanical signal"
   },
   {
@@ -78761,17 +78857,17 @@
   },
   {
    "company": "Qualcomm",
-   "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
-   "location": "CO; Remote",
-   "url": "https://careers.qualcomm.com/careers/job/446719378698",
+   "title": "Enterprise Business Development Intern (Mexico City)",
+   "location": "M\u00e9xico D.F., CDMX, MX",
+   "url": "https://careers.qualcomm.com/careers/job/446721241959",
    "reason": "non-ME discipline"
   },
   {
    "company": "Qualcomm",
-   "title": "FY27 Intern - Engineering Systems - 6 Months, Nuremberg",
-   "location": "Nord, BY, DE",
-   "url": "https://careers.qualcomm.com/careers/job/446722246976",
-   "reason": "no mechanical signal"
+   "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
+   "location": "CO; Remote",
+   "url": "https://careers.qualcomm.com/careers/job/446719378698",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Qualcomm",
