@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T09:18:03+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50469861250",
- "scanned": 31439,
+ "generated": "2026-12-19T09:38:06+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50471704451",
+ "scanned": 31377,
  "boards": 364,
  "errors": [
   {
@@ -25,7 +25,7 @@
   {
    "company": "ASML",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 26
   },
   {
@@ -407,12 +407,6 @@
    "kept": 17
   },
   {
-   "company": "Howmet Aerospace",
-   "board": "oracle",
-   "error": "failed after 3 tries: HTTP 503",
-   "kept": 11
-  },
-  {
    "company": "IDEX",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -539,6 +533,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -623,12 +623,6 @@
    "kept": 40
   },
   {
-   "company": "Ralliant",
-   "board": "oracle",
-   "error": "failed after 3 tries: HTTP 503",
-   "kept": 8
-  },
-  {
    "company": "Regal Rexnord",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -650,12 +644,6 @@
    "company": "ResMed",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
-   "kept": 0
-  },
-  {
-   "company": "Resideo",
-   "board": "oracle",
-   "error": "failed after 3 tries: HTTP 503",
    "kept": 0
   },
   {
@@ -882,14 +870,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 183,
-  "non-ME discipline": 670,
+  "no mechanical signal": 186,
+  "non-ME discipline": 665,
   "not a student req": 27989,
-  "no Summer/Fall 2027": 200,
-  "outside the US": 323,
-  "software / data / AI role": 673,
-  "off-target season in title": 180,
-  "master's/PhD only": 385
+  "no Summer/Fall 2027": 195,
+  "outside the US": 324,
+  "software / data / AI role": 671,
+  "off-target season in title": 182,
+  "master's/PhD only": 314
  },
  "jobs": [
   {
@@ -8631,7 +8619,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -14603,8 +14592,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00",
-   "stale": true
+   "first_seen": "2026-11-17T13:01:19+00:00"
   },
   {
    "id": "sf:jobs.teradyne.com:1459375400",
@@ -18001,54 +17989,6 @@
    "stale": true
   },
   {
-   "id": "ls:b3494712-a43c-4332-988a-29ccb4df689d",
-   "listing_only": true,
-   "company": "Ralliant",
-   "title": "Hardware Engineer Intern",
-   "location": "Beaverton, OR",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206",
-   "posted": "2026-12-07",
-   "body": "Hardware Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (boards down)",
-   "score": {
-    "total": 48,
-    "base": 45,
-    "fit": 34,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 3,
-    "age": 12.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: hardware engineer",
-      12
-     ],
-     [
-      "title: hardware",
-      8
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-19T09:18:03+00:00"
-  },
-  {
    "id": "gh:densityai:4435621009",
    "title": "Technical Intern (Summer & Fall 2027)",
    "location": "Mountain View, CA",
@@ -18669,8 +18609,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00",
-   "stale": true
+   "first_seen": "2026-11-17T13:01:19+00:00"
   },
   {
    "id": "wd:rockwellautomation:R26-8461",
@@ -21111,8 +21050,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "gh:rocketlab:7987208003",
@@ -22376,58 +22314,6 @@
    },
    "first_seen": "2026-11-12T18:49:03+00:00",
    "stale": true
-  },
-  {
-   "id": "ls:4beffbcd-b583-4c3f-b07f-414684404061",
-   "listing_only": true,
-   "company": "Ralliant",
-   "title": "Hardware Verification Engineer Co-op",
-   "location": "Solon, OH",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491",
-   "posted": "2026-11-16",
-   "body": "Hardware Verification Engineer Co-op. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (boards down)",
-   "score": {
-    "total": 44,
-    "base": 44,
-    "fit": 33,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 0,
-    "age": 33.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: hardware",
-      8
-     ],
-     [
-      "title: verification",
-      7
-     ],
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-11-16T23:47:20+00:00"
   },
   {
    "id": "wd:asml:J-00357527",
@@ -25870,8 +25756,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00",
-   "stale": true
+   "first_seen": "2026-11-17T13:01:19+00:00"
   },
   {
    "id": "sr:BoschGroup:744000161820109",
@@ -28468,8 +28353,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-30T21:47:27+00:00",
-   "stale": true
+   "first_seen": "2026-11-30T21:47:27+00:00"
   },
   {
    "id": "sr:RenesasElectronics:744000167955439",
@@ -33055,54 +32939,6 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
-  },
-  {
-   "id": "ls:d5e85bac-e66d-4ac0-9624-4882e3634ade",
-   "listing_only": true,
-   "company": "Ralliant",
-   "title": "System Level Verification Engineer Intern",
-   "location": "United States",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168",
-   "posted": "2026-11-19",
-   "body": "System Level Verification Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (boards down)",
-   "score": {
-    "total": 36,
-    "base": 36,
-    "fit": 25,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 0,
-    "age": 30.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: verification",
-      7
-     ],
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-19T09:18:03+00:00"
   },
   {
    "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
@@ -39752,7 +39588,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42824",
@@ -45343,8 +45180,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "sr:BoschGroup:744000148253129",
@@ -48926,8 +48762,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T22:29:07+00:00",
-   "stale": true
+   "first_seen": "2026-11-19T22:29:07+00:00"
   },
   {
    "id": "sr:RenesasElectronics:744000166642639",
@@ -54689,8 +54524,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "sf:careers-americas.hyundai.com:1455679500",
@@ -56349,8 +56183,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "or:fa-exty-saasfaprod1:120893",
@@ -56397,8 +56230,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "or:fa-exty-saasfaprod1:120897",
@@ -56445,8 +56277,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "wd:kla:2643395",
@@ -61936,8 +61767,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "or:fa-exty-saasfaprod1:120894",
@@ -61980,8 +61810,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "jb:jobs.keysight.com:54275",
@@ -67341,8 +67170,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "or:fa-exty-saasfaprod1:119687",
@@ -67389,8 +67217,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:jabil:J2472935",
@@ -69385,8 +69212,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "sr:INFICON2:744000152706549",
@@ -70568,8 +70394,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:magna:R00258127",
@@ -73447,8 +73272,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00",
-   "stale": true
+   "first_seen": "2026-11-17T13:01:19+00:00"
   },
   {
    "id": "sr:BoschGroup:744000162502960",
@@ -73864,8 +73688,7 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00",
-   "stale": true
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "sr:BoschGroup:744000149868802",
@@ -78187,6 +78010,55 @@
    "reason": "non-ME discipline"
   },
   {
+   "company": "Howmet Aerospace",
+   "title": "Continuous Improvement Intern Summer 2027",
+   "location": "Rochester, NY, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Finance Intern IGT Summer 2027",
+   "location": "Hampton, VA, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120204",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Human Resource Intern",
+   "location": "Cleveland, OH, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121081",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Intern & Co-op \u2013 Electrical/Controls Engineer - Whitehall, MI (2027)",
+   "location": "Whitehall, MI, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119924",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Intern - Health & Safety Engineer - Whitehall, MI (Summer 2027)",
+   "location": "Whitehall, MI, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119920",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Intern - Treasury",
+   "location": "Pittsburgh, PA, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120300",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Interns - Materials Engineer - Whitehall, MI (Summer 2027)",
+   "location": "Whitehall, MI, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119675",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Hyundai Motor Company",
    "title": "EV Drivability Intern (Internship - Summer 2027)",
    "location": "",
@@ -78462,15 +78334,15 @@
   {
    "company": "Lightmatter",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Boston, MA; Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
    "reason": "non-ME discipline"
   },
   {
    "company": "Lightmatter",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
+   "location": "Boston, MA; Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
    "reason": "non-ME discipline"
   },
   {
@@ -78646,62 +78518,6 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
@@ -79165,6 +78981,13 @@
    "location": "North Kingstown, Rhode Island, USA",
    "url": "https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Ralliant",
+   "title": "Supply Chain & Procurement Intern - Summer 2027",
+   "location": "Plainville, CT, United States",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10679",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Reliable Robotics",
@@ -79631,6 +79454,13 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Supply Chain Intern Summer 2027",
    "location": "Silver Spring, MD",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
@@ -79640,13 +79470,6 @@
    "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
   },
   {
