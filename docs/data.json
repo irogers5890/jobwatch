@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T10:18:11+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50475361939",
- "scanned": 31467,
+ "generated": "2026-12-19T10:38:10+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50477186437",
+ "scanned": 31420,
  "boards": 364,
  "errors": [
   {
@@ -797,6 +797,12 @@
    "kept": 3
   },
   {
+   "company": "Vertiv",
+   "board": "oracle",
+   "error": "failed after 3 tries: The read operation timed out",
+   "kept": 17
+  },
+  {
    "company": "Victaulic",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -864,14 +870,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 188,
-  "non-ME discipline": 674,
+  "no mechanical signal": 187,
+  "non-ME discipline": 669,
   "not a student req": 27989,
-  "no Summer/Fall 2027": 200,
-  "outside the US": 326,
-  "software / data / AI role": 670,
-  "off-target season in title": 182,
-  "master's/PhD only": 385
+  "no Summer/Fall 2027": 199,
+  "outside the US": 322,
+  "software / data / AI role": 665,
+  "off-target season in title": 181,
+  "master's/PhD only": 373
  },
  "jobs": [
   {
@@ -7513,7 +7519,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279565",
@@ -7576,7 +7583,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "gh:cssmerge:8982040002",
@@ -11665,7 +11673,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357005",
@@ -16893,7 +16902,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506606",
@@ -20024,7 +20034,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:04:26+00:00"
+   "first_seen": "2026-12-18T19:04:26+00:00",
+   "stale": true
   },
   {
    "id": "lv:zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded",
@@ -27152,7 +27163,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:victaulic:R0005961",
@@ -32934,6 +32946,54 @@
    "stale": true
   },
   {
+   "id": "ls:dd1c7e48-554d-4c59-a9da-70a4cd2d9b55",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Design Engineering Intern - Summer 2027",
+   "location": "Delaware, OH; Fort Lauderdale, FL; Huntsville, AL",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211",
+   "posted": "2026-09-08",
+   "body": "Design Engineering Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 44,
+    "fit": 30,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 102.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: design engineer",
+      12
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
    "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
    "listing_only": true,
    "company": "ASML",
@@ -38144,7 +38204,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279133",
@@ -38195,7 +38256,52 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
+  },
+  {
+   "id": "ls:0f7a4b42-764e-46c3-bdba-f50325418faf",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Test Engineer Intern",
+   "location": "Delaware, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
+   "posted": "2026-08-10",
+   "body": "Test Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 40,
+    "fit": 26,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 131.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
   },
   {
    "id": "ls:73e70189-26dc-42ea-b247-0b3181e552d1",
@@ -43216,7 +43322,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20278813",
@@ -43267,7 +43374,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1437016300",
@@ -47817,6 +47925,50 @@
    "stale": true
   },
   {
+   "id": "ls:49768538-85b4-448b-8ccc-a130226cee78",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Thermal Engineer Intern - Summer 2027",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813",
+   "posted": "2026-08-10",
+   "body": "Thermal Engineer Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 27,
+    "base": 35,
+    "fit": 21,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 131.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: thermal",
+      7
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
    "id": "ls:4dcd82b7-38d8-4c45-b11f-1d0b3a75a1d0",
    "listing_only": true,
    "company": "GE Vernova",
@@ -49160,7 +49312,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279211",
@@ -49207,7 +49360,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357560",
@@ -58734,7 +58888,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506292",
@@ -63666,7 +63821,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:wabtec:3743990016001927",
@@ -67891,7 +68047,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017593",
@@ -68670,7 +68827,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1448988100",
@@ -71253,7 +71411,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017809",
@@ -79913,51 +80072,30 @@
   },
   {
    "company": "Vertiv",
-   "title": "Energy Storage Product Management Intern (Summer 2027)",
-   "location": "Delaware, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Global Services Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278692",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Logistics Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280079",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Operations Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
+   "title": "Operations Intern - Summer 2027",
+   "location": "Westerville, OH",
    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279223",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Operations Intern Associate I (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278794",
+   "title": "Technical Innovation Intern",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Purchasing Intern (Summer 2027)",
-   "location": "Anderson, SC, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277",
-   "reason": "non-ME discipline"
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279286",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Vertiv Global Learning Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278680",
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288",
    "reason": "no mechanical signal"
   },
   {
