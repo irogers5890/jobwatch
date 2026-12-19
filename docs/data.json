@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T05:02:01+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50446509904",
- "scanned": 31378,
+ "generated": "2026-12-19T05:22:02+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50448414368",
+ "scanned": 31330,
  "boards": 362,
  "errors": [
   {
@@ -797,6 +797,12 @@
    "kept": 3
   },
   {
+   "company": "Vertiv",
+   "board": "oracle",
+   "error": "failed after 3 tries: The read operation timed out",
+   "kept": 17
+  },
+  {
    "company": "Victaulic",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -865,13 +871,13 @@
  ],
  "dropped": {
   "no mechanical signal": 189,
-  "non-ME discipline": 676,
-  "not a student req": 27894,
+  "non-ME discipline": 670,
+  "not a student req": 27893,
   "no Summer/Fall 2027": 199,
-  "outside the US": 327,
-  "software / data / AI role": 669,
-  "off-target season in title": 182,
-  "master's/PhD only": 382,
+  "outside the US": 322,
+  "software / data / AI role": 665,
+  "off-target season in title": 181,
+  "master's/PhD only": 372,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -7514,7 +7520,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279565",
@@ -7577,7 +7584,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "gh:cssmerge:8982040002",
@@ -11666,7 +11674,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357005",
@@ -16894,7 +16903,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506606",
@@ -17672,6 +17682,69 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "sf:jobs.l3harris.com:1456092900",
+   "title": "Manufacturing Engineering Intern",
+   "location": "Mason, OH, US, 45040",
+   "url": "https://jobs.l3harris.com/job/Mason-Manufacturing-Engineering-Intern-OH-45040/1456092900/",
+   "posted": "2026-12-04",
+   "body": "> Job Title: Manufacturing Engineer Intern Job Code: 38351 Job Location: Mason, OH Job Schedule: 9/80: Employees work 9 out of every 14 days \u2013 totaling 80 hours worked, and have every other Friday off Job Description: The Manufacturing Intern will assist in supporting the production of high-reliability electronic hardware for Tactical Satellite equipment, including SMT(Surface Mount Technology) solder assembly, mechanical integration, and environmental testing. Responsibilities include establishing work instructions, developing process procedures, qualifying new tools/equipment, overseeing non-conformance reviews, implementing engineering changes, maintaining labor standards, and process controls. Additionally, the engineer will assist senior engineers with new product introductions, root-cause investigations, and continuous improvement initiatives. Essential Functions: Implement and analyze manufacturing plans and projects. Design, develop, and transfer manufacturing and engineering tools, strategies, and systems. Develop manufacturing strategies for specific products and processes. Interface with engineering to coordinate the release of new products. Estimate manufacturing costs, determine time standards, and recommend tooling and process requirements for new or existing product lines. Maintain records and reporting systems to coordinate manufacturing operations. Work closely with cross-functional Integrated Product Teams (IPTs) to oversee the development and transfer of new products from Engineering to Production. Create work instructions, assembly routings, and establish labor/cycle time standards. Perform economic analyses to identify and address variances in planned labor and cycle times. Maintain manufacturing processes and oversee process equipment. Develop/procure manufacturing tooling and qualify materials required for new product introduction (NPI). Attend daily shift huddles and support product line key performance indicators (KPIs). Support root cause analyses and implement corrective actions to address product non-conformances. Qualifications: To be eligible, applicants must be pursuing a bachelor\u2019s degree in mechanical engineering, electrical Engineering, chemical Engineering, Industrial Engineering or related field Preferred Skills: Experience with soldering and/or basic electronic manufacturing processes Experience with basic CAD software (AutoCAD, SolidWorks, Creo, etc. etc.) Basic understanding of 3D Printing Lean Six Sigma (LSS) Yellow or Green Belt Experience with Minitab, JMP, or other statistical software <span",
+   "season": "unstated",
+   "company": "L3Harris Technologies",
+   "src": "L3Harris Technologies",
+   "score": {
+    "total": 48,
+    "base": 45,
+    "fit": 34,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     25.0,
+     36.5
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 15.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: root cause",
+      7
+     ],
+     [
+      "body: npi",
+      6
+     ],
+     [
+      "body: new product introduction",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: 3d printing",
+      4
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "title: manufacturing",
+      3
+     ],
+     [
+      "body: creo",
+      3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "sf:jobs.l3harris.com:1437042300",
@@ -19919,7 +19992,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:04:26+00:00"
+   "first_seen": "2026-12-18T19:04:26+00:00",
+   "stale": true
   },
   {
    "id": "lv:zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded",
@@ -27145,7 +27219,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:victaulic:R0005961",
@@ -32876,6 +32951,54 @@
    "stale": true
   },
   {
+   "id": "ls:dd1c7e48-554d-4c59-a9da-70a4cd2d9b55",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Design Engineering Intern - Summer 2027",
+   "location": "Delaware, OH; Fort Lauderdale, FL; Huntsville, AL",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211",
+   "posted": "2026-09-08",
+   "body": "Design Engineering Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 44,
+    "fit": 30,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 102.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: design engineer",
+      12
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
    "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
    "listing_only": true,
    "company": "ASML",
@@ -33020,6 +33143,49 @@
     ]
    },
    "first_seen": "2026-11-03T13:48:25+00:00"
+  },
+  {
+   "id": "ph:jobs.baesystems.com:129548BR",
+   "title": "Tactical Solutions Systems Engineering Intern, Summer 2027",
+   "location": "Westminster, Colorado, United States; Boulder, Colorado, United States; Broomfield, Colorado, United States",
+   "url": "https://jobs.baesystems.com/us/en/job/129548BR",
+   "posted": "2026-12-19",
+   "body": "Join our team as a Tactical Solutions Systems Engineering Intern, contributing to impactful projects in systems engineering. Support advanced star tracker development, mission modeling, and flight hardware testing. Ideal for undergraduates or graduate students with a strong interest in engineering and effective communication skills.",
+   "season": "ok",
+   "company": "BAE Systems",
+   "src": "BAE Systems",
+   "score": {
+    "total": 35,
+    "base": 23,
+    "fit": 9,
+    "loc": 3,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "ab:bedrock-robotics:e199e72a-0361-40dc-8fd3-e02e534af85a",
@@ -34244,7 +34410,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "lv:zoox:0accbf9e-9b09-4733-b495-fb6dce13ba62",
@@ -38090,7 +38257,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279133",
@@ -38141,7 +38309,52 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
+  },
+  {
+   "id": "ls:0f7a4b42-764e-46c3-bdba-f50325418faf",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Test Engineer Intern",
+   "location": "Delaware, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
+   "posted": "2026-08-10",
+   "body": "Test Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 40,
+    "fit": 26,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 131.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
   },
   {
    "id": "ls:73e70189-26dc-42ea-b247-0b3181e552d1",
@@ -39908,6 +40121,49 @@
     ]
    },
    "first_seen": "2026-10-14T01:17:06+00:00"
+  },
+  {
+   "id": "ph:jobs.baesystems.com:133628BR",
+   "title": "VMEC Manufacturing Engineering Intern (Summer 2027)",
+   "location": "Manassas, Virginia, United States",
+   "url": "https://jobs.baesystems.com/us/en/job/133628BR",
+   "posted": "2026-12-19",
+   "body": "Seeking a Manufacturing Engineering Intern to support hands-on projects on the factor floor, focusing on process improvements and data analysis. Collaborate with engineers and present findings. Ideal for current VMEC participants in a Bachelor\u2019s program with strong teamwork and communication skills.",
+   "season": "ok",
+   "company": "BAE Systems",
+   "src": "BAE Systems",
+   "score": {
+    "total": 30,
+    "base": 18,
+    "fit": 7,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: manufacturing",
+      3
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "lv:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9",
@@ -43166,7 +43422,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20278813",
@@ -43217,7 +43474,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1437016300",
@@ -47767,6 +48025,50 @@
    "stale": true
   },
   {
+   "id": "ls:49768538-85b4-448b-8ccc-a130226cee78",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Thermal Engineer Intern - Summer 2027",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813",
+   "posted": "2026-08-10",
+   "body": "Thermal Engineer Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 27,
+    "base": 35,
+    "fit": 21,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 131.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: thermal",
+      7
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
    "id": "ls:4dcd82b7-38d8-4c45-b11f-1d0b3a75a1d0",
    "listing_only": true,
    "company": "GE Vernova",
@@ -47853,49 +48155,6 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
-   "id": "ph:jobs.baesystems.com:129548BR",
-   "title": "Tactical Solutions Systems Engineering Intern, Summer 2027",
-   "location": "Westminster, Colorado, United States; Boulder, Colorado, United States; Broomfield, Colorado, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/129548BR",
-   "posted": "2026-12-09",
-   "body": "Join our team as a Tactical Solutions Systems Engineering Intern, contributing to impactful projects in systems engineering. Support advanced star tracker development, mission modeling, and flight hardware testing. Ideal for undergraduates or graduate students with a strong interest in engineering and effective communication skills.",
-   "season": "ok",
-   "company": "BAE Systems",
-   "src": "BAE Systems",
-   "score": {
-    "total": 26,
-    "base": 23,
-    "fit": 9,
-    "loc": 3,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 3,
-    "age": 10.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "ph:jobs.baesystems.com:131389BR",
@@ -49153,7 +49412,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357560",
@@ -51421,61 +51681,6 @@
    "stale": true
   },
   {
-   "id": "ef:lockheedmartin.com:21946",
-   "title": "Systems Engineer Intern",
-   "location": "Huntsville, AL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477477677",
-   "posted": "2026-12-03",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications - Enrolled in Computer Science, Aerospace Engineering or other related degree program from an accredited college/university - Experience with programming languages such as C, C++, or Python - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Experience using or developing systems models or simulations to perform one or more of the following functions: a.) System Trade studies b.) Requirements decomposition c.) Performance Predictions d.) Algorithm prototype development e.) Scripting language experience (e.g., MATLAB, C, C++, etc.) Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 24,
-    "base": 21,
-    "fit": 12,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 16.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: prototype",
-      4
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-05T07:38:20+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:28282",
    "title": "Systems Engineer (MBSE/Requirements) - Intern",
    "location": "Huntsville, AL, US",
@@ -52926,6 +53131,49 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:29912",
+   "title": "Contracts Mgmt Asc - Intern",
+   "location": "Fort Worth, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
+   "posted": "2026-12-15",
+   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 23,
+    "base": 14,
+    "fit": 3,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     20.15,
+     30.97
+    ],
+    "rate_src": "company",
+    "fresh": 9,
+    "age": 4.2,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "est. pay $26/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:29911",
@@ -55550,49 +55798,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ph:jobs.baesystems.com:133628BR",
-   "title": "VMEC Manufacturing Engineering Intern (Summer 2027)",
-   "location": "Manassas, Virginia, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/133628BR",
-   "posted": "2026-12-07",
-   "body": "Seeking a Manufacturing Engineering Intern to support hands-on projects on the factor floor, focusing on process improvements and data analysis. Collaborate with engineers and present findings. Ideal for current VMEC participants in a Bachelor\u2019s program with strong teamwork and communication skills.",
-   "season": "ok",
-   "company": "BAE Systems",
-   "src": "BAE Systems",
-   "score": {
-    "total": 21,
-    "base": 18,
-    "fit": 7,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 3,
-    "age": 12.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "title: manufacturing",
-      3
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
    "id": "ph:jobs.baesystems.com:131041BR",
    "title": "Quality Engineering Intern II (Summer 2027) Cedar Rapids, IA",
    "location": "Cedar Rapids, Iowa, United States",
@@ -56406,49 +56611,6 @@
    },
    "first_seen": "2026-12-05T22:18:46+00:00",
    "stale": true
-  },
-  {
-   "id": "ef:lockheedmartin.com:29912",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted": "2026-12-15",
-   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 21,
-    "base": 12,
-    "fit": 3,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     29.56
-    ],
-    "rate_src": "company",
-    "fresh": 9,
-    "age": 4.2,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: dfa",
-      6
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $25/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "ef:lockheedmartin.com:29725",
@@ -58829,7 +58991,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506292",
@@ -61243,45 +61406,6 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
-  },
-  {
-   "id": "ef:bostonscientific.com:639321",
-   "title": "Urology Biostatistics Intern",
-   "location": "Maple Grove, MN, US",
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814129935",
-   "posted": "2026-12-16",
-   "body": "Additional Location(s): N/A Diversity - Innovation - Caring - Global Collaboration - Winning Spirit - High Performance At Boston Scientific, we\u2019ll give you the opportunity to harness all that\u2019s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. With access to the latest tools, information and training, we\u2019ll help you in advancing your skills and career. Here, you\u2019ll be supported in progressing \u2013 whatever your ambitions. About the role: We will consider qualified applicants of all ages who are starting or restarting their careers. At Boston Scientific, we value collaboration and synergy. This role follows a remote work model. Boston Scientific will not offer sponsorship or take over sponsorship of an employment visa for this position at this time. Our Purpose As a Biostatistics Intern at Boston Scientific, you will gain hands-on experience applying statistical methods and programming skills within the medical device industry. You will collaborate with experienced biostatisticians and statistical programmers while expanding your technical knowledge and contributing to clinical research initiatives. This opportunity will allow you to build upon your previous internship experience, further develop your analytical capabilities, and apply your academic knowledge in a professional clinical research environment.The Urology Biostatistics team applies statistical and research methodology principles to the design, execution, and analysis of clinical studies that evaluate the safety and efficacy of medical devices. Through high-quality statistical analysis and clinical evidence generation, our team supports meaningful innovation and improved patient outcomes. Your Responsibilities Will Include: Prepare clinical data for summarization and statistical analysis, including merging datasets and deriving analysis variables. Develop and implement automated data quality checks to ensure data accuracy and consistency. Generate data summaries and statistical reports using SAS. Perform statistical analyses under the guidance of experienced biostatisticians. Collaborate with biostatisticians and statistical programmers to support clinical research activities. Apply feedback and continuous improvement practices to enhance the quality and efficiency of statistical programming and analysis. Required Qualifications Currently pursuing a graduate-level degree in Public Health and Biostatistics. Previous internship experience within Boston Scientific's Biostatistics department. Proficiency in SAS programming, including SAS DATA step programming. Must be eligible to work in the United States without company sponsorship, now or in the future, for employment-based work authorization. Preferred Qualifications Experience using SAS to generate data summaries, statistical reports, and statistical analyses. Strong attention to detail and commitment to data accuracy. Strong organizational, written, and verbal communication skills. Interest in clinical research and the medical device industry. Ability to collaborate effectively, incorporate feedback, and apply new knowledge to technical assignments. Requisition ID: 639321 Minimum Salary: $ 43368 Maximum Salary: $ 73736 The anticipated compensation listed above and the value of core and optional employee benefits offered by Boston Scientific (BSC) \u2013 see www.bscbenefitsconnect.com\u2014 will vary based on actual location of the position and other pertinent factors considered in determining actual compensation for the role. Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs. At BSC, it is not typical for an individual to be hired near the bottom or top of the anticipated salary range listed above. Compensation for non-exempt (hourly), non-sales roles may also include variable compensation from time to time (e.g., any overtime and shift differential) and annual bonus target (subject to plan eligibility and other requirements). Compensation for exempt, non-sales roles may also include variable compensation, i.e., annual bonus target and long-term incentives (subject to plan eligibility and other requirements). For MA positions : It is unlawful to require or administer a lie detector test for employment. Violators are subject to criminal penalties and civil liability. Boston Scientific transforms lives through innovative medical technologies that improve the health of patients around the world. As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare. Our portfolio of devices and therapies helps physicians diagnose and treat complex cardiovascular, respiratory, digestive, oncological, neurological and urological diseases and conditions. Learn more at www.bostonscientific.com and follow us on LinkedIn . Boston Scientific Corporation has been and will continue to be an equal opportunity employer. To ensure full implementation of its equal employment policy, the Company will continue to take steps to assure that recruitment, hiring, assignment, promotion, compensation, and all other personnel decisions are made and administered without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, gender expression, veteran status, age, mental or physical disability, genetic information or any other protected class. Please be advised that certain US based positions, including without limitation field sales and service positions that call on hospitals and/or health care centers, require acceptable proof of COVID-19 vaccination status. Candidates will be notified during the interview and selection process if the role(s) for which they have applied require proof of vaccination as a condition of employment. Boston Scientific continues to evaluate its policies and protocols regarding the COVID-19 vaccine and will comply with all applicable state and federal law and healthcare credentialing requirements. As employees of the Company, you will be expected to meet the ongoing requirements for your roles, including any new requirements, should the Company\u2019s policies or protocols change with regard to COVID-19 vaccination. Among other requirements, Boston Scientific maintains specific prohibited substance test requirements for safety-sensitive positions. This role is deemed safety-sensitive and, as such, candidates will be subject to a prohibited substance test as a requirement. The goal of the prohibited substance testing is to increase workplace safety in compliance with the applicable law.",
-   "season": "unstated",
-   "company": "Boston Scientific",
-   "src": "Boston Scientific",
-   "score": {
-    "total": 18,
-    "base": 9,
-    "fit": -3,
-    "loc": 0,
-    "traj": 14,
-    "pay": -2,
-    "rate": [
-     20.85,
-     35.45
-    ],
-    "rate_src": "stated",
-    "fresh": 9,
-    "age": 3.2,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "pay $28/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:ebi:REQ107843",
@@ -63847,7 +63971,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:wabtec:3743990016001927",
@@ -68072,7 +68197,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017593",
@@ -68851,7 +68977,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1448988100",
@@ -71434,7 +71561,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017809",
@@ -78687,6 +78815,13 @@
   },
   {
    "company": "Microsoft",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
    "title": "Construction Project Management INTERN",
    "location": "Santiago de Quer\u00e9taro, Qro., MX",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
@@ -80094,51 +80229,30 @@
   },
   {
    "company": "Vertiv",
-   "title": "Energy Storage Product Management Intern (Summer 2027)",
-   "location": "Delaware, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Global Services Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278692",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Logistics Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280079",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Operations Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
+   "title": "Operations Intern - Summer 2027",
+   "location": "Westerville, OH",
    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279223",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Operations Intern Associate I (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278794",
+   "title": "Technical Innovation Intern",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Purchasing Intern (Summer 2027)",
-   "location": "Anderson, SC, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277",
-   "reason": "non-ME discipline"
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279286",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Vertiv Global Learning Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278680",
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288",
    "reason": "no mechanical signal"
   },
   {
