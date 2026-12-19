@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T10:58:12+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50478979597",
- "scanned": 31364,
+ "generated": "2026-12-19T11:18:14+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50480856034",
+ "scanned": 31370,
  "boards": 364,
  "errors": [
   {
@@ -479,6 +479,12 @@
    "kept": 21
   },
   {
+   "company": "Legrand",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 10
+  },
+  {
    "company": "Leidos",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -521,6 +527,12 @@
    "kept": 4
   },
   {
+   "company": "Mayo Clinic",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 15
+  },
+  {
    "company": "Medtronic",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -531,12 +543,6 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 25
-  },
-  {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 2
   },
   {
    "company": "Moog",
@@ -803,6 +809,12 @@
    "kept": 3
   },
   {
+   "company": "Vertiv",
+   "board": "oracle",
+   "error": "failed after 3 tries: The read operation timed out",
+   "kept": 17
+  },
+  {
    "company": "Victaulic",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -871,13 +883,13 @@
  ],
  "dropped": {
   "no mechanical signal": 186,
-  "non-ME discipline": 663,
+  "non-ME discipline": 658,
   "not a student req": 27989,
-  "no Summer/Fall 2027": 192,
-  "outside the US": 321,
-  "software / data / AI role": 669,
-  "off-target season in title": 181,
-  "master's/PhD only": 314
+  "no Summer/Fall 2027": 197,
+  "outside the US": 319,
+  "software / data / AI role": 661,
+  "off-target season in title": 180,
+  "master's/PhD only": 370
  },
  "jobs": [
   {
@@ -7519,7 +7531,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279565",
@@ -7582,7 +7595,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "gh:cssmerge:8982040002",
@@ -8593,7 +8607,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.4,
+    "age": 18.5,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -8619,8 +8633,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -11672,7 +11685,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357005",
@@ -16900,7 +16914,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506606",
@@ -19637,7 +19652,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-24T15:29:48+00:00"
+   "first_seen": "2026-11-24T15:29:48+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1463131333",
@@ -20031,7 +20047,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:04:26+00:00"
+   "first_seen": "2026-12-18T19:04:26+00:00",
+   "stale": true
   },
   {
    "id": "lv:zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded",
@@ -21950,6 +21967,61 @@
     ]
    },
    "first_seen": "2026-12-01T00:03:23+00:00"
+  },
+  {
+   "id": "ef:qualcomm.com:3090676",
+   "title": "FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+   "location": "Cork, CO, IE",
+   "url": "https://careers.qualcomm.com/careers/job/446718345493",
+   "posted": "2026-12-10",
+   "body": "Company: QT Technologies Ireland Limited Job Area: Interns Group, Interns Group > Interim Intern General Summary: About The Role The SnapDragon Engineering team in Cork, Ireland is seeking interns across our Digital, Analog and Embedded Software Design & Verification teams. The Cork site is home to a range of digital, analog and embedded Software teams working on cutting edge IP for the latest Snapdragon chipsets. The team work on Ips including CPU, artificial intelligence, encryption, graphics, contextual awareness, debug, processing, analog sensing, high-speed connectivity, validation and embedded Software. Each team is working with the latest toolsets and flows on bleeding edge FinFET silicon nodes in 5nm and below. Team members work directly with architecture, software, measurement and SoC teams in Ireland and other global Qualcomm locations. Successful candidates will have the opportunity to experience how leading-edge ASICs and SoCs in advanced CMOS processes for multi-function mobile platforms are developed and will develop a wide array of skills relevant to a future career in this exciting industry. Minimum Qualifications Relevant skills include experience with one or more of the following: Enrolled in a bachelor or master\u2019s degree in Electrical Engineering or Computer Engineering. Strong Interpersonal, communications and teamwork skills required Experience with design, Coding and Scripting: Verilog or VHDL, C/C++, Python, Tcl/Perl/shell-scripting Project work with FPGAs Knowledge of Low Power Design Knowledge of Analog Integrated Circuits Knowledge of wireless/wired communications and protocols, graphics/video multi-media, ARM processors or security algorithms Excellent computer skills (Including, but not limited to: Windows, Office, Visio) Dedication to successful and thorough completion of assigned tasks. Preferred Qualifications Enrolled in a bachelor or master\u2019s degree in Electrical Engineering or Computer Engineering. Coursework in the following areas: Circuits and Electronics, Signals and systems, Microelectronic Devices and Circuits, Semiconductor Devices, Feedback systems, Digital Integrated Circuits, Digital Signal Processing, Low power VLSI, Semiconductor Physics, Software Programming. Prior Work experience not required Please note: You must have completed your second year of a Bachelor\u2019s degree and ideally be in your second year of a Master's Degree Internships will commence from as early as January 2027. *References to a particular number of years experience are for indicative purposes only. Applications from candidates with equivalent experience will be considered, provided that the candidate can demonstrate an ability to fulfill the principal duties of the role and possesses the required competencies. Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers .",
+   "season": "ok",
+   "company": "Qualcomm",
+   "src": "Qualcomm",
+   "score": {
+    "total": 44,
+    "base": 38,
+    "fit": 19,
+    "loc": 0,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     26.25,
+     49.69
+    ],
+    "rate_src": "company",
+    "fresh": 6,
+    "age": 9.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: engineering internship",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "est. pay $38/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -27104,7 +27176,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:victaulic:R0005961",
@@ -32545,7 +32618,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-02T17:24:16+00:00"
+   "first_seen": "2026-11-02T17:24:16+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR115942",
@@ -32884,6 +32958,54 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:dd1c7e48-554d-4c59-a9da-70a4cd2d9b55",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Design Engineering Intern - Summer 2027",
+   "location": "Delaware, OH; Fort Lauderdale, FL; Huntsville, AL",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211",
+   "posted": "2026-09-08",
+   "body": "Design Engineering Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 44,
+    "fit": 30,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 102.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: design engineer",
+      12
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
   },
   {
    "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
@@ -33534,7 +33656,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:28410",
@@ -34305,7 +34428,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "lv:zoox:0accbf9e-9b09-4733-b495-fb6dce13ba62",
@@ -35154,7 +35278,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR114654",
@@ -38151,7 +38276,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279133",
@@ -38202,7 +38328,52 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
+  },
+  {
+   "id": "ls:0f7a4b42-764e-46c3-bdba-f50325418faf",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Test Engineer Intern",
+   "location": "Delaware, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
+   "posted": "2026-08-10",
+   "body": "Test Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 40,
+    "fit": 26,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 131.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
   },
   {
    "id": "ls:73e70189-26dc-42ea-b247-0b3181e552d1",
@@ -39515,7 +39686,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 11.4,
+    "age": 11.5,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -39533,8 +39704,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42824",
@@ -40709,7 +40879,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-30T23:07:31+00:00"
+   "first_seen": "2026-11-30T23:07:31+00:00",
+   "stale": true
   },
   {
    "id": "or:iadugs:1983",
@@ -40764,7 +40935,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-23T19:38:37+00:00"
+   "first_seen": "2026-11-23T19:38:37+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR114110",
@@ -40873,6 +41045,61 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ef:qualcomm.com:3096415",
+   "title": "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+   "location": "Cork, CO, IE",
+   "url": "https://careers.qualcomm.com/careers/job/446721045034",
+   "posted": "2026-09-23",
+   "body": "Company: QT Technologies Ireland Limited Job Area: Interns Group, Interns Group > Interim Intern General Summary: About The Role The SnapDragon Engineering team in Cork, Ireland is seeking interns across our Digital, Analog and Embedded Software Design & Verification teams. The Cork site is home to a range of digital, analog and embedded Software teams working on cutting edge IP for the latest Snapdragon chipsets. The team work on IPs related to encryption, power control, graphics, contextual awareness, debug, processing, analog sensing, high-speed connectivity, validation and embedded Software. Each team is working with the latest toolsets and flows on bleeding edge FinFET silicon nodes in 5nm and below. Team members work directly with architecture, software, measurement and SoC teams in Ireland and other global Qualcomm locations. Successful candidates will have the opportunity to experience how leading-edge ASICs and SoCs in advanced CMOS processes for multi-function mobile platforms are developed and will develop a wide array of skills relevant to a future career in this exciting industry. Minimum Qualifications Relevant skills include experience with one or more of the following: Enrolled in a bachelor or master\u2019s degree in Electrical Engineering or Computer Engineering. Strong Interpersonal, communications and teamwork skills required Design, Coding and Scripting: Verilog or VHDL, C/C++, Python, Tcl/Perl/shell-scripting Verification Methodology using System Verilog/OVM/UVM Project work with FPGAs Knowledge of Low Power Design Knowledge of Analog Integrated Circuits Knowledge of wireless/wired communications and protocols, graphics/video multi-media, ARM processors or security algorithms Excellent computer skills (Including, but not limited to: Windows, Office, Visio) Dedication to successful and thorough completion of assigned tasks. Preferred Qualifications Enrolled in a bachelor or master\u2019s degree in Electrical Engineering or Computer Engineering. Coursework in the following areas: Circuits and Electronics, Signals and systems, Microelectronic Devices and Circuits, Semiconductor Devices, Feedback systems, Digital Integrated Circuits, Digital Signal Processing, Low power VLSI, Semiconductor Physics, Software Programming. Prior Work experience not required Please note: You must have completed your second year of a Bachelor\u2019s degree and ideally be in your second year of a Master's Degree Internships will commence from as early as January 2027 *References to a particular number of years experience are for indicative purposes only. Applications from candidates with equivalent experience will be considered, provided that the candidate can demonstrate an ability to fulfill the principal duties of the role and possesses the required competencies. Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers .",
+   "season": "ok",
+   "company": "Qualcomm",
+   "src": "Qualcomm",
+   "score": {
+    "total": 30,
+    "base": 38,
+    "fit": 19,
+    "loc": 0,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     26.25,
+     49.69
+    ],
+    "rate_src": "company",
+    "fresh": -8,
+    "age": 87.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: engineering internship",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "est. pay $38/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:globalhr:01871049",
@@ -42322,7 +42549,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:lightmatter:5468924008",
@@ -43169,7 +43397,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20278813",
@@ -43220,7 +43449,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1437016300",
@@ -44504,7 +44734,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-24T15:29:48+00:00"
+   "first_seen": "2026-11-24T15:29:48+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:28472",
@@ -44717,7 +44948,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:397857",
@@ -44768,7 +45000,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394834",
@@ -44827,7 +45060,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-02T17:24:16+00:00"
+   "first_seen": "2026-11-02T17:24:16+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR114763",
@@ -47770,6 +48004,50 @@
    "stale": true
   },
   {
+   "id": "ls:49768538-85b4-448b-8ccc-a130226cee78",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Thermal Engineer Intern - Summer 2027",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813",
+   "posted": "2026-08-10",
+   "body": "Thermal Engineer Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 27,
+    "base": 35,
+    "fit": 21,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 131.5,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: thermal",
+      7
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
    "id": "ls:4dcd82b7-38d8-4c45-b11f-1d0b3a75a1d0",
    "listing_only": true,
    "company": "GE Vernova",
@@ -49113,7 +49391,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357560",
@@ -58640,7 +58919,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506292",
@@ -61885,7 +62165,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR113627",
@@ -63572,7 +63853,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:wabtec:3743990016001927",
@@ -64330,7 +64612,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49877",
@@ -66025,7 +66308,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-30T19:07:02+00:00"
+   "first_seen": "2026-11-30T19:07:02+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:29929",
@@ -66103,7 +66387,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49622",
@@ -67284,7 +67569,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5306660007",
@@ -67797,7 +68083,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017593",
@@ -68576,7 +68863,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1448988100",
@@ -69236,7 +69524,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T22:09:05+00:00"
+   "first_seen": "2026-11-19T22:09:05+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:395579",
@@ -69271,7 +69560,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-16T19:50:35+00:00"
+   "first_seen": "2026-11-16T19:50:35+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49914",
@@ -70375,7 +70665,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394341",
@@ -70414,7 +70705,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394619",
@@ -70453,7 +70745,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394622",
@@ -70492,7 +70785,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:nordsonhcm:REQ53120",
@@ -71159,7 +71453,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017809",
@@ -72937,7 +73232,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394566",
@@ -72972,7 +73268,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49620",
@@ -75003,7 +75300,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49784",
@@ -78159,66 +78457,10 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Legrand",
-   "title": "Electrical Engineering Intern",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Environmental, Health, and Safety (EHS) Intern",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1902",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Finance Intern",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2017",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Human Resources Intern",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1908",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Product Management Intern",
-   "location": "Syracuse, NY, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Product Marketing Intern (Summer 2027)",
-   "location": "West Hartford, CT, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1640",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Project Coordinator Intern (Summer 2027)",
-   "location": "West Hartford, CT, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1628",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Project Management Intern",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1931",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Legrand",
-   "title": "Supply Chain Intern",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1907",
+   "company": "Lightmatter",
+   "title": "Analog Engineering Intern - Summer 2027",
+   "location": "Boston, MA; Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
    "reason": "non-ME discipline"
   },
   {
@@ -78226,13 +78468,6 @@
    "title": "Analog Engineering Intern - Summer 2027",
    "location": "Mountain View, CA",
    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Lightmatter",
-   "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Boston, MA; Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
    "reason": "non-ME discipline"
   },
   {
@@ -78369,34 +78604,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Mayo Clinic",
-   "title": "Administrative Internship Program - Undergraduate - Temporary",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396140",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Biomedical Ethics Undergraduate Intern - Rochester - Temporary",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390972",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Construction Management Intern - Facilities",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395506",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Facilities Intern",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397022",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "Metalenz",
    "title": "Meta-Optics Intern Summer 2027",
    "location": "Boston, MA",
@@ -78408,6 +78615,62 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "Santiago de Quer\u00e9taro, Qro., MX",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Product Management Student Worker",
+   "location": "BG, RS",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Security Research: Internship Opportunities, SPEAR Team",
+   "location": "Redmond, WA, US",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Cairo, Cairo Governorate, EG",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
@@ -78786,6 +79049,13 @@
    "title": "Intern - Marketing Operations - Sao Paulo",
    "location": "S\u00e3o Paulo, SP, BR",
    "url": "https://careers.qualcomm.com/careers/job/446720395154",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Intern - Purchasing Intern - (Sao Paolo)",
+   "location": "S\u00e3o Paulo, SP, BR",
+   "url": "https://careers.qualcomm.com/careers/job/446715938373",
    "reason": "non-ME discipline"
   },
   {
@@ -79337,13 +79607,6 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Supply Chain Intern Summer 2027",
    "location": "Silver Spring, MD",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
@@ -79353,6 +79616,13 @@
    "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
   },
   {
@@ -79756,51 +80026,30 @@
   },
   {
    "company": "Vertiv",
-   "title": "Energy Storage Product Management Intern (Summer 2027)",
-   "location": "Delaware, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Global Services Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278692",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Logistics Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280079",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Operations Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
+   "title": "Operations Intern - Summer 2027",
+   "location": "Westerville, OH",
    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279223",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Operations Intern Associate I (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278794",
+   "title": "Technical Innovation Intern",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Purchasing Intern (Summer 2027)",
-   "location": "Anderson, SC, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277",
-   "reason": "non-ME discipline"
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279286",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Vertiv Global Learning Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278680",
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288",
    "reason": "no mechanical signal"
   },
   {
