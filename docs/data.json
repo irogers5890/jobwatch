@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T08:58:01+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50467984685",
- "scanned": 31452,
+ "generated": "2026-12-19T09:18:03+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50469861250",
+ "scanned": 31439,
  "boards": 364,
  "errors": [
   {
@@ -407,6 +407,12 @@
    "kept": 17
   },
   {
+   "company": "Howmet Aerospace",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 11
+  },
+  {
    "company": "IDEX",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -617,6 +623,12 @@
    "kept": 40
   },
   {
+   "company": "Ralliant",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 8
+  },
+  {
    "company": "Regal Rexnord",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -638,6 +650,12 @@
    "company": "ResMed",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 0
+  },
+  {
+   "company": "Resideo",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
    "kept": 0
   },
   {
@@ -864,14 +882,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 187,
-  "non-ME discipline": 675,
+  "no mechanical signal": 183,
+  "non-ME discipline": 670,
   "not a student req": 27989,
-  "no Summer/Fall 2027": 196,
-  "outside the US": 325,
-  "software / data / AI role": 667,
-  "off-target season in title": 177,
-  "master's/PhD only": 383
+  "no Summer/Fall 2027": 200,
+  "outside the US": 323,
+  "software / data / AI role": 673,
+  "off-target season in title": 180,
+  "master's/PhD only": 385
  },
  "jobs": [
   {
@@ -14585,7 +14603,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.teradyne.com:1459375400",
@@ -17982,6 +18001,54 @@
    "stale": true
   },
   {
+   "id": "ls:b3494712-a43c-4332-988a-29ccb4df689d",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "Hardware Engineer Intern",
+   "location": "Beaverton, OR",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206",
+   "posted": "2026-12-07",
+   "body": "Hardware Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 48,
+    "base": 45,
+    "fit": 34,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 3,
+    "age": 12.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware engineer",
+      12
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T09:18:03+00:00"
+  },
+  {
    "id": "gh:densityai:4435621009",
    "title": "Technical Intern (Summer & Fall 2027)",
    "location": "Mountain View, CA",
@@ -18602,7 +18669,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-8461",
@@ -21043,7 +21111,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7987208003",
@@ -22307,6 +22376,58 @@
    },
    "first_seen": "2026-11-12T18:49:03+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:4beffbcd-b583-4c3f-b07f-414684404061",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "Hardware Verification Engineer Co-op",
+   "location": "Solon, OH",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491",
+   "posted": "2026-11-16",
+   "body": "Hardware Verification Engineer Co-op. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 44,
+    "base": 44,
+    "fit": 33,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 33.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "title: verification",
+      7
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T23:47:20+00:00"
   },
   {
    "id": "wd:asml:J-00357527",
@@ -25749,7 +25870,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000161820109",
@@ -28346,7 +28468,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-30T21:47:27+00:00"
+   "first_seen": "2026-11-30T21:47:27+00:00",
+   "stale": true
   },
   {
    "id": "sr:RenesasElectronics:744000167955439",
@@ -32932,6 +33055,54 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:d5e85bac-e66d-4ac0-9624-4882e3634ade",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "System Level Verification Engineer Intern",
+   "location": "United States",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168",
+   "posted": "2026-11-19",
+   "body": "System Level Verification Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 36,
+    "fit": 25,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 30.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: verification",
+      7
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T09:18:03+00:00"
   },
   {
    "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
@@ -44609,57 +44780,6 @@
    "first_seen": "2026-11-24T15:29:48+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:29899",
-   "title": "Systems Engineer (Modeling & Simulation) - Intern",
-   "location": "Moorestown, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382525",
-   "posted": "2026-12-16",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Performs assignments in technical/engineering organizations during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin Rotary and Mission Systems is seeking a Systems Engineer Intern to support the design, analysis, testing, and requirements development and verification of high-performance Radar Signal Simulation systems. In this role, you will work with experienced engineers to help translate customer and system needs into subsystem-level software requirements for radar signal simulation products; perform analysis and trade studies; support modeling and simulation activities; assist with integration and test; and contribute to the definition and evaluation of system interfaces. The successful candidate will have coursework, project experience, and/or introductory knowledge in radar systems, signal processing, MATLAB/Simulink, C++, and related technical disciplines. This position is located at a facility that requires special access and will require a government security clearance. U.S. Citizenship is required. Basic Qualifications Pursuing a Bachelor's degree in Electrical Engineering, Computer Engineering, Systems Engineering, Computer Science, Physics, or Mathematics. Basic knowledge of one or more of the following areas: systems engineering, modeling and simulation, signal processing, radar systems, software development, or integration and test, gained through coursework, academic projects, or internships. Familiarity with MATLAB, Simulink, C++, or a comparable technical computing or programming language. Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Coursework or project experience involving radar systems; digital signal processing; image processing; communication systems; and/or modeling, simulation, and analysis of radar algorithms, radar signal-processing functions, or radar scene environments. Familiarity with systems engineering activities such as requirements development, requirements verification, functional analysis, interface definition, trade studies, integration, and test. Exposure to Model-Based Systems Engineering (MBSE), SysML, DOORS, or similar requirements-management and modeling tools. Experience working in Unix/Linux environments and using version-control tools such as Git. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 28,
-    "base": 19,
-    "fit": 8,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 9,
-    "age": 3.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:28472",
    "title": "Systems Engineer (Design) - Intern",
    "location": "Moorestown, NJ, US",
@@ -44692,6 +44812,57 @@
      ],
      [
       "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:29899",
+   "title": "Systems Engineer (Modeling & Simulation) - Intern",
+   "location": "Moorestown, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382525",
+   "posted": "2026-12-16",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Performs assignments in technical/engineering organizations during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Lockheed Martin Rotary and Mission Systems is seeking a Systems Engineer Intern to support the design, analysis, testing, and requirements development and verification of high-performance Radar Signal Simulation systems. In this role, you will work with experienced engineers to help translate customer and system needs into subsystem-level software requirements for radar signal simulation products; perform analysis and trade studies; support modeling and simulation activities; assist with integration and test; and contribute to the definition and evaluation of system interfaces. The successful candidate will have coursework, project experience, and/or introductory knowledge in radar systems, signal processing, MATLAB/Simulink, C++, and related technical disciplines. This position is located at a facility that requires special access and will require a government security clearance. U.S. Citizenship is required. Basic Qualifications Pursuing a Bachelor's degree in Electrical Engineering, Computer Engineering, Systems Engineering, Computer Science, Physics, or Mathematics. Basic knowledge of one or more of the following areas: systems engineering, modeling and simulation, signal processing, radar systems, software development, or integration and test, gained through coursework, academic projects, or internships. Familiarity with MATLAB, Simulink, C++, or a comparable technical computing or programming language. Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills Coursework or project experience involving radar systems; digital signal processing; image processing; communication systems; and/or modeling, simulation, and analysis of radar algorithms, radar signal-processing functions, or radar scene environments. Familiarity with systems engineering activities such as requirements development, requirements verification, functional analysis, interface definition, trade studies, integration, and test. Exposure to Model-Based Systems Engineering (MBSE), SysML, DOORS, or similar requirements-management and modeling tools. Experience working in Unix/Linux environments and using version-control tools such as Git. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 28,
+    "base": 19,
+    "fit": 8,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 3.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: verification",
       4
      ],
      [
@@ -45172,7 +45343,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000148253129",
@@ -48754,7 +48926,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T22:29:07+00:00"
+   "first_seen": "2026-11-19T22:29:07+00:00",
+   "stale": true
   },
   {
    "id": "sr:RenesasElectronics:744000166642639",
@@ -52786,100 +52959,6 @@
    "stale": true
   },
   {
-   "id": "ef:lockheedmartin.com:20417",
-   "title": "Systems Engineering - Intern",
-   "location": "Huntsville, AL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409635",
-   "posted": "2026-12-10",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Majoring in Engineering (Aerospace, Systems, Mechanical) or Computer Science Familiar with analysis, or modeling and simulations Experience in computer-based analytical tools such as Matlab and Python and office applications / MicroSoft Office Proactive team player and ability to initiate and own tasks Must be a U.S. citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills \u2022 Knowledge in preparing written or oral presentations \u2022 Provide solutions to a variety of technical problems of moderate scope and complexity Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 23,
-    "base": 17,
-    "fit": 8,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 6,
-    "age": 9.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:29912",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted": "2026-12-15",
-   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 23,
-    "base": 14,
-    "fit": 3,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     20.15,
-     30.97
-    ],
-    "rate_src": "company",
-    "fresh": 9,
-    "age": 4.4,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: dfa",
-      6
-     ],
-     [
-      "est. pay $26/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:24078",
    "title": "College Student - Technical - Intern",
    "location": "Mt Laurel Township, NJ, US",
@@ -52972,6 +53051,100 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:20417",
+   "title": "Systems Engineering - Intern",
+   "location": "Huntsville, AL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409635",
+   "posted": "2026-12-10",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Majoring in Engineering (Aerospace, Systems, Mechanical) or Computer Science Familiar with analysis, or modeling and simulations Experience in computer-based analytical tools such as Matlab and Python and office applications / MicroSoft Office Proactive team player and ability to initiate and own tasks Must be a U.S. citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills \u2022 Knowledge in preparing written or oral presentations \u2022 Provide solutions to a variety of technical problems of moderate scope and complexity Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 23,
+    "base": 17,
+    "fit": 8,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 6,
+    "age": 9.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:29912",
+   "title": "Contracts Mgmt Asc - Intern",
+   "location": "Fort Worth, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
+   "posted": "2026-12-15",
+   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 23,
+    "base": 14,
+    "fit": 3,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     20.15,
+     30.97
+    ],
+    "rate_src": "company",
+    "fresh": 9,
+    "age": 4.4,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "est. pay $26/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:motorolasolutions:R68894",
@@ -54516,7 +54689,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1455679500",
@@ -56175,7 +56349,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120893",
@@ -56222,7 +56397,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120897",
@@ -56269,7 +56445,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:kla:2643395",
@@ -61759,7 +61936,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120894",
@@ -61802,7 +61980,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54275",
@@ -67162,7 +67341,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:119687",
@@ -67209,7 +67389,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:jabil:J2472935",
@@ -69204,7 +69385,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:INFICON2:744000152706549",
@@ -70386,7 +70568,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:magna:R00258127",
@@ -73264,7 +73447,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000162502960",
@@ -73680,7 +73864,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000149868802",
@@ -78002,55 +78187,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Howmet Aerospace",
-   "title": "Continuous Improvement Intern Summer 2027",
-   "location": "Rochester, NY, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Finance Intern IGT Summer 2027",
-   "location": "Hampton, VA, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120204",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Human Resource Intern",
-   "location": "Cleveland, OH, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121081",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Intern & Co-op \u2013 Electrical/Controls Engineer - Whitehall, MI (2027)",
-   "location": "Whitehall, MI, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119924",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Intern - Health & Safety Engineer - Whitehall, MI (Summer 2027)",
-   "location": "Whitehall, MI, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119920",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Intern - Treasury",
-   "location": "Pittsburgh, PA, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120300",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Interns - Materials Engineer - Whitehall, MI (Summer 2027)",
-   "location": "Whitehall, MI, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119675",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Hyundai Motor Company",
    "title": "EV Drivability Intern (Internship - Summer 2027)",
    "location": "",
@@ -78920,6 +79056,13 @@
   },
   {
    "company": "Qualcomm",
+   "title": "FY27 Intern \u2013 Automated Driving Functions - 6 months, Munich,\u00a0Germany",
+   "location": "Munich, BY, DE",
+   "url": "https://careers.qualcomm.com/careers/job/446722334540",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Qualcomm",
    "title": "Finance & Accounting Internship - Summer 2027",
    "location": "San Diego, CA, US",
    "url": "https://careers.qualcomm.com/careers/job/446721159170",
@@ -79022,13 +79165,6 @@
    "location": "North Kingstown, Rhode Island, USA",
    "url": "https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Ralliant",
-   "title": "Supply Chain & Procurement Intern - Summer 2027",
-   "location": "Plainville, CT, United States",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10679",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Reliable Robotics",
