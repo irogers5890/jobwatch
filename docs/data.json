@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T05:42:20+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50450231554",
- "scanned": 31326,
+ "generated": "2026-12-19T06:02:25+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50452005682",
+ "scanned": 30998,
  "boards": 362,
  "errors": [
   {
@@ -221,6 +221,12 @@
    "kept": 0
   },
   {
+   "company": "Coherent",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 0
+  },
+  {
    "company": "Crane Aerospace and Electronics",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -275,6 +281,12 @@
    "kept": 0
   },
   {
+   "company": "Endress Hauser",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 1
+  },
+  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -296,6 +308,12 @@
    "company": "Eos Energy",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 1
+  },
+  {
+   "company": "Festo",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
    "kept": 1
   },
   {
@@ -405,6 +423,18 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 17
+  },
+  {
+   "company": "Honeywell",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 11
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 19
   },
   {
    "company": "IDEX",
@@ -533,6 +563,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 3
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -579,6 +615,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 28
+  },
+  {
+   "company": "Paccar",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 23
   },
   {
    "company": "Pentair",
@@ -737,6 +779,12 @@
    "kept": 21
   },
   {
+   "company": "Tecan",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
+  },
+  {
    "company": "Teledyne FLIR",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -799,7 +847,7 @@
   {
    "company": "Vertiv",
    "board": "oracle",
-   "error": "failed after 3 tries: The read operation timed out",
+   "error": "failed after 3 tries: HTTP 502",
    "kept": 17
   },
   {
@@ -870,14 +918,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 189,
-  "non-ME discipline": 668,
+  "no mechanical signal": 179,
+  "non-ME discipline": 610,
   "not a student req": 27892,
-  "no Summer/Fall 2027": 199,
-  "outside the US": 322,
-  "software / data / AI role": 665,
-  "off-target season in title": 181,
-  "master's/PhD only": 372,
+  "no Summer/Fall 2027": 180,
+  "outside the US": 248,
+  "software / data / AI role": 653,
+  "off-target season in title": 173,
+  "master's/PhD only": 280,
   "degree-level blocker": 1
  },
  "jobs": [
@@ -904,7 +952,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -967,7 +1015,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1094,7 +1142,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 40.2,
+    "age": 40.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1285,7 +1333,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1348,7 +1396,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1475,7 +1523,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1538,7 +1586,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1601,7 +1649,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 67.2,
+    "age": 67.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1664,7 +1712,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1791,7 +1839,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1854,7 +1902,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1917,7 +1965,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -1980,7 +2028,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2043,7 +2091,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 191.2,
+    "age": 191.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2106,7 +2154,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2169,7 +2217,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2232,7 +2280,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2359,7 +2407,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2422,7 +2470,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2613,7 +2661,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2676,7 +2724,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -2867,7 +2915,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3058,7 +3106,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 100.2,
+    "age": 100.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3121,7 +3169,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 96.2,
+    "age": 96.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3184,7 +3232,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3375,7 +3423,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3630,7 +3678,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 87.2,
+    "age": 87.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3693,7 +3741,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3756,7 +3804,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3819,7 +3867,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3882,7 +3930,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -3945,7 +3993,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -4008,7 +4056,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 7.2,
+    "age": 7.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -4327,7 +4375,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -4518,7 +4566,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -4581,7 +4629,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -4704,7 +4752,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -4831,7 +4879,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5022,7 +5070,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5149,7 +5197,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5212,7 +5260,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5275,7 +5323,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5338,7 +5386,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 72.2,
+    "age": 72.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5465,7 +5513,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 123.2,
+    "age": 123.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5528,7 +5576,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5591,7 +5639,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 14.2,
+    "age": 14.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5782,7 +5830,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 74.2,
+    "age": 74.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5845,7 +5893,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5908,7 +5956,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 114.2,
+    "age": 114.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -5971,7 +6019,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6162,7 +6210,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 86.2,
+    "age": 86.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6225,7 +6273,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6284,7 +6332,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6411,7 +6459,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6602,7 +6650,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6725,7 +6773,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6788,7 +6836,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6851,7 +6899,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6914,7 +6962,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -6977,7 +7025,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 39.2,
+    "age": 39.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7040,7 +7088,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7103,7 +7151,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7230,7 +7278,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 88.2,
+    "age": 88.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7293,7 +7341,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 65.2,
+    "age": 65.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7356,7 +7404,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7419,7 +7467,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7610,7 +7658,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7737,7 +7785,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 315.2,
+    "age": 315.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7928,7 +7976,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 61.2,
+    "age": 61.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -7991,7 +8039,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8054,7 +8102,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8117,7 +8165,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 123.2,
+    "age": 123.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8240,7 +8288,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 149.2,
+    "age": 149.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8303,7 +8351,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8366,7 +8414,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8430,7 +8478,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8481,7 +8529,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -8622,7 +8670,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "gh:ruggedrobotics:4730900005",
@@ -8647,7 +8696,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 72.2,
+    "age": 72.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8774,7 +8823,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 96.2,
+    "age": 96.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8837,7 +8886,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -8964,7 +9013,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9027,7 +9076,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9090,7 +9139,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9149,7 +9198,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9212,7 +9261,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9275,7 +9324,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 120.2,
+    "age": 120.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9338,7 +9387,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9401,7 +9450,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -9976,7 +10025,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 51.2,
+    "age": 51.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10039,7 +10088,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 88.2,
+    "age": 88.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10166,7 +10215,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10294,7 +10343,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10345,7 +10394,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 61.2,
+    "age": 61.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10408,7 +10457,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -10463,7 +10512,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 75.2,
+    "age": 75.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10654,7 +10703,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 32.2,
+    "age": 32.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10717,7 +10766,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -10764,7 +10813,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 114.2,
+    "age": 114.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10827,7 +10876,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 105.2,
+    "age": 105.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -10891,7 +10940,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -11254,7 +11303,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 107.2,
+    "age": 107.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -11317,7 +11366,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 117.2,
+    "age": 117.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -11892,7 +11941,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 32.2,
+    "age": 32.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -12203,7 +12252,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -12266,7 +12315,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12329,7 +12378,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -12392,7 +12441,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 96.2,
+    "age": 96.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -12456,7 +12505,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12499,7 +12548,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12558,7 +12607,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -12621,7 +12670,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12685,7 +12734,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -12736,7 +12785,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12791,7 +12840,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12854,7 +12903,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -12913,7 +12962,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -13104,7 +13153,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -13291,7 +13340,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -13606,7 +13655,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -13733,7 +13782,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 114.2,
+    "age": 114.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -13856,7 +13905,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -13919,7 +13968,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -13982,7 +14031,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -14046,7 +14095,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14094,7 +14143,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14193,7 +14242,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 67.2,
+    "age": 67.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -14252,7 +14301,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14375,7 +14424,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14438,7 +14487,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14561,7 +14610,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -14620,7 +14669,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14683,7 +14732,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14742,7 +14791,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -14921,7 +14970,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -14980,7 +15029,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 100.2,
+    "age": 100.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15099,7 +15148,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 39.2,
+    "age": 39.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15290,7 +15339,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15353,7 +15402,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 79.2,
+    "age": 79.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15468,7 +15517,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 59.2,
+    "age": 59.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15587,7 +15636,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -15650,7 +15699,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 114.2,
+    "age": 114.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15713,7 +15762,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 105.2,
+    "age": 105.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15777,7 +15826,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -15868,7 +15917,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -15995,7 +16044,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16058,7 +16107,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16121,7 +16170,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16172,7 +16221,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 120.2,
+    "age": 120.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -16300,7 +16349,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 88.2,
+    "age": 88.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -16352,7 +16401,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16399,7 +16448,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16462,7 +16511,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16547,7 +16596,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7984564003",
@@ -16572,7 +16622,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -16635,7 +16685,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -16818,7 +16868,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -16929,7 +16979,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 40.2,
+    "age": 40.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -17052,7 +17102,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 75.2,
+    "age": 75.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -17115,7 +17165,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 82.2,
+    "age": 82.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -17178,7 +17228,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 115.2,
+    "age": 115.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -17241,7 +17291,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 28.2,
+    "age": 28.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -17304,7 +17354,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -17479,7 +17529,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 95.2,
+    "age": 95.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -17663,7 +17713,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -17706,7 +17756,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -17769,7 +17819,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -17862,7 +17912,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-6892",
@@ -18015,7 +18066,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -18444,7 +18495,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095747",
@@ -18469,7 +18521,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -18532,7 +18584,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -18723,7 +18775,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -18950,7 +19002,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19065,7 +19117,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 89.2,
+    "age": 89.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -19120,7 +19172,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19239,7 +19291,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19286,7 +19338,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19458,7 +19510,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19501,7 +19553,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19560,7 +19612,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19653,7 +19705,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "ab:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96",
@@ -19678,7 +19731,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -19725,7 +19778,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 61.2,
+    "age": 61.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -19788,7 +19841,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 45.2,
+    "age": 45.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -19851,7 +19904,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20018,7 +20071,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -20253,7 +20306,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20308,7 +20361,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20371,7 +20424,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20426,7 +20479,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20589,7 +20642,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20816,7 +20869,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20923,7 +20976,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -20986,7 +21039,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21037,7 +21090,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -21100,7 +21153,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21156,7 +21209,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21199,7 +21252,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 74.2,
+    "age": 74.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21254,7 +21307,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21373,7 +21426,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21428,7 +21481,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21479,7 +21532,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21542,7 +21595,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21601,7 +21654,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21664,7 +21717,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21715,7 +21768,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21852,7 +21905,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1456162633",
@@ -21911,7 +21965,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3090676",
@@ -21936,7 +21991,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -21991,7 +22046,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -22054,7 +22109,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -22117,7 +22172,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -22352,7 +22407,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 87.2,
+    "age": 87.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -22403,7 +22458,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -22514,7 +22569,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 75.2,
+    "age": 75.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -22685,7 +22740,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -22868,7 +22923,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 96.2,
+    "age": 96.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -22931,7 +22986,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -22987,7 +23042,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 67.2,
+    "age": 67.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -23154,7 +23209,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23209,7 +23264,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 6.2,
+    "age": 6.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23384,7 +23439,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23435,7 +23490,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23486,7 +23541,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23637,7 +23692,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23744,7 +23799,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23863,7 +23918,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -23948,7 +24003,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119886",
@@ -24011,7 +24067,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "ls:e7b41cd2-7f10-4102-bc1a-69240c07a403",
@@ -24037,7 +24094,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -24200,7 +24257,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -24355,7 +24412,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 44.2,
+    "age": 44.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -24418,7 +24475,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "A",
     "why": [
@@ -24481,7 +24538,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 54.2,
+    "age": 54.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -24536,7 +24593,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -24591,7 +24648,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -24852,61 +24909,6 @@
    "stale": true
   },
   {
-   "id": "ef:bostonscientific.com:635280",
-   "title": "Electrophysiology R&D Engineering Intern",
-   "location": "Arden Hills, MN, US",
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813639456",
-   "posted": "2026-12-11",
-   "body": "Additional Location(s): US-MN-Arden Hills Diversity - Innovation - Caring - Global Collaboration - Winning Spirit - High Performance At Boston Scientific, we\u2019ll give you the opportunity to harness all that\u2019s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. With access to the latest tools, information and training, we\u2019ll help you in advancing your skills and career. Here, you\u2019ll be supported in progressing \u2013 whatever your ambitions. We will consider qualified applicants of all ages who are starting (or restarting) their careers At Boston Scientific, we value collaboration and synergy. This role follows an on-site work model, requiring employees to be in our local office at least four to five days per week. Relocation and housing assistance may be available to those who meet the eligibility criteria. Boston Scientific will not offer sponsorship or take over sponsorship of an employment VISA for this position at this time Our Purpose: Our R&D engineers are tasked with designing and developing innovative, breakthrough next-generation medical devices that improve and extend the lives of patients around the world. The Electrophysiology (EP) unit has a broad portfolio of technologies to diagnose and treat heart rhythm disorders. The division provides three treatment options for arrhythmias \u2013 pulsed field ablation, cryoablation, and radiofrequency. Solutions are designed to improve procedural efficiencies and facilitate safer, more predictable left atrial access. Your responsibilities will include: Use your problem-solving abilities to perform meaningful engineering work. Have opportunities to expand your professional network. Grow your skillset through a combination of training, hands-on experience, and mentorship. Collaborate with a cross-functional team. Get exposure to what it is like working in a Fortune 500 medical device company. Design, fabricate, and test prototype devices to address clinical feedback. Analyze large clinical databases to inform device design and procedural technique. View live and recorded clinical procedures and developing test methods to replicate use. Required Qualifications: Must graduate between Fall 2027 and Spring 2029 Currently pursuing a bachelors or graduate degree in Mechanical Engineering or Biomedical Engineering or pursing a bachelors or graduate degree in Engineering with an emphasis/minor in Biomedical or Mechanical engineering. Must be able to commit to one of the following full internship program periods: May 17th \u2013 August 6th OR May 24th \u2013 August 13th Must be eligible to work in the U.S. without company sponsorship, now or in the future, for employment-based work authorization Have reliable transportation to and from the Arden Hills, MN Boston Scientific Corporate location Preferred Qualifications: Ability to communicate effectively with diverse, cross-functional teams. Passion to learn new technologies and find new solutions. Knowledge of analytical techniques and statistical analysis. Requisition ID: 635280 Minimum Salary: $ [[cust_salaryMin]] Maximum Salary: $ [[cust_salaryMax]] The anticipated compensation listed above and the value of core and optional employee benefits offered by Boston Scientific (BSC) \u2013 see www.bscbenefitsconnect.com\u2014 will vary based on actual location of the position and other pertinent factors considered in determining actual compensation for the role. Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs. At BSC, it is not typical for an individual to be hired near the bottom or top of the anticipated salary range listed above. Compensation for non-exempt (hourly), non-sales roles may also include variable compensation from time to time (e.g., any overtime and shift differential) and annual bonus target (subject to plan eligibility and other requirements). Compensation for exempt, non-sales roles may also include variable compensation, i.e., annual bonus target and long-term incentives (subject to plan eligibility and other requirements). For MA positions : It is unlawful to require or administer a lie detector test for employment. Violators are subject to criminal penalties and civil liability. Boston Scientific transforms lives through innovative medical technologies that improve the health of patients around the world. As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare. Our portfolio of devices and therapies helps physicians diagnose and treat complex cardiovascular, respiratory, digestive, oncological, neurological and urological diseases and conditions. Learn more at www.bostonscientific.com and follow us on LinkedIn . Boston Scientific Corporation has been and will continue to be an equal opportunity employer. To ensure full implementation of its equal employment policy, the Company will continue to take steps to assure that recruitment, hiring, assignment, promotion, compensation, and all other personnel decisions are made and administered without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, gender expression, veteran status, age, mental or physical disability, genetic information or any other protected class. Please be advised that certain US based positions, including without limitation field sales and service positions that call on hospitals and/or health care centers, require acceptable proof of COVID-19 vaccination status. Candidates will be notified during the interview and selection process if the role(s) for which they have applied require proof of vaccination as a condition of employment. Boston Scientific continues to evaluate its policies and protocols regarding the COVID-19 vaccine and will comply with all applicable state and federal law and healthcare credentialing requirements. As employees of the Company, you will be expected to meet the ongoing requirements for your roles, including any new requirements, should the Company\u2019s policies or protocols change with regard to COVID-19 vaccination. Among other requirements, Boston Scientific maintains specific prohibited substance test requirements for safety-sensitive positions. This role is deemed safety-sensitive and, as such, candidates will be subject to a prohibited substance test as a requirement. The goal of the prohibited substance testing is to increase workplace safety in compliance with the applicable law.",
-   "season": "ok",
-   "company": "Boston Scientific",
-   "src": "Boston Scientific",
-   "score": {
-    "total": 41,
-    "base": 35,
-    "fit": 23,
-    "loc": 0,
-    "traj": 14,
-    "pay": -2,
-    "rate": [
-     20.85,
-     35.45
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 8.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: r&d",
-      6
-     ],
-     [
-      "body: housing assistance",
-      5
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: prototype",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "est. pay $28/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-10-15T21:35:29+00:00"
-  },
-  {
    "id": "lv:cfsenergy:41725c72-2242-4ae4-815a-21064d7d7d05",
    "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
    "location": "Devens, MA & Somerville, MA",
@@ -24929,7 +24931,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25028,7 +25030,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25276,7 +25278,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25315,7 +25317,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25378,7 +25380,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25429,7 +25431,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25566,7 +25568,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-15T09:17:02+00:00"
+   "first_seen": "2026-10-15T09:17:02+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3100898",
@@ -25591,7 +25594,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25778,7 +25781,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25841,7 +25844,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25904,7 +25907,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -25967,7 +25970,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -26087,7 +26090,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -26222,7 +26225,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 100.2,
+    "age": 100.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -26457,7 +26460,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -26668,7 +26671,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -26731,7 +26734,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 67.2,
+    "age": 67.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -26820,7 +26823,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454888033",
@@ -26879,7 +26883,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:596341",
@@ -26960,7 +26965,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27079,7 +27084,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27138,7 +27143,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 7.2,
+    "age": 7.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27305,7 +27310,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27352,7 +27357,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 191.2,
+    "age": 191.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27403,7 +27408,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27458,7 +27463,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -27717,7 +27722,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -27764,7 +27769,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -27811,7 +27816,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -28206,7 +28211,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28269,7 +28274,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 80.2,
+    "age": 80.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28333,7 +28338,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 107.2,
+    "age": 107.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28380,7 +28385,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28439,7 +28444,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28546,7 +28551,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28606,7 +28611,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 106.2,
+    "age": 106.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28650,7 +28655,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28694,7 +28699,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28837,7 +28842,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -28896,7 +28901,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -28999,7 +29004,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29054,7 +29059,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 40.2,
+    "age": 40.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29169,7 +29174,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 43.2,
+    "age": 43.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29228,7 +29233,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29287,7 +29292,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29415,7 +29420,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 75.2,
+    "age": 75.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29458,7 +29463,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29565,7 +29570,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -29620,7 +29625,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -29731,7 +29736,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29834,7 +29839,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29889,7 +29894,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -29988,7 +29993,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 6.2,
+    "age": 6.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30235,7 +30240,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -30286,7 +30291,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 78.2,
+    "age": 78.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30393,7 +30398,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 86.2,
+    "age": 86.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30444,7 +30449,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30763,7 +30768,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30814,7 +30819,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30865,7 +30870,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30920,7 +30925,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 22.2,
+    "age": 22.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -30983,7 +30988,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 22.2,
+    "age": 22.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31046,7 +31051,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31161,7 +31166,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31212,7 +31217,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31281,7 +31286,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3097141",
@@ -31306,7 +31312,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 78.2,
+    "age": 78.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31365,7 +31371,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 28.2,
+    "age": 28.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31704,7 +31710,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31799,7 +31805,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 91.2,
+    "age": 91.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31850,7 +31856,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -31913,7 +31919,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -31956,7 +31962,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 46.2,
+    "age": 46.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -32045,7 +32051,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "ab:Etched:494546ec-de37-46a2-b450-692c23b7b0c8",
@@ -32070,7 +32077,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 51.2,
+    "age": 51.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -32521,7 +32528,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -32572,7 +32579,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -32683,7 +32690,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 39.2,
+    "age": 39.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -32746,7 +32753,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -32974,7 +32981,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33022,7 +33029,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33061,7 +33068,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 52.2,
+    "age": 52.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33112,7 +33119,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33167,7 +33174,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 0.2,
+    "age": 0.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33210,7 +33217,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 79.2,
+    "age": 79.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33438,7 +33445,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 43.2,
+    "age": 43.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33486,7 +33493,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33530,7 +33537,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33617,7 +33624,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33664,7 +33671,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -33871,7 +33878,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -33926,7 +33933,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 43.2,
+    "age": 43.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34049,7 +34056,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -34104,7 +34111,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34207,7 +34214,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34270,7 +34277,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 14.2,
+    "age": 14.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34317,7 +34324,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 79.2,
+    "age": 79.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34436,7 +34443,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34480,7 +34487,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34528,7 +34535,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34568,7 +34575,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34612,7 +34619,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -34751,7 +34758,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35031,7 +35038,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 75.2,
+    "age": 75.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35230,7 +35237,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35505,7 +35512,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 37.2,
+    "age": 37.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35564,7 +35571,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35627,7 +35634,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 37.2,
+    "age": 37.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35670,7 +35677,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -35781,7 +35788,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 79.2,
+    "age": 79.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35844,7 +35851,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 99.2,
+    "age": 99.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -35904,7 +35911,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -36087,7 +36094,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36142,7 +36149,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36241,7 +36248,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -36288,7 +36295,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 113.2,
+    "age": 113.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36347,7 +36354,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 105.2,
+    "age": 105.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36406,7 +36413,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -36501,7 +36508,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 80.2,
+    "age": 80.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36756,7 +36763,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 27.2,
+    "age": 27.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36815,7 +36822,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 27.2,
+    "age": 27.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -36874,7 +36881,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37029,7 +37036,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 80.2,
+    "age": 80.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37080,7 +37087,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 82.2,
+    "age": 82.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37143,7 +37150,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37194,7 +37201,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -37341,7 +37348,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37388,7 +37395,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -37543,7 +37550,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37690,7 +37697,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 37.2,
+    "age": 37.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -37733,7 +37740,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38056,7 +38063,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38336,7 +38343,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 131.2,
+    "age": 131.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38380,7 +38387,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38428,7 +38435,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38471,7 +38478,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38614,7 +38621,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38665,7 +38672,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38756,7 +38763,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 32.2,
+    "age": 32.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38811,7 +38818,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -38858,7 +38865,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -38909,7 +38916,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 45.2,
+    "age": 45.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -39102,7 +39109,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119815",
@@ -39157,7 +39165,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1455674900",
@@ -39182,7 +39191,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -39229,7 +39238,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -39280,7 +39289,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -39331,7 +39340,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -39474,7 +39483,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -39529,7 +39538,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -39580,7 +39589,7 @@
     ],
     "rate_src": "stated",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -39685,7 +39694,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42824",
@@ -39710,7 +39720,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -39793,7 +39803,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 105.2,
+    "age": 105.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -39952,7 +39962,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 100.2,
+    "age": 100.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40003,7 +40013,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40055,7 +40065,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 45.2,
+    "age": 45.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40094,7 +40104,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 67.2,
+    "age": 67.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40145,7 +40155,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 12,
-    "age": 0.2,
+    "age": 0.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40188,7 +40198,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40235,7 +40245,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -40478,7 +40488,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 87.2,
+    "age": 87.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40525,7 +40535,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40624,7 +40634,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40671,7 +40681,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -40735,7 +40745,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -40826,7 +40836,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -40881,7 +40891,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41044,7 +41054,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 87.2,
+    "age": 87.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41319,7 +41329,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41362,7 +41372,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 106.2,
+    "age": 106.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41517,7 +41527,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -41572,7 +41582,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 14.2,
+    "age": 14.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -41619,7 +41629,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 6.2,
+    "age": 6.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41678,7 +41688,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41881,7 +41891,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41924,7 +41934,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 46.2,
+    "age": 46.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -41967,7 +41977,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -42074,7 +42084,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -42253,7 +42263,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 24.2,
+    "age": 24.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -42392,7 +42402,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 110.2,
+    "age": 110.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -42439,7 +42449,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -42490,7 +42500,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 7.2,
+    "age": 7.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -42541,7 +42551,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -42600,7 +42610,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -42643,7 +42653,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -42948,7 +42958,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1464398533",
@@ -43003,7 +43014,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
@@ -43028,7 +43040,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 39.2,
+    "age": 39.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43091,7 +43103,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 31.2,
+    "age": 31.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43246,7 +43258,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43293,7 +43305,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -43500,7 +43512,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43544,7 +43556,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 109.2,
+    "age": 109.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43588,7 +43600,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 39.2,
+    "age": 39.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43631,7 +43643,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 49.2,
+    "age": 49.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43686,7 +43698,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -43737,7 +43749,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -43928,7 +43940,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 103.2,
+    "age": 103.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44175,7 +44187,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 24.2,
+    "age": 24.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -44222,7 +44234,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -44489,7 +44501,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 109.2,
+    "age": 109.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44536,7 +44548,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44627,7 +44639,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44682,7 +44694,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44729,7 +44741,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44784,7 +44796,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44835,7 +44847,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -44946,7 +44958,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -44997,7 +45009,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -45048,7 +45060,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -45303,7 +45315,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -45350,7 +45362,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -45461,7 +45473,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -45552,7 +45564,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -45612,7 +45624,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -45695,7 +45707,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -45738,7 +45750,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -45781,7 +45793,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 145.2,
+    "age": 145.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -46224,7 +46236,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -46387,7 +46399,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -46578,7 +46590,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -46621,7 +46633,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 44.2,
+    "age": 44.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -46918,7 +46930,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1455677100",
@@ -46943,7 +46956,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -46990,7 +47003,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47037,7 +47050,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 37.2,
+    "age": 37.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -47128,7 +47141,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -47175,7 +47188,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 40.2,
+    "age": 40.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47266,7 +47279,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47321,7 +47334,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -47368,7 +47381,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 51.2,
+    "age": 51.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -47427,7 +47440,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47486,7 +47499,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47545,7 +47558,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47604,7 +47617,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -47695,7 +47708,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47850,7 +47863,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -47897,7 +47910,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -47944,7 +47957,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48048,7 +48061,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 131.2,
+    "age": 131.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48092,7 +48105,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 120.2,
+    "age": 120.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48132,7 +48145,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 61.2,
+    "age": 61.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48179,7 +48192,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48222,7 +48235,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48265,7 +48278,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48308,7 +48321,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 7.2,
+    "age": 7.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -48407,7 +48420,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48450,7 +48463,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 88.2,
+    "age": 88.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48675,7 +48688,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1457631600",
@@ -48700,7 +48714,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48744,7 +48758,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 75.2,
+    "age": 75.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48783,7 +48797,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48834,7 +48848,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 77.2,
+    "age": 77.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -48929,7 +48943,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -48976,7 +48990,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 6,
-    "age": 8.2,
+    "age": 8.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -49023,7 +49037,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 99.2,
+    "age": 99.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -49082,7 +49096,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 99.2,
+    "age": 99.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -49141,7 +49155,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -49288,7 +49302,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -49331,7 +49345,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 84.2,
+    "age": 84.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -49542,7 +49556,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -49561,6 +49575,53 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "ef:bostonscientific.com:635280",
+   "title": "Electrophysiology R&D Engineering Intern",
+   "location": "Arden Hills, MN, US",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813639456",
+   "posted": "2026-12-11",
+   "body": "",
+   "season": "unstated",
+   "company": "Boston Scientific",
+   "src": "Boston Scientific",
+   "score": {
+    "total": 25,
+    "base": 19,
+    "fit": 7,
+    "loc": 0,
+    "traj": 14,
+    "pay": -2,
+    "rate": [
+     20.85,
+     35.45
+    ],
+    "rate_src": "company",
+    "fresh": 6,
+    "age": 8.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: r&d",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $28/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-10-15T21:35:29+00:00"
   },
   {
    "id": "wd:carrier:30220757",
@@ -49637,7 +49698,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -49976,7 +50037,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50019,7 +50080,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -50062,7 +50123,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50109,7 +50170,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -50208,7 +50269,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -50261,7 +50322,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01868438",
@@ -50450,7 +50512,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -50497,7 +50559,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50600,7 +50662,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -50643,7 +50705,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50795,7 +50857,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50839,7 +50901,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50883,7 +50945,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 60.2,
+    "age": 60.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50927,7 +50989,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 68.2,
+    "age": 68.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -50946,6 +51008,46 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ls:87dabf22-b43f-4dd2-8e18-6134d7bea23b",
+   "listing_only": true,
+   "company": "Honeywell Aerospace",
+   "title": "Semiconductor Engineer Intern",
+   "location": "United States",
+   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888",
+   "posted": "2026-11-20",
+   "body": "Semiconductor Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 25,
+    "base": 25,
+    "fit": 14,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 29.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-20T08:05:08+00:00"
   },
   {
    "id": "ph:jobs.baesystems.com:131950BR",
@@ -50970,7 +51072,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -51061,7 +51163,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -51100,7 +51202,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 85.2,
+    "age": 85.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -51211,7 +51313,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 24.2,
+    "age": 24.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -51402,7 +51504,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 95.2,
+    "age": 95.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -51583,7 +51685,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.l3harris.com:1420184400",
@@ -51608,7 +51711,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -51703,7 +51806,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -51758,7 +51861,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 28.2,
+    "age": 28.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -51943,7 +52046,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000157846",
@@ -52016,7 +52120,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 31.2,
+    "age": 31.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -52067,7 +52171,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -52278,7 +52382,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -52317,7 +52421,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 37.2,
+    "age": 37.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -52409,7 +52513,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 109.2,
+    "age": 109.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -52453,7 +52557,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 57.2,
+    "age": 57.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -52592,7 +52696,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -52771,7 +52875,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -52910,7 +53014,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -53057,7 +53161,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -53104,7 +53208,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -53155,7 +53259,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -53198,7 +53302,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -53453,7 +53557,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -53500,7 +53604,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -53595,7 +53699,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -53642,7 +53746,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -53889,7 +53993,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -53928,7 +54032,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -53967,7 +54071,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54006,7 +54110,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54045,7 +54149,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 61.2,
+    "age": 61.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54256,7 +54360,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54443,7 +54547,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54618,7 +54722,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 115.2,
+    "age": 115.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -54665,7 +54769,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 149.2,
+    "age": 149.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54718,7 +54822,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120814",
@@ -54743,7 +54848,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54790,7 +54895,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -54833,7 +54938,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 149.2,
+    "age": 149.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54883,12 +54988,12 @@
     "traj": 18,
     "pay": 4,
     "rate": [
-     35.75,
-     57.5
+     33.88,
+     52.25
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 79.2,
+    "age": 79.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -54901,7 +55006,7 @@
       4
      ],
      [
-      "est. pay $47/hr",
+      "est. pay $43/hr",
       4
      ],
      [
@@ -54939,7 +55044,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55108,7 +55213,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:pacificfusion:4505730009",
@@ -55133,7 +55239,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55176,7 +55282,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55319,7 +55425,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55366,7 +55472,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55409,7 +55515,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55648,7 +55754,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55683,7 +55789,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -55734,7 +55840,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55781,7 +55887,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -55820,7 +55926,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -55863,7 +55969,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -55954,7 +56060,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -55993,7 +56099,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56088,7 +56194,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56123,7 +56229,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 122.2,
+    "age": 122.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56232,7 +56338,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:ibqbjb:155576",
@@ -56275,7 +56382,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119894",
@@ -56326,7 +56434,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119947",
@@ -56377,7 +56486,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120875",
@@ -56402,7 +56512,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -56449,7 +56559,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56496,7 +56606,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56635,7 +56745,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -56718,7 +56828,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 39.2,
+    "age": 39.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56773,7 +56883,7 @@
     ],
     "rate_src": "company",
     "fresh": 12,
-    "age": 1.2,
+    "age": 1.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -56816,7 +56926,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56863,7 +56973,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56918,7 +57028,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 138.2,
+    "age": 138.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -56965,7 +57075,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 109.2,
+    "age": 109.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -57120,7 +57230,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -57219,7 +57329,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -57458,7 +57568,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -57497,7 +57607,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -57740,7 +57850,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -57779,7 +57889,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -58006,7 +58116,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 60.2,
+    "age": 60.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -58067,7 +58177,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119701",
@@ -58118,7 +58229,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119820",
@@ -58169,7 +58281,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "ls:220a78f8-7573-4c62-aa11-60c358390930",
@@ -58195,7 +58308,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 44.2,
+    "age": 44.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -58234,7 +58347,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -58281,7 +58394,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -58328,7 +58441,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -58475,7 +58588,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -58576,7 +58689,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167642602",
@@ -58601,7 +58715,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -58648,7 +58762,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 45.2,
+    "age": 45.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -58707,7 +58821,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -58830,7 +58944,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59017,7 +59131,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 46.2,
+    "age": 46.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59056,7 +59170,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59151,7 +59265,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59238,7 +59352,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59277,7 +59391,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59602,7 +59716,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119888",
@@ -59653,7 +59768,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1454570200",
@@ -59678,7 +59794,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -59717,7 +59833,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59800,7 +59916,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 21.2,
+    "age": 21.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -59851,7 +59967,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59894,7 +60010,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -59941,7 +60057,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -59980,7 +60096,7 @@
     ],
     "rate_src": "stated",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60209,7 +60325,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000160920",
@@ -60274,7 +60391,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -60713,7 +60830,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 3.2,
+    "age": 3.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60752,7 +60869,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 4.2,
+    "age": 4.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60791,7 +60908,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60834,7 +60951,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60877,7 +60994,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60920,7 +61037,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -60967,7 +61084,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 24.2,
+    "age": 24.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -61010,7 +61127,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 109.2,
+    "age": 109.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -61113,7 +61230,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 14.2,
+    "age": 14.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -61152,7 +61269,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -61203,7 +61320,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -61254,7 +61371,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -61301,7 +61418,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -61348,7 +61465,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -61383,7 +61500,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -61864,7 +61981,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:120239",
@@ -61915,7 +62033,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:120470",
@@ -61966,7 +62085,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120892",
@@ -61991,7 +62111,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -62034,7 +62154,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -62125,7 +62245,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -62140,6 +62260,53 @@
      [
       "est. pay $31/hr",
       0
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "ef:lamresearch.com:203234",
+   "title": "Quality Engineering Intern 1",
+   "location": "Lancaster, VIC, AU",
+   "url": "https://careers.lamresearch.com/careers/job/1099555572956",
+   "posted": "2026-09-01",
+   "body": "The group you\u2019ll be a part of Quality Department The impact you\u2019ll make Joining our Quality team is an exciting opportunity to contribute, maintaining and improving world-class standards. You will play a key role in supporting quality initiatives, analyzing process performance, and driving continuous improvement across manufacturing and business operations. Your work will help ensure compliance, enhance customer satisfaction, and strengthen our commitment to excellence. What you\u2019ll do Partner with Quality Engineers to perform product audits. Support Quality Engineers to compile and report quality performance. Perform data analysis to identify trends and opportunities to improve the Quality performance. Partner with Quality Engineers to drive quality improvement programs/efforts. Communicating regularly with manager to track project status and identify potential issues. Assist Quality Engineers in Quality investigation. Who we\u2019re looking for Degree course in science/engineering or equivalent. Excellent analytical & problem-solving skills. Strong communication and interpersonal skills, written and verbal. Ability to work in a cleanroom environment, wearing personal protective safety equipment and cleanroom suit. Proficient in Microsoft Office mainly Excel, Words and Power Points. Working knowledge of AI tools. Min 6 months Internship period. Preferred qualifications Power BI, Microsoft Power Apps Our commitment We believe it is important for every person to feel valued, included, and empowered to achieve their full potential. By bringing unique individuals and viewpoints together, we achieve extraordinary results. Lam Research (\"Lam\" or the \"Company\") is an equal opportunity employer. Lam is committed to and reaffirms support of equal opportunity in employment and non-discrimination in employment policies, practices and procedures on the basis of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex (including pregnancy, childbirth and related medical conditions), gender, gender identity, gender expression, age, sexual orientation, or military and veteran status or any other category protected by applicable federal, state, or local laws. It is the Company's intention to comply with all applicable laws and regulations. Company policy prohibits unlawful discrimination against applicants or employees. Lam offers a variety of work location models based on the needs of each role. Our hybrid roles combine the benefits of on-site collaboration with colleagues and the flexibility to work remotely and fall into two categories \u2013 On-site Flex and Virtual Flex. \u2018On-site Flex\u2019 you\u2019ll work 3+ days per week on-site at a Lam or customer/supplier location, with the opportunity to work remotely for the balance of the week. \u2018Virtual Flex\u2019 you\u2019ll work 1-2 days per week on-site at a Lam or customer/supplier location, and remotely the rest of the time.",
+   "season": "unstated",
+   "company": "Lam Research",
+   "src": "Lam Research",
+   "score": {
+    "total": 18,
+    "base": 26,
+    "fit": 4,
+    "loc": 0,
+    "traj": 18,
+    "pay": 4,
+    "rate": [
+     33.88,
+     52.25
+    ],
+    "rate_src": "company",
+    "fresh": -8,
+    "age": 109.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $43/hr",
+      4
+     ],
+     [
+      "title: quality",
+      3
      ],
      [
       "season not stated",
@@ -62172,7 +62339,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -62215,7 +62382,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 53.2,
+    "age": 53.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -62410,7 +62577,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -62449,7 +62616,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -62684,7 +62851,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -62727,7 +62894,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 42.2,
+    "age": 42.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -62870,7 +63037,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -63481,7 +63648,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -63646,7 +63813,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000157745",
@@ -63863,7 +64031,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -63950,7 +64118,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 72.2,
+    "age": 72.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -64005,7 +64173,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 72.2,
+    "age": 72.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -64060,7 +64228,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64161,7 +64329,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:fortive.com:11326",
@@ -64186,7 +64355,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64269,7 +64438,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -64316,7 +64485,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -64359,7 +64528,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 24.2,
+    "age": 24.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64442,7 +64611,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64485,7 +64654,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64528,7 +64697,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64571,7 +64740,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.2,
+    "age": 29.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64614,7 +64783,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64657,7 +64826,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 152.2,
+    "age": 152.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -64906,7 +65075,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000165741529",
@@ -64931,7 +65101,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -64978,7 +65148,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 31.2,
+    "age": 31.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -65029,7 +65199,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -65256,7 +65426,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -65303,7 +65473,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 36.2,
+    "age": 36.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -65548,7 +65718,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:119865",
@@ -65595,7 +65766,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:23188",
@@ -65620,7 +65792,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 12.2,
+    "age": 12.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -65663,7 +65835,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -65786,7 +65958,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 46.2,
+    "age": 46.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -65957,7 +66129,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -66000,7 +66172,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 37.2,
+    "age": 37.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -66035,7 +66207,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -66122,7 +66294,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 92.2,
+    "age": 92.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -66225,7 +66397,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 107.2,
+    "age": 107.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -66360,7 +66532,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -66403,7 +66575,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -66442,7 +66614,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -66565,7 +66737,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -66612,7 +66784,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 38.2,
+    "age": 38.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -66799,7 +66971,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 116.2,
+    "age": 116.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -66898,7 +67070,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -67317,7 +67489,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 80.2,
+    "age": 80.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -67356,7 +67528,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -67395,7 +67567,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -67438,7 +67610,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -67529,7 +67701,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -67572,7 +67744,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 82.2,
+    "age": 82.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -67619,7 +67791,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 57.2,
+    "age": 57.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -67662,7 +67834,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -67723,7 +67895,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454819033",
@@ -67766,7 +67939,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167690021",
@@ -67791,7 +67965,7 @@
     ],
     "rate_src": "company",
     "fresh": 9,
-    "age": 2.2,
+    "age": 2.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -67830,7 +68004,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 5.2,
+    "age": 5.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -68045,7 +68219,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -68224,7 +68398,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 10.2,
+    "age": 10.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -68267,7 +68441,7 @@
     ],
     "rate_src": "stated",
     "fresh": 6,
-    "age": 9.2,
+    "age": 9.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -68402,7 +68576,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 59.2,
+    "age": 59.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -68543,7 +68717,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:ibqbjb:155584",
@@ -68586,7 +68761,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49781",
@@ -68673,7 +68849,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000147075639",
@@ -68698,7 +68875,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -68749,7 +68926,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 120.2,
+    "age": 120.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -68956,7 +69133,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -68999,7 +69176,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 18.2,
+    "age": 18.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -69034,7 +69211,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 17.2,
+    "age": 17.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -69305,7 +69482,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -69348,7 +69525,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 19.2,
+    "age": 19.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -69435,7 +69612,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 66.2,
+    "age": 66.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -69482,7 +69659,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 80.2,
+    "age": 80.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -69581,7 +69758,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -69616,7 +69793,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": 0,
-    "age": 33.2,
+    "age": 33.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -69803,7 +69980,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 22.2,
+    "age": 22.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -69850,7 +70027,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -69897,7 +70074,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -69944,7 +70121,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 26.2,
+    "age": 26.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -70167,7 +70344,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 138.2,
+    "age": 138.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -70218,7 +70395,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 25.2,
+    "age": 25.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -70409,7 +70586,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -70506,7 +70683,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:120766",
@@ -70549,7 +70727,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:122188",
@@ -70592,7 +70771,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:119686",
@@ -70617,7 +70797,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -70716,7 +70896,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -70755,7 +70935,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -70794,7 +70974,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -70833,7 +71013,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71060,7 +71240,7 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 11.2,
+    "age": 11.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71103,7 +71283,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 32.2,
+    "age": 32.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71142,7 +71322,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 32.2,
+    "age": 32.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71181,7 +71361,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 43.2,
+    "age": 43.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71224,7 +71404,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 44.2,
+    "age": 44.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71395,7 +71575,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71430,7 +71610,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 15.2,
+    "age": 15.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71465,7 +71645,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 16.2,
+    "age": 16.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71580,7 +71760,7 @@
     ],
     "rate_src": "stated",
     "fresh": 3,
-    "age": 13.2,
+    "age": 13.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71615,7 +71795,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 59.2,
+    "age": 59.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71738,7 +71918,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -71777,7 +71957,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -71962,7 +72142,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1451434733",
@@ -71997,7 +72178,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000141642669",
@@ -72022,7 +72204,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 136.2,
+    "age": 136.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72341,7 +72523,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 93.2,
+    "age": 93.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72490,7 +72672,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:LLNL:3743990016166026",
@@ -72515,7 +72698,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 65.2,
+    "age": 65.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72558,7 +72741,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 109.2,
+    "age": 109.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72645,7 +72828,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 23.2,
+    "age": 23.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72688,7 +72871,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 64.2,
+    "age": 64.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72739,7 +72922,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 78.2,
+    "age": 78.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72826,7 +73009,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 123.2,
+    "age": 123.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -72869,7 +73052,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 114.2,
+    "age": 114.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -72968,7 +73151,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 74.2,
+    "age": 74.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -73283,7 +73466,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73318,7 +73501,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -4,
-    "age": 47.2,
+    "age": 47.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73457,7 +73640,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 74.2,
+    "age": 74.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73504,7 +73687,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 87.2,
+    "age": 87.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73543,7 +73726,7 @@
     ],
     "rate_src": "company",
     "fresh": 0,
-    "age": 30.2,
+    "age": 30.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73634,7 +73817,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 58.2,
+    "age": 58.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73669,7 +73852,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 123.2,
+    "age": 123.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -73916,7 +74099,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 81.2,
+    "age": 81.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -73959,7 +74142,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 94.2,
+    "age": 94.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -74046,7 +74229,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 102.2,
+    "age": 102.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -74085,7 +74268,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 95.2,
+    "age": 95.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -74132,7 +74315,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 74.2,
+    "age": 74.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -74263,7 +74446,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -74306,7 +74489,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 61.2,
+    "age": 61.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -74473,7 +74656,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 72.2,
+    "age": 72.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -74734,7 +74917,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "or:icfcjb:123564",
@@ -74777,7 +74961,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-20T21:40:55+00:00"
+   "first_seen": "2026-11-20T21:40:55+00:00",
+   "stale": true
   },
   {
    "id": "sr:INFICON2:744000152696493",
@@ -74802,7 +74987,7 @@
     ],
     "rate_src": "stated",
     "fresh": -8,
-    "age": 80.2,
+    "age": 80.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -74973,7 +75158,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 44.2,
+    "age": 44.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -75016,7 +75201,7 @@
     ],
     "rate_src": "stated",
     "fresh": -4,
-    "age": 40.2,
+    "age": 40.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -75099,7 +75284,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 51.2,
+    "age": 51.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -75142,7 +75327,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 65.2,
+    "age": 65.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -75349,7 +75534,7 @@
     ],
     "rate_src": "trajectory",
     "fresh": -8,
-    "age": 68.2,
+    "age": 68.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -75688,7 +75873,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 71.2,
+    "age": 71.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -76143,7 +76328,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 99.2,
+    "age": 99.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -76298,7 +76483,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 100.2,
+    "age": 100.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -76465,7 +76650,7 @@
     ],
     "rate_src": "company",
     "fresh": -4,
-    "age": 50.2,
+    "age": 50.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -76504,7 +76689,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 116.2,
+    "age": 116.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -76723,7 +76908,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 99.2,
+    "age": 99.3,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -76758,7 +76943,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 108.2,
+    "age": 108.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -76945,7 +77130,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 87.2,
+    "age": 87.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -76984,7 +77169,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 99.2,
+    "age": 99.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -77023,7 +77208,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 101.2,
+    "age": 101.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -77062,7 +77247,7 @@
     ],
     "rate_src": "company",
     "fresh": -8,
-    "age": 117.2,
+    "age": 117.3,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -77605,13 +77790,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Coherent",
-   "title": "Intern, Employee Experience",
-   "location": "Santa Clara, CA, United States",
-   "url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016414",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Collaborative Robotics",
    "title": "SWE Intern, Platform",
    "location": "Santa Clara",
@@ -77850,20 +78028,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Endress Hauser",
-   "title": "Internship Controlling",
-   "location": "",
-   "url": "https://careers.endress.com/Belgium/job/Brussel-Bruxelles-Internship-Controlling-1140/756233301/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Endress Hauser",
-   "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
-   "location": "",
-   "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Entegris",
    "title": "Filtration Portfolio Automation Intern",
    "location": "Billerica, MA",
@@ -78047,213 +78211,10 @@
   },
   {
    "company": "Honeywell",
-   "title": "Building Automation Supply Chain Development Program (URDP) - Summer 2027 Intern (US Person Required)",
+   "title": "Offering Management Intern",
    "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155506",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Business Management \u2013 Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155593",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Chemical Engineering - Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155524",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Chemical Engineering - Summer 2027 Intern (US Person Required)",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155526",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Electrical Engineering - Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155540",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Electrical Engineering - Summer 2027 Intern (US Person Required)",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155537",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Field Service Technician- Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156496",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Future Finance Leaders Program - Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/157973",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Future Finance Leaders Program - Summer 2027 Intern (US Person Required)",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155510",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Marketing - Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155591",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Materials Engineering/Materials Science - Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155541",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Materials Engineering/Materials Science - Summer 2027 Intern (US Person Required)",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155543",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Sales- Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164238",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Supply Chain \u2013 Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155585",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Supply Chain \u2013 Summer 2027 Intern (US Person Required)",
-   "location": "United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155586",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell",
-   "title": "User Experience Design Intern (Bachelor's)",
-   "location": "Atlanta, GA, United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159357",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Electrical Engineering - Summer 2027 Intern",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119813",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Electrical Engineering - Summer 2027 Intern (U.S. Person Required)",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119690",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Future Finance Leaders Program - Summer 2027 Intern (U.S. Person Required)",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121132",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "High School Intern (WA) - Engineering (US Persons)",
-   "location": "Redmond, WA, United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121344",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155594",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "ISC University Relations Development Program (URDP) - ISC (Supply Chain) - Summer 2027 Intern Phoenix AZ (U.S. Person Required)",
-   "location": "Phoenix, AZ, United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119972",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "ISC University Relations Development Program (URDP) - Supply Chain - Summer 2027 Intern Minneapolis, MN and Clearwater, FL (U.S. Citizen Required)",
-   "location": "Minneapolis, MN, United States; Clearwater, FL, United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120533",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Marketing Intern - Summer 2027",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119812",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Marketing Intern - Summer 2027 (U.S. Person Required)",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119738",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Program Management and Support Intern - Summer 2027",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119850",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Program Management and Support Intern - Summer 2027 (U.S. Person Required)",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119835",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Puerto Rico - Business and Finance Intern - Summer 2027 (U.S. Citizen Required)",
-   "location": "Puerto Rico",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121405",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Puerto Rico - Electrical Engineering - Summer 2027 Intern (U.S. Citizen Required)",
-   "location": "Puerto Rico",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121427",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Supply Chain Internship - Summer 2027",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119833",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Honeywell Aerospace",
-   "title": "Supply Chain Internship - Summer 2027 (U.S. Person Required)",
-   "location": "United States",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119731",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Howmet Aerospace",
@@ -78471,6 +78432,13 @@
    "location": "Melbourne, FL, US, 32919",
    "url": "https://jobs.l3harris.com/job/Melbourne-Total-Rewards-Intern-%28Melbourne%2C-FL%29-FL-32919/1459266900/",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Lam Research",
+   "title": "Summer 2027 - Electrical Engineering Intern - BS/MS",
+   "location": "Tualatin, OR, US",
+   "url": "https://careers.lamresearch.com/careers/job/1099556276556",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Lawrence Livermore National Laboratory (LLNL)",
@@ -78761,59 +78729,10 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "title": "Researcher Intern - Coreai",
+   "location": "Redmond, WA; Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Monarch Quantum",
@@ -78915,129 +78834,17 @@
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
+   "title": "Product & Market Intelligence Intern",
+   "location": "Renton, WA",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
    "reason": "no mechanical signal"
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship: Field Service Liaison",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Field-Service-Liaison-TX-76205-7864/1453574133/",
+   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+   "location": "Mount Vernon, WA",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "2027 Summer Internship: Industrial Designer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Accounting-Intern-OH-45601-8829/1455705733/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Facilities-Intern-OH-45601-8829/1454819833/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities MRO Information Systems Summer  2027  Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Columbus-Facilities-MRO-Information-Systems-Summer-2027-Intern-MS-39701/1457573433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Maintenance Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Maintenance-Intern-OH-45601-8829/1456499133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Medical Admin Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Medical-Admin-Intern-OH-45601-8829/1454790933/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Operations Management Intern 1",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Operations-Management-Intern-1-OH-45601-8829/1456196433/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Safety Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Safety-Intern-OH-45601-8829/1454838133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 -  Electrical Design Engineer Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 - Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Materials / Logistics / Supply Chain Analytics",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Materials-Logistics-Supply-Chain-Analytics-WA-98055/1447842333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Retail Marketing",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Retail-Marketing-WA-98055/1444544433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Electrical Validation Engineer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Thermal Management Technician",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Technical Support Analyst Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Winter Internship - Sales Development",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Winter-Internship-Sales-Development-WA-98055/1458237433/",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Pacific Fusion",
@@ -79118,9 +78925,9 @@
   },
   {
    "company": "Qualcomm",
-   "title": "AI & Datacenter Business Development Intern (S\u00e3o Paulo)",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446722651301",
+   "title": "Enterprise Business Development Intern (Mexico City)",
+   "location": "M\u00e9xico D.F., CDMX, MX",
+   "url": "https://careers.qualcomm.com/careers/job/446721241959",
    "reason": "non-ME discipline"
   },
   {
