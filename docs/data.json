@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T11:58:15+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50484490298",
- "scanned": 31465,
+ "generated": "2026-12-19T12:18:17+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50486404424",
+ "scanned": 31460,
  "boards": 364,
  "errors": [
   {
@@ -189,6 +189,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 5
+  },
+  {
+   "company": "Cantor Fitzgerald",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 2
   },
   {
    "company": "Carnegie Mellon University",
@@ -521,6 +527,12 @@
    "kept": 4
   },
   {
+   "company": "Masimo",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 0
+  },
+  {
    "company": "Medtronic",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -656,6 +668,12 @@
    "company": "Rolls-Royce",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 0
+  },
+  {
+   "company": "S and C Electric Company",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
    "kept": 0
   },
   {
@@ -864,14 +882,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 188,
-  "non-ME discipline": 674,
+  "no mechanical signal": 189,
+  "non-ME discipline": 679,
   "not a student req": 27989,
-  "no Summer/Fall 2027": 200,
-  "outside the US": 325,
-  "software / data / AI role": 668,
-  "off-target season in title": 182,
-  "master's/PhD only": 386
+  "no Summer/Fall 2027": 198,
+  "outside the US": 324,
+  "software / data / AI role": 671,
+  "off-target season in title": 174,
+  "master's/PhD only": 384
  },
  "jobs": [
   {
@@ -36205,7 +36223,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ab:fab2:476007f4-4f8c-4160-86c2-8be11c5efee4",
@@ -57223,7 +57242,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "lv:CesiumAstro:a3b0f097-9d62-4a67-9800-de5dfe416da2",
@@ -79652,6 +79672,13 @@
    "location": "Dallas, TX, US",
    "url": "https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Shure",
+   "title": "Digital Signal Processing Intern",
+   "location": "Niles, IL",
+   "url": "https://careersus-shure.icims.com/jobs/4957/job?mobile=true&needsRedirect=false",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Shure",
