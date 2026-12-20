@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T02:47:22+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50572141922",
- "scanned": 31385,
+ "generated": "2026-12-20T03:07:20+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50573858126",
+ "scanned": 31416,
  "boards": 364,
  "errors": [
   {
@@ -239,6 +239,12 @@
    "kept": 3
   },
   {
+   "company": "Dell Technologies",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 1
+  },
+  {
    "company": "Dexcom",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -275,12 +281,6 @@
    "kept": 0
   },
   {
-   "company": "Endress Hauser",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 1
-  },
-  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -302,12 +302,6 @@
    "company": "Eos Energy",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
-   "kept": 1
-  },
-  {
-   "company": "Festo",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
    "kept": 1
   },
   {
@@ -593,12 +587,6 @@
    "kept": 28
   },
   {
-   "company": "Paccar",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 23
-  },
-  {
    "company": "Pentair",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -755,12 +743,6 @@
    "kept": 21
   },
   {
-   "company": "Tecan",
-   "board": "successfactors",
-   "error": "failed after 3 tries: <urlopen error timed out>",
-   "kept": 0
-  },
-  {
    "company": "Teledyne FLIR",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -885,16 +867,22 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 4
+  },
+  {
+   "company": "onsemi",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 4
   }
  ],
  "dropped": {
-  "no mechanical signal": 180,
-  "non-ME discipline": 656,
-  "not a student req": 27973,
-  "no Summer/Fall 2027": 199,
-  "outside the US": 326,
-  "software / data / AI role": 662,
-  "off-target season in title": 178,
+  "no mechanical signal": 190,
+  "non-ME discipline": 673,
+  "not a student req": 27972,
+  "no Summer/Fall 2027": 187,
+  "outside the US": 315,
+  "software / data / AI role": 663,
+  "off-target season in title": 180,
   "master's/PhD only": 383
  },
  "jobs": [
@@ -16270,8 +16258,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "gh:rocketlab:7984564003",
@@ -16808,7 +16795,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-23T18:37:08+00:00"
+   "first_seen": "2026-10-23T18:37:08+00:00",
+   "stale": true
   },
   {
    "id": "wd:amat:R2632032",
@@ -17703,8 +17691,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:rockwellautomation:R26-6892",
@@ -18235,8 +18222,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "ef:qualcomm.com:3095747",
@@ -18606,6 +18592,58 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:94a00bb1-5246-47da-b5fe-25b3c65bc477",
+   "listing_only": true,
+   "company": "onsemi",
+   "title": "Reliability Testing and Failure Analysis Intern",
+   "location": "Hopewell Junction, NY",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506613",
+   "posted": "2026-09-15",
+   "body": "Reliability Testing and Failure Analysis Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 47,
+    "base": 55,
+    "fit": 42,
+    "loc": 0,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 96.1,
+    "age_basis": "posted",
+    "tier": "A",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "title: reliability",
+      9
+     ],
+     [
+      "body: failure analysis",
+      7
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-20T03:07:20+00:00"
   },
   {
    "id": "wd:asml:J-00359008",
@@ -19661,8 +19699,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "ab:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96",
@@ -21758,8 +21795,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -25306,10 +25342,10 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:24858",
+   "id": "ef:lockheedmartin.com:24857",
    "title": "Manufacturing Engineering Intern",
    "location": "Littleton, CO, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477797288",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477797310",
    "posted": "2026-12-08",
    "body": "Standard Job Description Performs in a collaborative environment to develop and implement manufacturing processes, procedures and production layouts for assemblies, equipment installation, processing, fabrication, and material handling. Drives adoption of new technologies and processes (automation, robotics, computer aided manufacturing software, etc.) to achieve greater efficiency, cost reduction and quality improvement. Creates and analyzes 3D based model data environment to optimize manufacturing process and digital work instructions. Leverages understanding of materials and automatic processes to define operations procedures and build sequences to drive operational excellence. Evaluates performance (including IoT devices, etc.) of equipment and tools to verify their efficiency and investigates and initiates corrective action of problems and deficiencies to ensure operational excellence. Leverages factory data to develop statistical process control approaches and integrates reporting and data analytics solutions for continuous improvement. Provides input to product design regarding design concepts and specification requirements to best utilize equipment and manufacturing techniques. Basic Qualifications Pursuing a BS degree in mechanical, electrical, aerospace engineering or a related discipline. \u2022 Proficient in MS Office tools (Word, Excel, PowerPoint etc.) \u2022 Knowledge of Manufacturing ERP systems \u2022 Ability to interpret complex engineering drawings \u2022 Manufacturing engineering floor experience. \u2022 Knowledgeable of general manufacturing / integration processes \u2022 Must be a United States citizen Desired Skills Process improvement experience \u2022 Make/Buy experience \u2022 SAP Experience \u2022 Cost / Schedule / Budget Responsibility \u2022 Internal candidates - experience with LM ME processes, practices and procedures, VE-CAMS, SAP, multi-tiered product structure \u2022 Experience in Geometric Dimensioning and Tolerancing (GD&T) \u2022 Knowledgeable of EGSE hardware and Cable Harness design and manufacture Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
    "season": "unstated",
@@ -25469,8 +25505,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00",
-   "stale": true
+   "first_seen": "2026-12-18T19:44:47+00:00"
   },
   {
    "id": "ef:qualcomm.com:3100898",
@@ -26677,8 +26712,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1454888033",
@@ -26737,8 +26771,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:philips:596341",
@@ -29132,6 +29165,69 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ef:lockheedmartin.com:21703",
+   "title": "College Student - Technical - N3",
+   "location": "Eagan, MN, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620",
+   "posted": "2026-12-17",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. We place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Our people are some of the greatest minds in the industry and they make Lockheed Martin a great place to work. We provide diverse career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life in and outside of work. Are you an emerging engineering generalist? As a Research Engineer Intern at Spectrum Systems Laboratory (SSL) in Eagan, MN, your day-to-day responsibilities vary based on the needs of our programs. We pride ourselves in the flexibility we give to our engineers to pursue research that is of interest to them and give opportunities for engineers to grow and learn about what others in the lab are doing. Interested candidates must have ability to obtain a security clearance. Based on our current needs, your skills and the skills you wish to acquire, you could be tasked with any of the following: \u2022 The design, code and test of software for digital and RF/analog advanced state-of-the-art receivers, transmitters, and antennas \u2022 Architecting and implementing data engineering pipelines in support of automated analysis of machine learning, sensor processing, and target tracking research prototypes over large data sets. \u2022 Utilize fundamentals to analyze, debug, and integrate RF processing and target tracking software. \u2022 Lead and/or support research projects to innovate and provide new/novel solutions for novel problems. \u2022 Participate in large-scale field tests where our systems are tested on the ground, at sea, and in the air on commercial or military assets. Basic Qualifications \u2022 Pursuing a degree in aerospace engineering, electrical engineering, computer science, physics, or equivalent \u2022 Experience in one or more of the following areas: - Software development or scientific computing (Python and/or C/C++ preferred) - Data analysis and visualization (MATLAB, Python, Excel, or similar tools) - CAD, rapid prototyping, microcontrollers, or experimental hardware - Digital signal processing, FPGA development, or digital design \u2022 Good team working, communication, and collaboration skills Desired Skills Desired skills could include the following: Software/Algorithms \u2022 Python or MATLAB for data analysis, automation, modeling, or visualization \u2022 Familiarity with machine learning algorithms, sensor processing, or data pipelines \u2022 Interest in modern wireless communication techniques and protocols Embedded/Hardware \u2022 CAD design and prototyping experience (e.g., SolidWorks, 3D printing, or related tools) \u2022 Experience with experimental hardware, laboratory measurements, or test equipment \u2022 Familiarity with microcontrollers, embedded C/C++, software-defined radios, RF test equipment, or RF circuit design \u2022 Background in physics, materials characterization, aerospace systems, or related hands-on research Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 38,
+    "base": 29,
+    "fit": 20,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 3.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: rapid prototyping",
+      5
+     ],
+     [
+      "body: 3d printing",
+      4
+     ],
+     [
+      "body: prototype",
+      4
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:micron:JR108053",
@@ -35074,8 +35170,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00",
-   "stale": true
+   "first_seen": "2026-12-18T19:44:47+00:00"
   },
   {
    "id": "wd:globalhr:01873971",
@@ -35958,8 +36053,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00",
-   "stale": true
+   "first_seen": "2026-12-18T19:44:47+00:00"
   },
   {
    "id": "ab:fab2:476007f4-4f8c-4160-86c2-8be11c5efee4",
@@ -39499,6 +39593,50 @@
    "first_seen": "2026-10-19T21:39:01+00:00"
   },
   {
+   "id": "ls:c8a241fd-2c15-4ae3-8589-8a9b698b11c3",
+   "listing_only": true,
+   "company": "onsemi",
+   "title": "Test Engineer Intern - Intelligent Sensor Group - Test Engineering",
+   "location": "Nampa, ID",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506604",
+   "posted": "2026-09-25",
+   "body": "Test Engineer Intern - Intelligent Sensor Group - Test Engineering. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 31,
+    "base": 39,
+    "fit": 26,
+    "loc": 0,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 86.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-20T03:07:20+00:00"
+  },
+  {
    "id": "ls:29722dbc-fe6d-4c27-841d-c178c7c79f80",
    "listing_only": true,
    "company": "Draper",
@@ -42474,8 +42612,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
@@ -47567,6 +47704,50 @@
    "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
+   "id": "ls:756c644e-8ae2-4cba-adb6-f26f5d0532ef",
+   "listing_only": true,
+   "company": "onsemi",
+   "title": "Validation Engineer Intern",
+   "location": "Nampa, ID",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506611",
+   "posted": "2026-09-25",
+   "body": "Validation Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 27,
+    "base": 35,
+    "fit": 22,
+    "loc": 0,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 86.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: validation",
+      8
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-20T03:07:20+00:00"
+  },
+  {
    "id": "ls:06611e55-cdb2-4043-bffc-52543ae4a7e8",
    "listing_only": true,
    "company": "Badger Meter",
@@ -48373,8 +48554,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:pg:R000159711",
@@ -51456,8 +51636,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:pg:R000157846",
@@ -54649,8 +54828,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1455314733",
@@ -54701,8 +54879,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "gh:pacificfusion:4505730009",
@@ -56139,49 +56316,6 @@
    },
    "first_seen": "2026-12-05T22:18:46+00:00",
    "stale": true
-  },
-  {
-   "id": "ef:lockheedmartin.com:29725",
-   "title": "College Student - Technical - N3",
-   "location": "Grand Prairie, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478362117",
-   "posted": "2026-12-08",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin Missiles and Fire Control is seeking a Summer 2027 Intern - Quality Engineering. In this role, you will Contribute to the preparation and execution of quality hardware production including documentation, test reports, inspection records, and process flow. Assist in root\u2011cause analysis and corrective\u2011action development for non\u2011conformances identified during testing or production. Support the execution of product audits and inspections to verify compliance with internal standards and customer specifications. Collaborate with cross-functional teams to drive production improvements and deliver results The successful candidate will have experience and/or knowledge of Data\u2011analysis tools Six Sigma or Lean manufacturing principles, with the ability to apply them to improve product quality and reliability. Problem solving skills to identify solutions to complex problems Must be a US Citizen. This position will require ability to obtain a government security clearance. Basic Qualifications Pursuing a Bachelor's Industrial Engineering, Mechanical Engineering, Electrical Engineering, Computer Engineering, Software Engineering or a related discipline from an accredited college. Basic understanding of technical concepts. Must be a US Citizen. This position is located at a facility that requires special access. Desired Skills Ability to work in a collaborative and team-based environment Ability to take action and produce solutions for various problems. Basic understanding of manufacturing processes (assembly, machining, inspection) Knowledge of quality tools (PFMEA, Control Plans, SPC, 5 Why, Fishbone) Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "ok",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 21,
-    "base": 18,
-    "fit": 9,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     28.15
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 12.1,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: fmea",
-      5
-     ],
-     [
-      "body: machining",
-      4
-     ],
-     [
-      "pay $24/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "wd:ngc:R10261601",
@@ -57855,8 +57989,8 @@
     "traj": 13,
     "pay": -2,
     "rate": [
-     21.15,
-     31.32
+     21.41,
+     31.67
     ],
     "rate_src": "company",
     "fresh": 6,
@@ -57869,7 +58003,7 @@
       6
      ],
      [
-      "est. pay $26/hr",
+      "est. pay $27/hr",
       -2
      ],
      [
@@ -58108,8 +58242,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "sr:BoschGroup:744000167642602",
@@ -58563,7 +58696,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:avav:8586",
@@ -59737,8 +59871,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "wd:pg:R000160920",
@@ -60848,7 +60981,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2507493",
@@ -60883,7 +61017,48 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
+  },
+  {
+   "id": "ls:0f21ae80-cd28-4919-8159-2be5676b0c40",
+   "listing_only": true,
+   "company": "onsemi",
+   "title": "Device Characterization Engineer Intern",
+   "location": "Hopewell Junction, NY",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506970",
+   "posted": "2026-10-15",
+   "body": "Device Characterization Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 19,
+    "base": 27,
+    "fit": 14,
+    "loc": 0,
+    "traj": 12,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 66.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-20T03:07:20+00:00"
   },
   {
    "id": "sf:careers.belden.com:1409031600",
@@ -63253,8 +63428,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
    "id": "wd:pg:R000157745",
@@ -63807,8 +63981,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00",
-   "stale": true
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "ef:fortive.com:11326",
@@ -64553,8 +64726,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000167077338",
@@ -65328,49 +65500,6 @@
    "first_seen": "2026-11-20T21:40:55+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:23188",
-   "title": "Architecture or Engineering Intern",
-   "location": "King of Prussia, PA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477640857",
-   "posted": "2026-12-07",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Currently pursuing Bachelor Degree in architecture or engineering (electrical, mechanical or civil). Minimum of 2 years of completed coursework in the major. Basic knowledge in AutoCAD. Demonstrated ability in Microsoft Office, Word, Excel and Powerpoint. Must be a US Citizen; This position is located at a facility that requires special access to designated areas. Desired Skills Demonstrated leadership ability. Interest in creative problem solving. Interest in design and construction. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 15,
-    "base": 12,
-    "fit": 1,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 3,
-    "age": 13.1,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:29769",
    "title": "Project Engineering Intern",
    "location": "King of Prussia, PA, US",
@@ -65394,6 +65523,49 @@
     "rate_src": "stated",
     "fresh": 3,
     "age": 10.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:23188",
+   "title": "Architecture or Engineering Intern",
+   "location": "King of Prussia, PA, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477640857",
+   "posted": "2026-12-07",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Basic Qualifications Currently pursuing Bachelor Degree in architecture or engineering (electrical, mechanical or civil). Minimum of 2 years of completed coursework in the major. Basic knowledge in AutoCAD. Demonstrated ability in Microsoft Office, Word, Excel and Powerpoint. Must be a US Citizen; This position is located at a facility that requires special access to designated areas. Desired Skills Demonstrated leadership ability. Interest in creative problem solving. Interest in design and construction. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 15,
+    "base": 12,
+    "fit": 1,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 13.1,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -67453,8 +67625,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1454819033",
@@ -67497,8 +67668,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000167690021",
@@ -68326,8 +68496,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000147075639",
@@ -71649,8 +71818,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sf:jobs.paccar.com:1451434733",
@@ -71685,8 +71853,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T00:03:23+00:00"
   },
   {
    "id": "sr:BoschGroup:744000141642669",
@@ -72718,7 +72885,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:ebi:REQ107706",
@@ -77625,6 +77793,20 @@
    "reason": "non-ME discipline"
   },
   {
+   "company": "Endress Hauser",
+   "title": "Internship Controlling",
+   "location": "",
+   "url": "https://careers.endress.com/Belgium/job/Brussel-Bruxelles-Internship-Controlling-1140/756233301/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Endress Hauser",
+   "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
+   "location": "",
+   "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Entegris",
    "title": "Filtration Portfolio Automation Intern",
    "location": "Billerica, MA",
@@ -78368,13 +78550,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Aviation Management Intern",
-   "location": "Lexington, KY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "College Student - Non-Technical - N3",
    "location": "Sunnyvale, CA, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
@@ -78683,17 +78858,129 @@
   },
   {
    "company": "Paccar",
-   "title": "Product & Market Intelligence Intern",
-   "location": "Renton, WA",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
+   "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
    "reason": "no mechanical signal"
   },
   {
    "company": "Paccar",
-   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
-   "location": "Mount Vernon, WA",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
+   "title": "2027 Summer Internship: Field Service Liaison",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Field-Service-Liaison-TX-76205-7864/1453574133/",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "2027 Summer Internship: Industrial Designer",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Accounting Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Accounting-Intern-OH-45601-8829/1455705733/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Facilities Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Facilities-Intern-OH-45601-8829/1454819833/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Facilities MRO Information Systems Summer  2027  Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Columbus-Facilities-MRO-Information-Systems-Summer-2027-Intern-MS-39701/1457573433/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Maintenance Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Maintenance-Intern-OH-45601-8829/1456499133/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Medical Admin Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Medical-Admin-Intern-OH-45601-8829/1454790933/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Operations Management Intern 1",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Operations-Management-Intern-1-OH-45601-8829/1456196433/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Safety Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Safety-Intern-OH-45601-8829/1454838133/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 -  Electrical Design Engineer Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Accounting Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship - Materials / Logistics / Supply Chain Analytics",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Materials-Logistics-Supply-Chain-Analytics-WA-98055/1447842333/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship - Retail Marketing",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Retail-Marketing-WA-98055/1444544433/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Electrical Validation Engineer",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Thermal Management Technician",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Paccar",
+   "title": "Technical Support Analyst Intern",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Paccar",
+   "title": "Winter Internship - Sales Development",
+   "location": "",
+   "url": "https://jobs.paccar.com/job/Renton-Winter-Internship-Sales-Development-WA-98055/1458237433/",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Pacific Fusion",
@@ -78806,13 +79093,6 @@
    "location": "Riyadh, Riyadh Province, SA",
    "url": "https://careers.qualcomm.com/careers/job/446722113331",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Product Security - 6 months, Germany",
-   "location": "Berlin, BE, DE; Amsterdam, NH, NL",
-   "url": "https://careers.qualcomm.com/careers/job/446722784045",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Qualcomm",
@@ -80069,10 +80349,24 @@
   },
   {
    "company": "onsemi",
-   "title": "Summer 2027 - Module Technician Intern",
-   "location": "Hopewell Junction, NY, United States",
-   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506815",
-   "reason": "non-ME discipline"
+   "title": "Device Characterization Intern",
+   "location": "San Jose, CA",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506292",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "onsemi",
+   "title": "Mask Design Automation Intern",
+   "location": "Allen, TX",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "onsemi",
+   "title": "Technology Development Low- and Medium-Voltage Intern",
+   "location": "Hopewell Junction, NY",
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506492",
+   "reason": "no mechanical signal"
   }
  ]
 }
