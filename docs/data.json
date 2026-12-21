@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T05:02:22+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50732188727",
- "scanned": 31502,
+ "generated": "2026-12-21T05:22:38+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50734679520",
+ "scanned": 31439,
  "boards": 367,
  "errors": [
   {
@@ -281,6 +281,12 @@
    "kept": 0
   },
   {
+   "company": "Endress Hauser",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 1
+  },
+  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -302,6 +308,12 @@
    "company": "Eos Energy",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 1
+  },
+  {
+   "company": "Festo",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
    "kept": 1
   },
   {
@@ -587,6 +599,12 @@
    "kept": 28
   },
   {
+   "company": "Paccar",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 23
+  },
+  {
    "company": "Parsons",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -749,6 +767,12 @@
    "kept": 21
   },
   {
+   "company": "Tecan",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
+  },
+  {
    "company": "Teledyne FLIR",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -876,14 +900,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 190,
-  "non-ME discipline": 694,
-  "not a student req": 27972,
+  "no mechanical signal": 182,
+  "non-ME discipline": 674,
+  "not a student req": 27974,
   "no Summer/Fall 2027": 200,
   "outside the US": 332,
-  "software / data / AI role": 675,
-  "off-target season in title": 182,
-  "master's/PhD only": 393
+  "software / data / AI role": 666,
+  "off-target season in title": 178,
+  "master's/PhD only": 394
  },
  "jobs": [
   {
@@ -16140,7 +16164,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7984564003",
@@ -17513,7 +17538,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:10491",
@@ -18103,7 +18129,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095747",
@@ -19501,7 +19528,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "ab:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96",
@@ -21444,7 +21472,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -23152,53 +23181,6 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
-   "id": "sf:jobs.teradyne.com:1459634800",
-   "title": "Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
-   "location": "",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1459634800/",
-   "posted": "",
-   "body": "",
-   "season": "ok",
-   "company": "Teradyne",
-   "src": "Teradyne",
-   "score": {
-    "total": 43,
-    "base": 34,
-    "fit": 19,
-    "loc": 0,
-    "traj": 14,
-    "pay": 1,
-    "rate": [
-     25.5,
-     47.0
-    ],
-    "rate_src": "company",
-    "fresh": 9,
-    "age": 3.4,
-    "age_basis": "found",
-    "tier": "B",
-    "why": [
-     [
-      "title: hardware",
-      8
-     ],
-     [
-      "title: verification",
-      7
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "est. pay $36/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T18:30:58+00:00"
   },
   {
    "id": "or:egup:20279288",
@@ -25633,7 +25615,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3090676",
@@ -26836,7 +26819,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454888033",
@@ -26895,7 +26879,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:596341",
@@ -35173,7 +35158,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01873971",
@@ -36009,7 +35995,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "ab:fab2:476007f4-4f8c-4160-86c2-8be11c5efee4",
@@ -39313,6 +39300,49 @@
    },
    "first_seen": "2026-10-14T01:17:06+00:00",
    "stale": true
+  },
+  {
+   "id": "ef:microsoft.com:200069959",
+   "title": "AV Producer INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
+   "posted": "2026-12-08",
+   "body": "Overview Microsoft Research India is looking for a creative and self-driven AV Producer Intern to support the lab's storytelling, media production, event communications and event support efforts. This role is ideal for someone passionate about video creation, content production, photography, and digital storytelling. You will work with researchers, event organizers, leadership, and communications teams to create engaging visual content that showcases research, people, events, and lab culture. You will gain hands-on experience across the media production lifecycle, from planning and recording to editing, publishing, and archiving. Responsibilities Support the planning, recording, and production of videos for research projects, talks, interviews, events, and internal communications. Assist with video editing, audio cleanup, color correction, captioning, and packaging content for approved publishing channels. Capture photographs, video footage, and b-roll during lab events, workshops, research showcases, and leadership engagements. Create short-form edits, highlight reels, thumbnails, and supporting promotional assets. Organize, archive, and maintain video, photo, project, and release-related assets using established content-management processes. Help maintain recording equipment, studio facilities, and AV inventory, including basic readiness checks and setup or teardown support. Coordinate with researchers, program managers, event leads, vendors, and communications teams to collect inputs and meet agreed production timelines. Assist in developing storyboards, scripts, interview questions, shot lists, and production plans. Support live and hybrid event production activities, including recording, dry runs, and post-event media preparation. Contribute to improving templates, documentation, production workflows, accessibility practices, and reusable content standards. Qualifications Currently pursuing a Bachelor's or Master's degree in Media, Multimedia, Mass Communication, Journalism, Design, Visual Communication, Film Production, or a related discipline. Strong interest in videography, photography, video editing, and digital storytelling. Familiarity with the video-editing platform such as Adobe Premiere Pro or Final Cut Pro. Good written and verbal communication skills. Ability to manage multiple tasks, follow production processes, and work effectively with diverse stakeholders. Strong organizational skills, attention to detail, and willingness to learn. Preferred Qualifications Experience creating videos, podcasts, reels, social content, interviews, or event coverage projects. Working knowledge of Adobe Creative Cloud applications such as Premiere Pro, After Effects, Photoshop, Illustrator, or Audition. Basic understanding of camera operation, lighting, framing, composition, and audio-recording techniques. Familiarity with Microsoft 365 applications, including Teams, SharePoint, PowerPoint, and OneDrive. Experience operating cameras, microphones, lighting equipment, or streaming and recording platforms. A portfolio, demo reel, channel, or work samples demonstrating relevant creative and technical skills. This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "season": "unstated",
+   "company": "Microsoft",
+   "src": "Microsoft",
+   "score": {
+    "total": 31,
+    "base": 28,
+    "fit": 1,
+    "loc": 0,
+    "traj": 19,
+    "pay": 8,
+    "rate": [
+     39.36,
+     84.45
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 13.2,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "est. pay $62/hr",
+      8
+     ],
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "wd:ngc:R10262501",
@@ -42862,7 +42892,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
@@ -44723,6 +44754,49 @@
     ]
    },
    "first_seen": "2026-11-24T15:29:48+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:27826",
+   "title": "Engineering Intern",
+   "location": "Mt Laurel Township, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+   "posted": "2026-12-18",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin Rotary and Mission Systems (RMS) Business Area in Mount Laurel, New Jersey is seeking a Summer 2027 Engineering Intern. You will perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Must be a US Citizen.; This position will require a government security clearance.; This position is located at a facility that requires special access. Basic Qualifications Pursing Bachelor of Science degree in Computer Science, Computer Engineering, or Software Engineering. Applicable skills include using C/C++, Java, and/or Python. Must be a US Citizen.; This position will require a government security clearance.; This position is located at a facility that requires special access. Desired Skills \u2022 Experience with Network Topology Configuration, Modeling Tools, Static Code Analysis tools \u2022 Experience in Model Based Engineering and related tools \u2022 Experience with the Atlassian tool suite (Jira, Bitbucket, Crucible, Confluence) or Gitlab \u2022 Strong analytical and trouble shooting skills required. \u2022 Familiarity with LINUX or UNIX. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "ok",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 28,
+    "base": 19,
+    "fit": 8,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 3.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T05:25:20+00:00"
   },
   {
    "id": "wd:magna:R00252065",
@@ -48622,7 +48696,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000159711",
@@ -55078,7 +55153,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1455314733",
@@ -55129,7 +55205,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "lv:pivotal:b834685e-f5b7-4d70-a25a-b7c7510f530b",
@@ -56644,7 +56721,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:8bd9c9a5-04f4-4321-b837-9888a70d363d",
@@ -58312,6 +58390,49 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
+   "id": "ef:lockheedmartin.com:29912",
+   "title": "Contracts Mgmt Asc - Intern",
+   "location": "Fort Worth, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
+   "posted": "2026-12-15",
+   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 20,
+    "base": 14,
+    "fit": 3,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     20.14,
+     30.97
+    ],
+    "rate_src": "company",
+    "fresh": 6,
+    "age": 6.2,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "est. pay $26/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
    "id": "wd:magna:R00270039",
    "title": "Maintenance Student",
    "location": "Vaughan, Ontario, CA, Canada",
@@ -58539,7 +58660,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167642602",
@@ -59822,49 +59944,6 @@
    "first_seen": "2026-11-20T21:40:55+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:27826",
-   "title": "Engineering Intern",
-   "location": "Mt Laurel Township, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
-   "posted": "2026-12-18",
-   "body": "",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 19,
-    "base": 10,
-    "fit": 1,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     29.56
-    ],
-    "rate_src": "company",
-    "fresh": 9,
-    "age": 3.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $25/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-18T05:25:20+00:00"
-  },
-  {
    "id": "ef:lockheedmartin.com:26493",
    "title": "Systems Engineer (System Safety) - Intern",
    "location": "King of Prussia, PA, US",
@@ -60155,7 +60234,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000160920",
@@ -61994,49 +62074,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:29912",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted": "2026-12-15",
-   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 18,
-    "base": 12,
-    "fit": 3,
-    "loc": 0,
-    "traj": 13,
-    "pay": -4,
-    "rate": [
-     20.14,
-     29.56
-    ],
-    "rate_src": "company",
-    "fresh": 6,
-    "age": 6.2,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: dfa",
-      6
-     ],
-     [
-      "season not stated",
-      -3
-     ],
-     [
-      "est. pay $25/hr",
-      -4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
    "id": "or:fa-euwp-saasfaprod1:393853",
    "title": "Undergraduate Engineering Intern - Quality",
    "location": "Rochester, MN, United States",
@@ -63662,7 +63699,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000157745",
@@ -64215,7 +64253,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:fortive.com:11036",
@@ -65038,7 +65077,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167353220",
@@ -67980,7 +68020,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454819033",
@@ -68023,7 +68064,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167690021",
@@ -68898,7 +68940,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000147075639",
@@ -72142,7 +72185,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1451434733",
@@ -72177,7 +72221,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000141642669",
@@ -78300,20 +78345,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Endress Hauser",
-   "title": "Internship Controlling",
-   "location": "",
-   "url": "https://careers.endress.com/Belgium/job/Brussel-Bruxelles-Internship-Controlling-1140/756233301/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Endress Hauser",
-   "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
-   "location": "",
-   "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Entegris",
    "title": "Filtration Portfolio Automation Intern",
    "location": "Billerica, MA",
@@ -79287,6 +79318,13 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Microsoft",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Cairo, Cairo Governorate, EG",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
+   "reason": "non-ME discipline"
+  },
+  {
    "company": "Muon Space",
    "title": "Electrical Engineering Intern (Summer 2027)",
    "location": "San Jose, CA",
@@ -79379,129 +79417,17 @@
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
+   "title": "Product & Market Intelligence Intern",
+   "location": "Renton, WA",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
    "reason": "no mechanical signal"
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship: Field Service Liaison",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Field-Service-Liaison-TX-76205-7864/1453574133/",
+   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+   "location": "Mount Vernon, WA",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "2027 Summer Internship: Industrial Designer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Accounting-Intern-OH-45601-8829/1455705733/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Facilities-Intern-OH-45601-8829/1454819833/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities MRO Information Systems Summer  2027  Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Columbus-Facilities-MRO-Information-Systems-Summer-2027-Intern-MS-39701/1457573433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Maintenance Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Maintenance-Intern-OH-45601-8829/1456499133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Medical Admin Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Medical-Admin-Intern-OH-45601-8829/1454790933/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Operations Management Intern 1",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Operations-Management-Intern-1-OH-45601-8829/1456196433/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Safety Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Safety-Intern-OH-45601-8829/1454838133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 -  Electrical Design Engineer Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 - Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Materials / Logistics / Supply Chain Analytics",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Materials-Logistics-Supply-Chain-Analytics-WA-98055/1447842333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Retail Marketing",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Retail-Marketing-WA-98055/1444544433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Electrical Validation Engineer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Thermal Management Technician",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Technical Support Analyst Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Winter Internship - Sales Development",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Winter-Internship-Sales-Development-WA-98055/1458237433/",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Pacific Fusion",
