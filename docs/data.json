@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T18:08:40+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50865700199",
- "scanned": 31479,
+ "generated": "2026-12-21T18:29:00+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/50869494198",
+ "scanned": 31246,
  "boards": 367,
  "errors": [
   {
@@ -173,6 +173,12 @@
    "kept": 3
   },
   {
+   "company": "Boston Metal",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
+  },
+  {
    "company": "Bracco",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -249,6 +255,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 0
+  },
+  {
+   "company": "Digital Control",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 1
   },
   {
    "company": "Donaldson",
@@ -425,6 +437,12 @@
    "kept": 0
   },
   {
+   "company": "Infleqtion",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Instron",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -537,6 +555,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 25
+  },
+  {
+   "company": "Monarch Quantum",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
   },
   {
    "company": "Moog",
@@ -803,6 +827,12 @@
    "kept": 5
   },
   {
+   "company": "Umbra",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Vermeer",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -876,14 +906,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 189,
-  "non-ME discipline": 687,
-  "not a student req": 27984,
+  "no mechanical signal": 190,
+  "non-ME discipline": 685,
+  "not a student req": 27771,
   "no Summer/Fall 2027": 197,
-  "outside the US": 327,
-  "software / data / AI role": 654,
+  "outside the US": 325,
+  "software / data / AI role": 649,
   "off-target season in title": 181,
-  "master's/PhD only": 393
+  "master's/PhD only": 386
  },
  "jobs": [
   {
@@ -2785,7 +2815,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T12:35:04+00:00"
+   "first_seen": "2026-12-18T12:35:04+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00355587",
@@ -10884,7 +10915,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T12:35:04+00:00"
+   "first_seen": "2026-12-18T12:35:04+00:00",
+   "stale": true
   },
   {
    "id": "ls:cef5d03d-6ca0-4d34-8fe9-e017f393a0c0",
@@ -16508,7 +16540,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T00:31:43+00:00"
+   "first_seen": "2026-12-18T00:31:43+00:00",
+   "stale": true
   },
   {
    "id": "wk:umbra-1:262E83B331",
@@ -16567,7 +16600,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T00:31:43+00:00"
+   "first_seen": "2026-12-18T00:31:43+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20284957",
@@ -51176,7 +51210,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-26T19:00:08+00:00"
+   "first_seen": "2026-11-26T19:00:08+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15875",
@@ -78417,13 +78452,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Digital Control",
-   "title": "Accounting Intern",
-   "location": "Kent, Washington, United States",
-   "url": "https://apply.workable.com/j/0E21848D61",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "DoorDash",
    "title": "Electrical Engineer, Intern - Labs (Summer 2027)",
    "location": "Oakland, CA",
@@ -79020,9 +79048,9 @@
   },
   {
    "company": "Infleqtion",
-   "title": "Summer 2027 QGG Intern",
-   "location": "Louisville, Colorado, United States",
-   "url": "https://apply.workable.com/j/7AB448C2A1",
+   "title": "QGG Intern",
+   "location": "Louisville, KY",
+   "url": "https://apply.workable.com/infleqtion/j/7AB448C2A1/apply",
    "reason": "no mechanical signal"
   },
   {
@@ -79479,6 +79507,13 @@
    "location": "Cairo, Cairo Governorate, EG",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Monarch Quantum",
+   "title": "Technology Track Intern",
+   "location": "Boston, MA; San Diego, CA",
+   "url": "https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Muon Space",
