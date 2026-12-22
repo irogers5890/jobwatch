@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T16:32:36+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51110668720",
- "scanned": 31579,
- "boards": 367,
+ "generated": "2026-12-22T16:52:57+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51115164841",
+ "scanned": 31418,
+ "boards": 370,
  "errors": [
   {
    "company": "3M",
@@ -281,6 +281,12 @@
    "kept": 0
   },
   {
+   "company": "Endress Hauser",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 1
+  },
+  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -303,6 +309,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 1
+  },
+  {
+   "company": "Festo",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 2
   },
   {
    "company": "Firefly Aerospace",
@@ -587,6 +599,12 @@
    "kept": 28
   },
   {
+   "company": "Paccar",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 23
+  },
+  {
    "company": "Parsons",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -620,6 +638,12 @@
    "company": "Procter and Gamble",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 10
+  },
+  {
+   "company": "Qualcomm",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
    "kept": 10
   },
   {
@@ -668,6 +692,12 @@
    "company": "Rolls-Royce",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 0
+  },
+  {
+   "company": "Rolls-Royce Motorcars",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
    "kept": 0
   },
   {
@@ -747,6 +777,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 21
+  },
+  {
+   "company": "Tecan",
+   "board": "successfactors",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
   },
   {
    "company": "Teledyne FLIR",
@@ -876,14 +912,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 200,
-  "non-ME discipline": 686,
-  "not a student req": 28084,
-  "no Summer/Fall 2027": 196,
-  "outside the US": 325,
-  "software / data / AI role": 654,
-  "off-target season in title": 175,
-  "master's/PhD only": 395
+  "no mechanical signal": 188,
+  "non-ME discipline": 655,
+  "not a student req": 28078,
+  "no Summer/Fall 2027": 186,
+  "outside the US": 315,
+  "software / data / AI role": 633,
+  "off-target season in title": 152,
+  "master's/PhD only": 381
  },
  "jobs": [
   {
@@ -4183,7 +4219,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167857200",
@@ -16002,7 +16039,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7984564003",
@@ -17859,7 +17897,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095747",
@@ -17922,7 +17961,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:10680",
@@ -19150,7 +19190,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "ab:reliable-robotics:1d020651-71bb-4e47-baa6-2286dc780d96",
@@ -20351,7 +20392,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095750",
@@ -20414,7 +20456,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:11206",
@@ -20805,6 +20848,54 @@
     ]
    },
    "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
+   "id": "ls:c181d2e2-8aa3-4208-8883-231ff8612f2a",
+   "listing_only": true,
+   "company": "Rolls-Royce Motorcars",
+   "title": "Quality Systems Apex Co-op",
+   "location": "Spartanburg, SC",
+   "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors",
+   "posted": "2026-12-22",
+   "body": "Quality Systems Apex Co-op. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 45,
+    "base": 33,
+    "fit": 22,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-22T16:52:57+00:00"
   },
   {
    "id": "gh:andurilindustries:5257690007",
@@ -21317,7 +21408,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3095751",
@@ -21380,7 +21472,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:9e314bda-fce1-444b-9874-bacd332880f9",
@@ -25475,7 +25568,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3100898",
@@ -25534,7 +25628,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:qualcomm.com:3090676",
@@ -25589,7 +25684,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01887900",
@@ -26467,50 +26563,6 @@
    "stale": true
   },
   {
-   "id": "ls:6326010c-fd77-4182-8c6f-e338efe7f927",
-   "listing_only": true,
-   "company": "Seagate Technology",
-   "title": "Engineering Intern - Technical Storage Product Analysis",
-   "location": "Shakopee, MN; Longmont, CO",
-   "url": "https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors",
-   "posted": "2026-12-22",
-   "body": "Engineering Intern - Technical Storage Product Analysis. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (unscanned companies)",
-   "score": {
-    "total": 40,
-    "base": 28,
-    "fit": 18,
-    "loc": 0,
-    "traj": 10,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 12,
-    "age": 0.7,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-22T02:35:28+00:00"
-  },
-  {
    "id": "jb:jobs.keysight.com:54887",
    "title": "Solutions Engineering Intern",
    "location": "San Diego, California; El Segundo, California; Santa Clara, California",
@@ -26780,7 +26832,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454888033",
@@ -26839,7 +26892,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:596341",
@@ -30539,7 +30593,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:068d624a-7ff2-4023-b98c-0de32a84a03a",
@@ -33566,7 +33621,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-13T20:39:35+00:00"
+   "first_seen": "2026-10-13T20:39:35+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
@@ -35114,7 +35170,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01873971",
@@ -35569,6 +35626,50 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "ls:957e6de9-903c-49f3-b5f8-b7c6c67ad8f4",
+   "listing_only": true,
+   "company": "Qualcomm",
+   "title": "Government Technologies Engineering Intern - Qgov",
+   "location": "Boulder, CO; San Diego, CA",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
+   "posted": "2026-09-18",
+   "body": "Government Technologies Engineering Intern - Qgov. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 34,
+    "base": 42,
+    "fit": 18,
+    "loc": 5,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     44,
+     44
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 95.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $44/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:31:43+00:00"
+  },
+  {
    "id": "wd:3m:R01174377",
    "title": "Internship - 2027 Undergraduate Industrial Engineer Intern",
    "location": "US, Minnesota, Maplewood, United States of America",
@@ -35907,7 +36008,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:44:47+00:00"
+   "first_seen": "2026-12-18T19:44:47+00:00",
+   "stale": true
   },
   {
    "id": "ab:fab2:c8c9b760-8c9f-4481-8566-27282f8c0a07",
@@ -40588,7 +40690,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01871049",
@@ -41318,6 +41421,46 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:58e2a3a7-5769-484d-bdb1-0eb0638a405d",
+   "listing_only": true,
+   "company": "Qualcomm",
+   "title": "Automotive Engineer Intern",
+   "location": "San Diego, CA",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720740553",
+   "posted": "2026-09-18",
+   "body": "Automotive Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 30,
+    "base": 38,
+    "fit": 14,
+    "loc": 5,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     44,
+     44
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 95.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "est. pay $44/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T00:31:43+00:00"
   },
   {
    "id": "pp:jobs-aligntech:644090",
@@ -42662,7 +42805,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
@@ -47994,8 +48138,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": 12,
@@ -48012,7 +48156,7 @@
       3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -48253,7 +48397,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000159711",
@@ -54944,7 +55089,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1455314733",
@@ -54995,7 +55141,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "lv:pivotal:b834685e-f5b7-4d70-a25a-b7c7510f530b",
@@ -56128,8 +56275,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": 3,
@@ -56150,7 +56297,7 @@
       -3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -56175,8 +56322,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": 3,
@@ -56197,7 +56344,7 @@
       3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -56222,8 +56369,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": 3,
@@ -56244,7 +56391,7 @@
       3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -56471,7 +56618,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7996623003",
@@ -58405,7 +58553,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167685135",
@@ -59936,7 +60085,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000160920",
@@ -61611,8 +61761,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": 3,
@@ -61629,7 +61779,7 @@
       4
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -61654,8 +61804,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": 3,
@@ -61672,7 +61822,7 @@
       4
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -63478,7 +63628,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:pg:R000157745",
@@ -64078,7 +64229,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:fortive.com:11036",
@@ -64940,7 +65092,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167353220",
@@ -67545,8 +67698,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -67563,7 +67716,7 @@
       4
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -67588,8 +67741,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -67610,7 +67763,7 @@
       3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -67835,7 +67988,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1454819033",
@@ -67878,7 +68032,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000166911832",
@@ -68765,7 +68920,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000147075639",
@@ -69443,8 +69599,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -69465,7 +69621,7 @@
       4
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -70590,8 +70746,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -70612,7 +70768,7 @@
       3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -71892,7 +72048,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sf:jobs.paccar.com:1451434733",
@@ -71927,7 +72084,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T00:03:23+00:00"
+   "first_seen": "2026-12-01T00:03:23+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000141642669",
@@ -73651,7 +73809,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:ibwujb:10637",
@@ -74048,8 +74207,8 @@
     "traj": 11,
     "pay": -4,
     "rate": [
-     22.0,
-     23.0
+     24.0,
+     24.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -74066,7 +74225,7 @@
       3
      ],
      [
-      "est. pay $22/hr",
+      "est. pay $24/hr",
       -4
      ]
     ]
@@ -74451,7 +74610,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-22T08:36:25+00:00"
+   "first_seen": "2026-12-22T08:36:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:graco:R0023515",
@@ -78271,20 +78431,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Endress Hauser",
-   "title": "Internship Controlling",
-   "location": "",
-   "url": "https://careers.endress.com/Belgium/job/Brussel-Bruxelles-Internship-Controlling-1140/756233301/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Endress Hauser",
-   "title": "Working student SAP BTP - Communication & Community management (f/m/d)",
-   "location": "",
-   "url": "https://careers.endress.com/Germany/job/Freiburg-Working-student-SAP-BTP-Communication-&amp;-Community-management-%28fmd%29-79100/1445923233/",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Entegris",
    "title": "Filtration Portfolio Automation Intern",
    "location": "Billerica, MA",
@@ -78738,6 +78884,13 @@
    "location": "LaPorte, IN, United States",
    "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121285",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Procurement Intern Summer 2027",
+   "location": "Rochester, NY, United States",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121188",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Hyundai Motor Company",
@@ -79378,129 +79531,17 @@
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
+   "title": "Product & Market Intelligence Intern",
+   "location": "Renton, WA",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
    "reason": "no mechanical signal"
   },
   {
    "company": "Paccar",
-   "title": "2027 Summer Internship: Field Service Liaison",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Field-Service-Liaison-TX-76205-7864/1453574133/",
+   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+   "location": "Mount Vernon, WA",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Accounting-Intern-OH-45601-8829/1455705733/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Facilities-Intern-OH-45601-8829/1454819833/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Facilities MRO Information Systems Summer  2027  Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Columbus-Facilities-MRO-Information-Systems-Summer-2027-Intern-MS-39701/1457573433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Maintenance Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Maintenance-Intern-OH-45601-8829/1456499133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Medical Admin Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Medical-Admin-Intern-OH-45601-8829/1454790933/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Operations Management Intern 1",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Operations-Management-Intern-1-OH-45601-8829/1456196433/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Pricing & Sales Analytics Intern - Summer 2027",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&amp;-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Safety Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Safety-Intern-OH-45601-8829/1454838133/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 -  Electrical Design Engineer Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 - Accounting Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Materials / Logistics / Supply Chain Analytics",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Materials-Logistics-Supply-Chain-Analytics-WA-98055/1447842333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship - Retail Marketing",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Retail-Marketing-WA-98055/1444544433/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Electrical Validation Engineer",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer Internship 2027 - Thermal Management Technician",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Paccar",
-   "title": "Technical Support Analyst Intern",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Paccar",
-   "title": "Winter Internship - Sales Development",
-   "location": "",
-   "url": "https://jobs.paccar.com/job/Renton-Winter-Internship-Sales-Development-WA-98055/1458237433/",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Pacific Fusion",
@@ -79578,90 +79619,6 @@
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460944",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "AI & Datacenter Business Development Intern (S\u00e3o Paulo)",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446722651301",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Enterprise Business Development Intern (Mexico City)",
-   "location": "M\u00e9xico D.F., CDMX, MX",
-   "url": "https://careers.qualcomm.com/careers/job/446721241959",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
-   "location": "CO; Remote",
-   "url": "https://careers.qualcomm.com/careers/job/446719378698",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Engineering Systems - 6 Months, Nuremberg",
-   "location": "Nord, BY, DE",
-   "url": "https://careers.qualcomm.com/careers/job/446722246976",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Product Security - 6 months, Germany",
-   "location": "Berlin, BE, DE; Amsterdam, NH, NL",
-   "url": "https://careers.qualcomm.com/careers/job/446722784045",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
-   "location": "Tijuana, B.C., MX",
-   "url": "https://careers.qualcomm.com/careers/job/446722688529",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Finance & Accounting Internship - Summer 2027",
-   "location": "San Diego, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446721159170",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
-   "location": "San Diego, CA, US; Austin, TX, US; Boxborough, MA, US; Tempe, AZ, US; Santa Clara, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720740649",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Intern - Marketing Operations - Sao Paulo",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446720395154",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Intern - Purchasing Intern - (Sao Paolo)",
-   "location": "S\u00e3o Paulo, SP, BR",
-   "url": "https://careers.qualcomm.com/careers/job/446715938373",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Product Management Internship - Summer 2027",
-   "location": "San Diego, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720741706",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-   "location": "San Diego, CA, US; Tempe, AZ, US; Irvine, CA, US; Santa Clara, CA, US",
-   "url": "https://careers.qualcomm.com/careers/job/446720740912",
-   "reason": "non-ME discipline"
   },
   {
    "company": "REGENT",
@@ -80231,13 +80188,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Rolls-Royce Motorcars",
-   "title": "E/E Analysis Co-op",
-   "location": "Spartanburg, SC",
-   "url": "https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "SambaNova Systems",
    "title": "Physical Design Engineer Intern",
    "location": "Austin, Texas, United States; San Jose, California, United States",
@@ -80264,34 +80214,6 @@
    "location": "Reston, VA - Remote",
    "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489233008",
    "reason": "non-ME discipline"
-  },
-  {
-   "company": "Seagate Technology",
-   "title": "Device Physics Intern",
-   "location": "Bloomington, MN",
-   "url": "https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Seagate Technology",
-   "title": "NFT Optimization in Comsol Intern",
-   "location": "United States",
-   "url": "https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Seagate Technology",
-   "title": "Reader Characterization Intern",
-   "location": "United States",
-   "url": "https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Seagate Technology",
-   "title": "Recording Subsystem Modeling and Optimization Intern",
-   "location": "United States",
-   "url": "https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors",
-   "reason": "no mechanical signal"
   },
   {
    "company": "SharkNinja",
@@ -80859,6 +80781,20 @@
    "location": "",
    "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Electrical-Engineering-PA-16066/1422604000/",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Yunex Traffic",
+   "title": "Marketing, Communications and Videography Intern",
+   "location": "Dorset, GB, BH23 6BU",
+   "url": "https://jobs.yunextraffic.com/job/Dorset-Marketing%2C-Communications-and-Videography-Intern-BH23-6BU/1376909557/",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Yunex Traffic",
+   "title": "Sustainability Intern",
+   "location": "Dorset, GB, BH23 6BU",
+   "url": "https://jobs.yunextraffic.com/job/Dorset-Sustainability-Intern-BH23-6BU/1376910057/",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Zimmer Biomet",
