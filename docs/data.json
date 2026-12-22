@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T16:04:42+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51104217417",
- "scanned": 31573,
+ "generated": "2026-12-22T16:24:42+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51106051761",
+ "scanned": 31487,
  "boards": 367,
  "errors": [
   {
@@ -539,6 +539,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -876,14 +882,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 200,
-  "non-ME discipline": 685,
-  "not a student req": 28092,
-  "no Summer/Fall 2027": 196,
-  "outside the US": 324,
-  "software / data / AI role": 649,
-  "off-target season in title": 172,
-  "master's/PhD only": 391
+  "no mechanical signal": 198,
+  "non-ME discipline": 677,
+  "not a student req": 28084,
+  "no Summer/Fall 2027": 191,
+  "outside the US": 323,
+  "software / data / AI role": 655,
+  "off-target season in title": 175,
+  "master's/PhD only": 322
  },
  "jobs": [
   {
@@ -3125,7 +3131,7 @@
     "pay": -4,
     "rate": [
      20.77,
-     25.98
+     26.0
     ],
     "rate_src": "company",
     "fresh": 12,
@@ -10132,7 +10138,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:592206",
@@ -11860,54 +11867,6 @@
    "first_seen": "2026-12-18T18:24:23+00:00"
   },
   {
-   "id": "ls:bf82462d-93d3-4773-a8e1-16b976d11f21",
-   "listing_only": true,
-   "company": "Seagate Technology",
-   "title": "Hardware Engineering Design Intern",
-   "location": "Shakopee, MN",
-   "url": "https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors",
-   "posted": "2026-12-22",
-   "body": "Hardware Engineering Design Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
-   "season": "ok",
-   "src": "Internship feed (unscanned companies)",
-   "score": {
-    "total": 56,
-    "base": 44,
-    "fit": 34,
-    "loc": 0,
-    "traj": 10,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 12,
-    "age": 0.7,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "description not fetched",
-      14
-     ],
-     [
-      "title: hardware engineer",
-      12
-     ],
-     [
-      "title: hardware",
-      8
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-22T02:35:28+00:00"
-  },
-  {
    "id": "wd:jabil:J2469027",
    "title": "Manufacturing Engineering Intern - Medical Device Manufacturing",
    "location": "Monument, CO, United States of America",
@@ -13140,7 +13099,7 @@
     "pay": -4,
     "rate": [
      20.77,
-     25.98
+     26.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -25585,6 +25544,61 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "ef:qualcomm.com:3090676",
+   "title": "FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+   "location": "Cork, CO, IE",
+   "url": "https://careers.qualcomm.com/careers/job/446718345493",
+   "posted": "2026-12-10",
+   "body": "Company: QT Technologies Ireland Limited Job Area: Interns Group, Interns Group > Interim Intern General Summary: About The Role The SnapDragon Engineering team in Cork, Ireland is seeking interns across our Digital, Analog and Embedded Software Design & Verification teams. The Cork site is home to a range of digital, analog and embedded Software teams working on cutting edge IP for the latest Snapdragon chipsets. The team work on Ips including CPU, artificial intelligence, encryption, graphics, contextual awareness, debug, processing, analog sensing, high-speed connectivity, validation and embedded Software. Each team is working with the latest toolsets and flows on bleeding edge FinFET silicon nodes in 5nm and below. Team members work directly with architecture, software, measurement and SoC teams in Ireland and other global Qualcomm locations. Successful candidates will have the opportunity to experience how leading-edge ASICs and SoCs in advanced CMOS processes for multi-function mobile platforms are developed and will develop a wide array of skills relevant to a future career in this exciting industry. Minimum Qualifications Relevant skills include experience with one or more of the following: Enrolled in a bachelor or master\u2019s degree in Electrical Engineering or Computer Engineering. Strong Interpersonal, communications and teamwork skills required Experience with design, Coding and Scripting: Verilog or VHDL, C/C++, Python, Tcl/Perl/shell-scripting Project work with FPGAs Knowledge of Low Power Design Knowledge of Analog Integrated Circuits Knowledge of wireless/wired communications and protocols, graphics/video multi-media, ARM processors or security algorithms Excellent computer skills (Including, but not limited to: Windows, Office, Visio) Dedication to successful and thorough completion of assigned tasks. Preferred Qualifications Enrolled in a bachelor or master\u2019s degree in Electrical Engineering or Computer Engineering. Coursework in the following areas: Circuits and Electronics, Signals and systems, Microelectronic Devices and Circuits, Semiconductor Devices, Feedback systems, Digital Integrated Circuits, Digital Signal Processing, Low power VLSI, Semiconductor Physics, Software Programming. Prior Work experience not required Please note: You must have completed your second year of a Bachelor\u2019s degree and ideally be in your second year of a Master's Degree Internships will commence from as early as January 2027. *References to a particular number of years experience are for indicative purposes only. Applications from candidates with equivalent experience will be considered, provided that the candidate can demonstrate an ability to fulfill the principal duties of the role and possesses the required competencies. Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers .",
+   "season": "ok",
+   "company": "Qualcomm",
+   "src": "Qualcomm",
+   "score": {
+    "total": 41,
+    "base": 38,
+    "fit": 19,
+    "loc": 0,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     26.25,
+     49.69
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 12.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: engineering internship",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "est. pay $38/hr",
+      2
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
    "id": "wd:globalhr:01887900",
    "title": "Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite",
    "location": "US-IA-CEDAR RAPIDS-104 ~ 400 Collins Rd NE ~ BLDG 104, United States of America; US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A",
@@ -26659,7 +26673,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "gh:muonspace:5256288007",
@@ -57217,7 +57232,7 @@
     "pay": -4,
     "rate": [
      20.77,
-     25.98
+     26.0
     ],
     "rate_src": "company",
     "fresh": 12,
@@ -66364,7 +66379,7 @@
     "pay": -4,
     "rate": [
      20.77,
-     25.98
+     26.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -72338,7 +72353,7 @@
     "pay": -4,
     "rate": [
      20.77,
-     25.98
+     26.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -76631,7 +76646,7 @@
     "pay": -4,
     "rate": [
      20.77,
-     25.98
+     26.0
     ],
     "rate_src": "company",
     "fresh": -8,
@@ -79227,55 +79242,6 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Product Management Student Worker",
-   "location": "BG, RS",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070415",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
