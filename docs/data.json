@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T11:43:14+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51942771971",
- "scanned": 30809,
+ "generated": "2026-12-26T12:03:19+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51944917418",
+ "scanned": 30807,
  "boards": 378,
  "errors": [
   {
@@ -201,6 +201,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 5
+  },
+  {
+   "company": "Cantor Fitzgerald",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 2
   },
   {
    "company": "Carnegie Mellon University",
@@ -533,6 +539,12 @@
    "kept": 4
   },
   {
+   "company": "Masimo",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 0
+  },
+  {
    "company": "Medtronic",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -680,6 +692,12 @@
    "company": "Rolls-Royce",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 0
+  },
+  {
+   "company": "S and C Electric Company",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
    "kept": 0
   },
   {
@@ -888,13 +906,13 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 202,
-  "non-ME discipline": 686,
+  "no mechanical signal": 204,
+  "non-ME discipline": 692,
   "not a student req": 27322,
-  "no Summer/Fall 2027": 195,
-  "outside the US": 320,
-  "software / data / AI role": 666,
-  "off-target season in title": 174,
+  "no Summer/Fall 2027": 194,
+  "outside the US": 318,
+  "software / data / AI role": 667,
+  "off-target season in title": 166,
   "master's/PhD only": 401
  },
  "jobs": [
@@ -39067,7 +39085,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "sf:corningjobs.corning.com:1461098300",
@@ -55342,7 +55361,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "lv:CesiumAstro:a3b0f097-9d62-4a67-9800-de5dfe416da2",
@@ -79312,15 +79332,15 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
   },
   {
@@ -79478,6 +79498,13 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Shure",
+   "title": "Digital Signal Processing Intern",
+   "location": "Niles, IL",
+   "url": "https://careersus-shure.icims.com/jobs/4957/job?mobile=true&needsRedirect=false",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Skyband Systems",
    "title": "Summer 2027 Internship: Electrical Engineering ",
    "location": "Kirkland",
@@ -79518,6 +79545,13 @@
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002",
    "reason": "non-ME discipline"
+  },
+  {
+   "company": "Stanford University",
+   "title": "Research in Energy of Computing in AI & Scientific Applications Intern",
+   "location": "Menlo Park, CA",
+   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Stanford University",
