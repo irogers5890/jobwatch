@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T08:42:57+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51923365133",
- "scanned": 30770,
+ "generated": "2026-12-26T09:02:58+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51925471206",
+ "scanned": 30690,
  "boards": 378,
  "errors": [
   {
@@ -545,6 +545,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -641,6 +647,12 @@
    "kept": 40
   },
   {
+   "company": "Ralliant",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 8
+  },
+  {
    "company": "Regal Rexnord",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -662,6 +674,12 @@
    "company": "ResMed",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 0
+  },
+  {
+   "company": "Resideo",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
    "kept": 0
   },
   {
@@ -888,14 +906,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 200,
-  "non-ME discipline": 674,
-  "not a student req": 27322,
-  "no Summer/Fall 2027": 190,
+  "no mechanical signal": 198,
+  "non-ME discipline": 666,
+  "not a student req": 27321,
+  "no Summer/Fall 2027": 191,
   "outside the US": 317,
-  "software / data / AI role": 658,
-  "off-target season in title": 173,
-  "master's/PhD only": 395
+  "software / data / AI role": 670,
+  "off-target season in title": 170,
+  "master's/PhD only": 326
  },
  "jobs": [
   {
@@ -9660,7 +9678,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:592206",
@@ -17085,7 +17104,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-6892",
@@ -17214,6 +17234,54 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:b3494712-a43c-4332-988a-29ccb4df689d",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "Hardware Engineer Intern",
+   "location": "Beaverton, OR",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206",
+   "posted": "2026-12-07",
+   "body": "Hardware Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 48,
+    "base": 45,
+    "fit": 34,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 3,
+    "age": 19.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware engineer",
+      12
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T09:18:03+00:00"
   },
   {
    "id": "wd:entegris:REQ-15834",
@@ -17805,7 +17873,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-8461",
@@ -20121,7 +20190,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7987208003",
@@ -24801,7 +24871,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7990138003",
@@ -26240,6 +26311,58 @@
    },
    "first_seen": "2026-11-12T04:13:50+00:00",
    "stale": true
+  },
+  {
+   "id": "ls:4beffbcd-b583-4c3f-b07f-414684404061",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "Hardware Verification Engineer Co-op",
+   "location": "Solon, OH",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491",
+   "posted": "2026-11-16",
+   "body": "Hardware Verification Engineer Co-op. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 40,
+    "base": 44,
+    "fit": 33,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -4,
+    "age": 40.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "title: verification",
+      7
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T23:47:20+00:00"
   },
   {
    "id": "gh:andurilindustries:5153218007",
@@ -31348,7 +31471,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-30T21:47:27+00:00"
+   "first_seen": "2026-11-30T21:47:27+00:00",
+   "stale": true
   },
   {
    "id": "wd:sbdinc:REQ-1000052666",
@@ -34080,7 +34204,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01873971",
@@ -37160,6 +37285,54 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ls:d5e85bac-e66d-4ac0-9624-4882e3634ade",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "System Level Verification Engineer Intern",
+   "location": "United States",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168",
+   "posted": "2026-11-19",
+   "body": "System Level Verification Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 36,
+    "fit": 25,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -4,
+    "age": 37.4,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: verification",
+      7
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T09:18:03+00:00"
   },
   {
    "id": "ls:e55aaa90-b753-4297-92ee-e5b2204a1c52",
@@ -48282,49 +48455,6 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
-   "id": "ef:lockheedmartin.com:27826",
-   "title": "Engineering Intern",
-   "location": "Mt Laurel Township, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
-   "posted": "2026-12-18",
-   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin Rotary and Mission Systems (RMS) Business Area in Mount Laurel, New Jersey is seeking a Summer 2027 Engineering Intern. You will perform assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Must be a US Citizen.; This position will require a government security clearance.; This position is located at a facility that requires special access. Basic Qualifications Pursing Bachelor of Science degree in Computer Science, Computer Engineering, or Software Engineering. Applicable skills include using C/C++, Java, and/or Python. Must be a US Citizen.; This position will require a government security clearance.; This position is located at a facility that requires special access. Desired Skills \u2022 Experience with Network Topology Configuration, Modeling Tools, Static Code Analysis tools \u2022 Experience in Model Based Engineering and related tools \u2022 Experience with the Atlassian tool suite (Jira, Bitbucket, Crucible, Confluence) or Gitlab \u2022 Strong analytical and trouble shooting skills required. \u2022 Familiarity with LINUX or UNIX. Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "ok",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 25,
-    "base": 19,
-    "fit": 8,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 6,
-    "age": 8.4,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-18T05:25:20+00:00"
-  },
-  {
    "id": "or:fa-evmr-saasfaprod1:42824",
    "title": "NBL Opto-Electronic Integration Research Coop",
    "location": "United States",
@@ -48625,7 +48755,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:regalrexnord:R26_06208",
@@ -53788,7 +53919,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T22:29:07+00:00"
+   "first_seen": "2026-11-19T22:29:07+00:00",
+   "stale": true
   },
   {
    "id": "wd:sierraspace:R26562",
@@ -61587,49 +61719,6 @@
     ]
    },
    "first_seen": "2026-12-17T20:19:48+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:29912",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted": "2026-12-15",
-   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 17,
-    "base": 14,
-    "fit": 3,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     20.14,
-     31.67
-    ],
-    "rate_src": "company",
-    "fresh": 3,
-    "age": 11.4,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: dfa",
-      6
-     ],
-     [
-      "est. pay $26/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:nordsonhcm:REQ53354",
@@ -72637,7 +72726,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "wd:ttmtech:R18243",
@@ -78203,48 +78293,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "Muon Space",
    "title": "Electrical Engineering Intern (Summer 2027)",
    "location": "San Jose, CA",
@@ -78575,6 +78623,13 @@
   },
   {
    "company": "Qualcomm",
+   "title": "AI & Datacenter Business Development Intern (S\u00e3o Paulo)",
+   "location": "S\u00e3o Paulo, SP, BR",
+   "url": "https://careers.qualcomm.com/careers/job/446722651301",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
    "title": "Enterprise Business Development Intern (Mexico City)",
    "location": "M\u00e9xico D.F., CDMX, MX",
    "url": "https://careers.qualcomm.com/careers/job/446721241959",
@@ -78712,13 +78767,6 @@
    "location": "North Kingstown, Rhode Island, USA",
    "url": "https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Ralliant",
-   "title": "Supply Chain & Procurement Intern - Summer 2027",
-   "location": "Plainville, CT, United States",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10679",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Reliable Robotics",
@@ -79199,15 +79247,15 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
