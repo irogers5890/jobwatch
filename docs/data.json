@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T02:56:46+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51887022495",
- "scanned": 30862,
+ "generated": "2026-12-26T03:16:50+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/51889187553",
+ "scanned": 30635,
  "boards": 378,
  "errors": [
   {
@@ -14,6 +14,12 @@
    "company": "ABB",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
+   "kept": 0
+  },
+  {
+   "company": "ADT",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
    "kept": 0
   },
   {
@@ -287,6 +293,12 @@
    "kept": 0
   },
   {
+   "company": "Emerson",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 3
+  },
+  {
    "company": "Ensign-Bickford Aerospace and Defense Company",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -419,6 +431,18 @@
    "kept": 17
   },
   {
+   "company": "Hologic",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 1
+  },
+  {
+   "company": "Howmet Aerospace",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 10
+  },
+  {
    "company": "IDEX",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -531,6 +555,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 4
+  },
+  {
+   "company": "Mayo Clinic",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 13
   },
   {
    "company": "Medtronic",
@@ -767,6 +797,12 @@
    "kept": 2
   },
   {
+   "company": "Texas Instruments",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 4
+  },
+  {
    "company": "Thales",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -819,6 +855,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 3
+  },
+  {
+   "company": "Vertiv",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 16
   },
   {
    "company": "Victaulic",
@@ -888,14 +930,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 200,
-  "non-ME discipline": 674,
-  "not a student req": 27397,
-  "no Summer/Fall 2027": 193,
-  "outside the US": 319,
-  "software / data / AI role": 660,
-  "off-target season in title": 175,
-  "master's/PhD only": 399
+  "no mechanical signal": 191,
+  "non-ME discipline": 646,
+  "not a student req": 27377,
+  "no Summer/Fall 2027": 188,
+  "outside the US": 248,
+  "software / data / AI role": 644,
+  "off-target season in title": 170,
+  "master's/PhD only": 371
  },
  "jobs": [
   {
@@ -6974,7 +7016,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:blueorigin:R71428",
@@ -11263,7 +11306,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357005",
@@ -19015,7 +19059,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "lv:zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded",
@@ -21730,7 +21775,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15848",
@@ -22181,6 +22227,65 @@
     ]
    },
    "first_seen": "2026-11-19T17:30:39+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:28568",
+   "title": "Systems Engineer (Integration & Test) - Intern",
+   "location": "Moorestown, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
+   "posted": "2026-12-16",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin is seeking a part time Systems Engineer-Intern . In this role, you will perform functional analyses, design trade studies, allocate and develop requirements, carry out integration and test duties, and/or define systems interfaces by translating customer requirements into system and software specifications. The successful candidate will have experience and/or knowledge of MATLAB, Python, Unix OS, and/or C++. Basic Qualifications - Pursuing a B.S. in one of the following: Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Math, or equivalent degree - Introductory knowledge of one or more of the following: Matlab, Python, Unix OS, and/or C++ - Must be a US Citizen; this position will require a government security clearance. This position is located at a facility that requires special access. Desired Skills - Experience in one or more of the following areas: i) radar control algorithms; ii) modeling and simulation; iii) predictive data filtering techniques (e.g. Kalman filters); and iv) Signal Processing, image processing techniques, and modeling signal processing operations - Relevant coursework includes Computer Architecture, Algorithms and Analysis, Programming Methodology, Computer and Communication Networks, and/or Digital Signal Processing - Basic knowledge of Radar Systems and associated applications - Familiarity with integration and test, tools, and environments for radar systems and subsystems for performance analysis and modeling Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 43,
+    "base": 40,
+    "fit": 29,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 10.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "title: integration",
+      9
+     ],
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:micron:JR115379",
@@ -24310,7 +24415,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1457669200",
@@ -26053,7 +26159,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T19:04:26+00:00"
+   "first_seen": "2026-12-18T19:04:26+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279024",
@@ -26104,7 +26211,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "wd:victaulic:R0005961",
@@ -27335,7 +27443,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "sr:WesternDigital:744000164960570",
@@ -31637,6 +31746,150 @@
    "stale": true
   },
   {
+   "id": "ls:dd1c7e48-554d-4c59-a9da-70a4cd2d9b55",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Design Engineering Intern - Summer 2027",
+   "location": "Delaware, OH; Fort Lauderdale, FL; Huntsville, AL",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211",
+   "posted": "2026-09-08",
+   "body": "Design Engineering Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 44,
+    "fit": 30,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 109.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: design engineer",
+      12
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
+   "id": "ls:defe0ecf-e622-445a-8906-9a12cc51c6dc",
+   "listing_only": true,
+   "company": "Emerson Electric",
+   "title": "Hardware Design Engineer Intern",
+   "location": "Round Rock, TX",
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010801",
+   "posted": "2026-09-11",
+   "body": "Hardware Design Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 44,
+    "fit": 34,
+    "loc": 0,
+    "traj": 10,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 106.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: design engineer",
+      12
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
+   "id": "ls:0f58df99-f546-4b97-831d-6ddad09b6821",
+   "listing_only": true,
+   "company": "ADT",
+   "title": "Hardware Engineering & Connected Devices Intern",
+   "location": "Boca Raton, FL",
+   "url": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475",
+   "posted": "2026-10-16",
+   "body": "Hardware Engineering & Connected Devices Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 36,
+    "base": 44,
+    "fit": 34,
+    "loc": 0,
+    "traj": 10,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 71.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware engineer",
+      12
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:21:52+00:00"
+  },
+  {
    "id": "ls:03cdd392-654a-4971-938f-f6e941666ffe",
    "listing_only": true,
    "company": "ASML",
@@ -33082,7 +33335,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1440911600",
@@ -37170,7 +37424,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20279133",
@@ -37221,7 +37476,52 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
+  },
+  {
+   "id": "ls:0f7a4b42-764e-46c3-bdba-f50325418faf",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Test Engineer Intern",
+   "location": "Delaware, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
+   "posted": "2026-08-10",
+   "body": "Test Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 40,
+    "fit": 26,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 138.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: test",
+      12
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
   },
   {
    "id": "ls:73e70189-26dc-42ea-b247-0b3181e552d1",
@@ -39796,6 +40096,57 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
+   "id": "ef:lockheedmartin.com:31921",
+   "title": "NDT Engineering Intern",
+   "location": "Stratford, CT, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478691749",
+   "posted": "2026-12-22",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Summer Intern \u2013 Non-Destructive Testing (NDT) Engineering Stratford, Connecticut \u2013 Sikorsky Aircraft Corporation About the Role: Sikorsky is seeking a motivated undergraduate intern to support the NDT Engineering team at our Stratford, CT facility. This on-site position will provide hands-on exposure to aircraft component inspection, quality assurance processes, and certified NDT operations within a major aerospace manufacturing environment. Key Responsibilities: Assist NDT technicians in the preparation, setup, and execution of inspection procedures Support data acquisition, documentation, and report generation for NDT activities Observe and learn operation of certified NDT disciplines: Ultrasonic Testing (UT), Magnetic Particle Testing (MT), Penetrant Testing (PT), Radiographic Testing (RT), and Eddy Current Testing (ET) Help maintain NDT equipment calibration logs and inspection records per ASNT/ISO standards Participate in team briefings and contribute to process improvement discussions Shadow senior NDT engineers and learn industry best practices for aerospace quality What You\u2019ll Gain: Direct, on-site experience with aircraft component NDT at a legacy aerospace manufacturer Mentorship from certified NDT professionals and quality engineers Insight into quality systems and inspection workflows supporting helicopter/rotorcraft production Potential pathway to future full-time opportunities within Sikorsky\u2019s quality engineering organization Basic Qualifications Required Qualifications: Currently enrolled in an NDT-focused college curriculum (e.g., Non-Destructive Testing, Materials Science, Aerospace Engineering, or related degree program) Foundational knowledge of NDT principles and the five major test methods (UT, MT, PT, RT, ET) Ability to read and interpret basic engineering drawings and specification sheets Strong attention to detail, commitment to safety protocols, and ability to follow written procedures U.S. citizenship Available for full-time summer employment (typically May\u2013August) Desired Skills Preferred Qualifications: ASNT membership or pursuit of ASNT Certification (Level I/II) in one or more NDT disciplines Prior coursework or lab experience with NDT equipment or materials evaluation Familiarity with aerospace quality standards (AMS, ASTM, MIL-STD) Strong academic performance and good communication skills Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 30,
+    "base": 21,
+    "fit": 10,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 9,
+    "age": 4.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-22T16:04:42+00:00"
+  },
+  {
    "id": "ef:lockheedmartin.com:30587",
    "title": "Materials and Process Engineering - Intern",
    "location": "Ocala, FL, US",
@@ -39849,57 +40200,6 @@
     ]
    },
    "first_seen": "2026-12-21T17:08:32+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:31921",
-   "title": "NDT Engineering Intern",
-   "location": "Stratford, CT, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478691749",
-   "posted": "2026-12-22",
-   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Summer Intern \u2013 Non-Destructive Testing (NDT) Engineering Stratford, Connecticut \u2013 Sikorsky Aircraft Corporation About the Role: Sikorsky is seeking a motivated undergraduate intern to support the NDT Engineering team at our Stratford, CT facility. This on-site position will provide hands-on exposure to aircraft component inspection, quality assurance processes, and certified NDT operations within a major aerospace manufacturing environment. Key Responsibilities: Assist NDT technicians in the preparation, setup, and execution of inspection procedures Support data acquisition, documentation, and report generation for NDT activities Observe and learn operation of certified NDT disciplines: Ultrasonic Testing (UT), Magnetic Particle Testing (MT), Penetrant Testing (PT), Radiographic Testing (RT), and Eddy Current Testing (ET) Help maintain NDT equipment calibration logs and inspection records per ASNT/ISO standards Participate in team briefings and contribute to process improvement discussions Shadow senior NDT engineers and learn industry best practices for aerospace quality What You\u2019ll Gain: Direct, on-site experience with aircraft component NDT at a legacy aerospace manufacturer Mentorship from certified NDT professionals and quality engineers Insight into quality systems and inspection workflows supporting helicopter/rotorcraft production Potential pathway to future full-time opportunities within Sikorsky\u2019s quality engineering organization Basic Qualifications Required Qualifications: Currently enrolled in an NDT-focused college curriculum (e.g., Non-Destructive Testing, Materials Science, Aerospace Engineering, or related degree program) Foundational knowledge of NDT principles and the five major test methods (UT, MT, PT, RT, ET) Ability to read and interpret basic engineering drawings and specification sheets Strong attention to detail, commitment to safety protocols, and ability to follow written procedures U.S. citizenship Available for full-time summer employment (typically May\u2013August) Desired Skills Preferred Qualifications: ASNT membership or pursuit of ASNT Certification (Level I/II) in one or more NDT disciplines Prior coursework or lab experience with NDT equipment or materials evaluation Familiarity with aerospace quality standards (AMS, ASTM, MIL-STD) Strong academic performance and good communication skills Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 30,
-    "base": 21,
-    "fit": 10,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     22.66,
-     31.67
-    ],
-    "rate_src": "stated",
-    "fresh": 9,
-    "age": 4.1,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "body: engineering drawings",
-      6
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: drawings",
-      3
-     ],
-     [
-      "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-22T16:04:42+00:00"
   },
   {
    "id": "wd:micron:JR114110",
@@ -42065,7 +42365,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "or:egup:20278813",
@@ -42116,7 +42417,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1444657100",
@@ -43699,7 +44001,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-22T21:53:10+00:00"
+   "first_seen": "2026-12-22T21:53:10+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR114763",
@@ -46326,6 +46629,50 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "ls:49768538-85b4-448b-8ccc-a130226cee78",
+   "listing_only": true,
+   "company": "Vertiv",
+   "title": "Thermal Engineer Intern - Summer 2027",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813",
+   "posted": "2026-08-10",
+   "body": "Thermal Engineer Intern - Summer 2027. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 27,
+    "base": 35,
+    "fit": 21,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": -8,
+    "age": 138.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: thermal",
+      7
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T03:01:58+00:00"
+  },
+  {
    "id": "ls:4dcd82b7-38d8-4c45-b11f-1d0b3a75a1d0",
    "listing_only": true,
    "company": "GE Vernova",
@@ -47556,7 +47903,8 @@
      ]
     ]
    },
-   "first_seen": "2026-10-14T01:17:06+00:00"
+   "first_seen": "2026-10-14T01:17:06+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.agcocorp.com:1257794000",
@@ -53647,7 +53995,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR115962",
@@ -56073,7 +56422,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-21T23:09:09+00:00"
+   "first_seen": "2026-12-21T23:09:09+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers-americas.hyundai.com:1454567800",
@@ -57122,7 +57472,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:hctz:2506292",
@@ -59192,7 +59543,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:edbz:25017628",
@@ -59243,7 +59595,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1460307700",
@@ -60027,7 +60380,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120897",
@@ -60074,7 +60428,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "jb:jobs.keysight.com:54275",
@@ -62227,7 +62582,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:wabtec:3743990016001927",
@@ -64220,7 +64576,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:120894",
@@ -64263,7 +64620,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "sr:LLNL:3743990016985356",
@@ -65316,7 +65674,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:393853",
@@ -65363,7 +65722,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49622",
@@ -66390,7 +66750,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-exty-saasfaprod1:119687",
@@ -66437,7 +66798,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:jabil:J2472935",
@@ -67080,7 +67442,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017593",
@@ -68102,7 +68465,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.westinghousenuclear.com:1460299200",
@@ -68554,7 +68918,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:INFICON2:744000152706549",
@@ -69576,7 +69941,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:magna:R00258127",
@@ -69667,7 +70033,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394341",
@@ -69706,7 +70073,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394619",
@@ -69745,7 +70113,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394622",
@@ -69784,7 +70153,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:nordsonhcm:REQ53120",
@@ -70389,7 +70759,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:wattswater:10017809",
@@ -72503,7 +72874,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T22:09:05+00:00"
+   "first_seen": "2026-11-19T22:09:05+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:395579",
@@ -72538,7 +72910,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-16T19:50:35+00:00"
+   "first_seen": "2026-11-16T19:50:35+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394345",
@@ -72573,7 +72946,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394566",
@@ -72608,7 +72982,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49620",
@@ -73241,7 +73616,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000162077116",
@@ -73445,7 +73821,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:wabtec:3743990015266142",
@@ -74588,7 +74965,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:hpe:1216007",
@@ -74791,7 +75169,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:oshkoshcorporation:R49784",
@@ -76204,7 +76583,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000146902159",
@@ -77377,27 +77757,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Emerson",
-   "title": "Customer Experience Intern",
-   "location": "Austin, TX, United States",
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009442",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Emerson",
-   "title": "Sales and Operations Planning Intern",
-   "location": "Austin, TX, United States",
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010170",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Emerson",
-   "title": "Technical Marketing and Business Management Intern",
-   "location": "Austin, TX, United States",
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010168",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "Endress Hauser",
    "title": "Internship Controlling",
    "location": "",
@@ -77825,83 +78184,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Howmet Aerospace",
-   "title": "Continuous Improvement Intern Summer 2027",
-   "location": "Rochester, NY, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Continuous Improvement Internship - Summer 2027",
-   "location": "LaPorte, IN, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121283",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Facilities Engineer Internship - Summer 2027",
-   "location": "LaPorte, IN, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121290",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Finance Intern IGT Summer 2027",
-   "location": "Hampton, VA, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120204",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Human Resource Intern",
-   "location": "Cleveland, OH, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121081",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Intern & Co-op \u2013 Electrical/Controls Engineer - Whitehall, MI (2027)",
-   "location": "Whitehall, MI, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119924",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Intern - Health & Safety Engineer - Whitehall, MI (Summer 2027)",
-   "location": "Whitehall, MI, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119920",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Intern - Treasury",
-   "location": "Pittsburgh, PA, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120300",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Interns - Materials Engineer - Whitehall, MI (Summer 2027)",
-   "location": "Whitehall, MI, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119675",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Operations Management Internship - Summer 2027",
-   "location": "LaPorte, IN, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121285",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Procurement Intern Summer 2027",
-   "location": "Rochester, NY, United States",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121188",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "Hyundai Motor Company",
    "title": "EV Drivability Intern (Internship - Summer 2027)",
    "location": "",
@@ -78225,6 +78507,13 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Electrical Engineering (Electronics) Intern",
+   "location": "Orlando, FL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Global Supply Chain - Intern",
    "location": "Colorado Springs, CO, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012760",
@@ -78313,34 +78602,6 @@
    "location": "Santa Clara, CA",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Administrative Internship Program - Undergraduate - Temporary",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396140",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Biomedical Ethics Undergraduate Intern - Rochester - Temporary",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390972",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Construction Management Intern - Facilities",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395506",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Mayo Clinic",
-   "title": "Facilities Intern",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397022",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Metalenz",
@@ -79680,34 +79941,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Texas Instruments",
-   "title": "Analog Design Engineering Intern - ATD",
-   "location": "Dallas, TX, United States",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015924",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "DoW SkillBridge | Equipment Technician Intern (Dallas/Richardson, TX)",
-   "location": "Dallas, TX, United States",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017476",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "DoW SkillBridge | Equipment Technician Intern (Lehi, UT)",
-   "location": "Lehi, UT, United States",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017478",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "DoW SkillBridge | Equipment Technician Intern (South Portland, ME)",
-   "location": "South Portland, ME, United States",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017479",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "Trinzic",
    "title": "Defense & Intel Computer Science Intern",
    "location": "Orlando, FL; King of Prussia, PA; Colorado Springs, CO; Lexington, MA; Chantilly, VA; Ann Arbor, MI; Lexington Park, MD; Beavercreek, OH; Huntsville, AL; Kihei, HI; El Segundo, CA",
@@ -79765,44 +79998,30 @@
   },
   {
    "company": "Vertiv",
-   "title": "Energy Storage Product Management Intern (Summer 2027)",
-   "location": "Delaware, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Global Services Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278692",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Operations Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
+   "title": "Operations Intern - Summer 2027",
+   "location": "Westerville, OH",
    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279223",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Operations Intern Associate I (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278794",
+   "title": "Technical Innovation Intern",
+   "location": "Westerville, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287",
    "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Purchasing Intern (Summer 2027)",
-   "location": "Anderson, SC, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277",
-   "reason": "non-ME discipline"
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279286",
+   "reason": "no mechanical signal"
   },
   {
    "company": "Vertiv",
-   "title": "Vertiv Global Learning Intern (Summer 2027)",
-   "location": "Westerville, OH, United States",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278680",
+   "title": "Technical Innovation Intern",
+   "location": "Columbus, OH",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288",
    "reason": "no mechanical signal"
   },
   {
