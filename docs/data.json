@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27T04:24:20+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52056389954",
- "scanned": 31023,
+ "generated": "2026-12-27T04:44:24+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52058415284",
+ "scanned": 30780,
  "boards": 386,
  "errors": [
   {
@@ -179,6 +179,12 @@
    "kept": 3
   },
   {
+   "company": "Boston Metal",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
+  },
+  {
    "company": "Bracco",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -257,6 +263,12 @@
    "kept": 0
   },
   {
+   "company": "Digital Control",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 1
+  },
+  {
    "company": "Donaldson",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -315,6 +327,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 1
+  },
+  {
+   "company": "Evolve Technology",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
   },
   {
    "company": "Firefly Aerospace",
@@ -437,6 +455,12 @@
    "kept": 0
   },
   {
+   "company": "Infleqtion",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Instron",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -549,6 +573,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 25
+  },
+  {
+   "company": "Monarch Quantum",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
   },
   {
    "company": "Moog",
@@ -821,6 +851,12 @@
    "kept": 5
   },
   {
+   "company": "Umbra",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Vermeer",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -894,14 +930,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 211,
-  "non-ME discipline": 743,
-  "not a student req": 27311,
-  "no Summer/Fall 2027": 229,
-  "outside the US": 322,
-  "software / data / AI role": 710,
-  "off-target season in title": 183,
-  "master's/PhD only": 401
+  "no mechanical signal": 209,
+  "non-ME discipline": 739,
+  "not a student req": 27085,
+  "no Summer/Fall 2027": 230,
+  "outside the US": 320,
+  "software / data / AI role": 707,
+  "off-target season in title": 185,
+  "master's/PhD only": 397
  },
  "jobs": [
   {
@@ -3632,7 +3668,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T12:35:04+00:00"
+   "first_seen": "2026-12-18T12:35:04+00:00",
+   "stale": true
   },
   {
    "id": "wd:asml:J-00357865",
@@ -11823,7 +11860,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T12:35:04+00:00"
+   "first_seen": "2026-12-18T12:35:04+00:00",
+   "stale": true
   },
   {
    "id": "ls:cef5d03d-6ca0-4d34-8fe9-e017f393a0c0",
@@ -19379,7 +19417,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T00:31:43+00:00"
+   "first_seen": "2026-12-18T00:31:43+00:00",
+   "stale": true
   },
   {
    "id": "wk:umbra-1:262E83B331",
@@ -19438,7 +19477,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T00:31:43+00:00"
+   "first_seen": "2026-12-18T00:31:43+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.yazaki.com:1379123555",
@@ -51548,7 +51588,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-26T19:00:08+00:00"
+   "first_seen": "2026-11-26T19:00:08+00:00",
+   "stale": true
   },
   {
    "id": "wd:entegris:REQ-15875",
@@ -80181,13 +80222,6 @@
    "reason": "no mechanical signal"
   },
   {
-   "company": "Digital Control",
-   "title": "Accounting Intern",
-   "location": "Kent, Washington, United States",
-   "url": "https://apply.workable.com/j/0E21848D61",
-   "reason": "non-ME discipline"
-  },
-  {
    "company": "DoorDash",
    "title": "Electrical Engineer, Intern - Labs (Summer 2027)",
    "location": "Oakland, CA",
@@ -80347,41 +80381,6 @@
    "location": "San Jose",
    "url": "https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Brand & Experience Intern (Summer 27')",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://apply.workable.com/j/81D80E79CE",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Customer & Product Marketing Intern (Summer 27')",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://apply.workable.com/j/945B71A521",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Demand Generation Intern (Summer 27')",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://apply.workable.com/j/927A4D8D95",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Electrical Engineering Intern (Summer 27')",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://apply.workable.com/j/0419C27B80",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Human Resources Intern (Summer 27')",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://apply.workable.com/j/AD9099E741",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Fab2",
@@ -80987,9 +80986,9 @@
   },
   {
    "company": "Infleqtion",
-   "title": "Summer 2027 QGG Intern",
-   "location": "Louisville, Colorado, United States",
-   "url": "https://apply.workable.com/j/7AB448C2A1",
+   "title": "QGG Intern",
+   "location": "Louisville, KY",
+   "url": "https://apply.workable.com/infleqtion/j/7AB448C2A1/apply",
    "reason": "no mechanical signal"
   },
   {
@@ -82479,15 +82478,15 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "location": "Silver Spring, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
   },
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Silver Spring, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
   },
   {
