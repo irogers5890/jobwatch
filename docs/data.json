@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T13:19:25+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52303321572",
- "scanned": 30835,
+ "generated": "2026-12-28T13:39:12+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52306709234",
+ "scanned": 30798,
  "boards": 386,
  "errors": [
   {
@@ -515,6 +515,12 @@
    "kept": 2
   },
   {
+   "company": "Lockheed Martin",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 16
+  },
+  {
    "company": "MBDA",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -894,14 +900,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 216,
-  "non-ME discipline": 738,
-  "not a student req": 27137,
-  "no Summer/Fall 2027": 226,
-  "outside the US": 320,
-  "software / data / AI role": 708,
-  "off-target season in title": 185,
-  "master's/PhD only": 401
+  "no mechanical signal": 206,
+  "non-ME discipline": 729,
+  "not a student req": 27140,
+  "no Summer/Fall 2027": 228,
+  "outside the US": 319,
+  "software / data / AI role": 701,
+  "off-target season in title": 187,
+  "master's/PhD only": 399
  },
  "jobs": [
   {
@@ -13358,7 +13364,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-23T20:01:52+00:00"
+   "first_seen": "2026-12-23T20:01:52+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5290820007",
@@ -22304,7 +22311,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR115379",
@@ -25342,6 +25350,50 @@
    "stale": true
   },
   {
+   "id": "ls:e2ca2135-6d8b-40f8-bf39-defba60718e1",
+   "listing_only": true,
+   "company": "Lockheed Martin",
+   "title": "Engineering Intern - RMS Core",
+   "location": "Mt Laurel Township, NJ",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+   "posted": "2026-12-25",
+   "body": "Engineering Intern - RMS Core. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 41,
+    "base": 32,
+    "fit": 18,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": 9,
+    "age": 3.6,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-25T20:33:38+00:00"
+  },
+  {
    "id": "wd:asml:J-00358432",
    "title": "Internship - FSE",
    "location": "Dallas, TX, USA, United States of America",
@@ -26208,7 +26260,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5290917007",
@@ -31620,7 +31673,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5290790007",
@@ -40428,7 +40482,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-21T17:08:32+00:00"
+   "first_seen": "2026-12-21T17:08:32+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1461051700",
@@ -42182,7 +42237,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T08:25:41+00:00"
+   "first_seen": "2026-12-18T08:25:41+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1440808500",
@@ -46636,7 +46692,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-22T16:04:42+00:00"
+   "first_seen": "2026-12-22T16:04:42+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1433606100",
@@ -48296,7 +48353,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-22T16:04:42+00:00"
+   "first_seen": "2026-12-22T16:04:42+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1448622600",
@@ -53335,7 +53393,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-21T18:48:40+00:00"
+   "first_seen": "2026-12-21T18:48:40+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1437705000",
@@ -55340,7 +55399,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:29899",
@@ -55391,7 +55451,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:27826",
@@ -55434,7 +55495,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T05:25:20+00:00"
+   "first_seen": "2026-12-18T05:25:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:397066",
@@ -62847,45 +62909,6 @@
    "stale": true
   },
   {
-   "id": "ef:fortive.com:10915",
-   "title": "Contracts Management Intern",
-   "location": "Everett, WA, US",
-   "url": "https://fortive.eightfold.ai/careers/job/893397902177",
-   "posted": "2026-12-01",
-   "body": "Fluke is seeking a highly motivated Contracts Management Intern to support the Commercial Law Team on a strategic legal operations initiative for summer 2027. This role will provide hands-on exposure to commercial contracting, legal operations, project management, and cross-functional collaboration across a global technology organization. Working closely with legal, commercial, product, sales, and operational stakeholders, the intern will assist in efforts to support consistency, scalability, and business objectives. Key Responsibilities Support the planning, coordination, and execution of a strategic legal operations project. Collect, organize, and analyze contractual and business-related documentation from multiple functions and business units. Develop inventories, process maps, dashboards, reports, and other project-management tools to track progress and findings. Conduct legal and business research to support decision-making and operational improvements. Prepare presentations, summaries, and recommendations for legal and business stakeholders. Contribute to the development of process enhancements, standardization initiatives, and other operational improvements identified through the project. Collaborate effectively with cross-functional teams while managing multiple priorities and deadlines. Qualifications Pursuing a bachelor's degree or graduate degree in Law, Business, Legal Operations, or a related discipline, graduating December 2027 or later. Strong analytical, organizational, and project management skills. Excellent written and verbal communication abilities. Demonstrated ability to work independently while collaborating effectively with diverse stakeholders. Proficiency with Microsoft 365 applications, including Excel, PowerPoint, and Teams. Demonstrated ability to thoughtfully leverage AI tools to organize information, analyze large data sets, improve efficiency, and support business decision-making is a plus. Basic understanding of contract law concepts is helpful and preferred. Prior experience in sales, procurement, commercial operations, legal operations, contract administration, or project management is a plus. Fortive Corporation Overview Fortive's essential technology makes the world safer and more productive. We accelerate transformation in high-impact fields like workplace safety, build environments, and healthcare. We are a global industrial technology innovator with a startup spirit. Our forward-looking companies lead the way in healthcare sterilization, industrial safety, predictive maintenance, and other mission-critical solutions. We're a force for progress, working alongside our customers and partners to solve challenges on a global scale, from workplace safety in the most demanding conditions to advanced technologies that help providers focus on exceptional patient care. We are a diverse team 10,000 strong, united by a dynamic, inclusive culture and energized by limitless learning and growth. We use the proven Fortive Business System (FBS) to accelerate our positive impact. At Fortive, we believe in you. We believe in your potential\u2014your ability to learn, grow, and make a difference. At Fortive, we believe in us. We believe in the power of people working together to solve problems no one could solve alone. At Fortive, we believe in growth. We're honest about what's working and what isn't, and we never stop improving and innovating. Fortive: For you, for us, for growth. About Fluke Fluke is leading the world in creating software, test tools and technology that will support customers today and in the future. We are a customer-obsessed market leader with a strong reputation for reliability, quality and safety.A wholly owned subsidiary of Fortive Corporation (www.fortive.com), Fluke is a global corporation headquartered in the greater Seattle area. Driven by the successful Fortive Business System, Fluke offers the passion of a startup with the resources of a Fortune 500 company. We are focused on the growth of our individual employees, teams and the Fluke brand. We Are an Equal Opportunity Employer. Fortive Corporation and all Fortive Companies are proud to be equal opportunity employers. We value and encourage diversity and solicit applications from all qualified applicants without regard to race, color, national origin, religion, sex, age, marital status, disability, veteran status, sexual orientation, gender identity or expression, or other characteristics protected by law. Fortive and all Fortive Companies are also committed to providing reasonable accommodations for applicants with disabilities. Individuals who need a reasonable accommodation because of a disability for any part of the employment application process, please contact us at applyassistance@fortive.com. Pay Range The hourly range for this position (in local currency) is $20-$40/hour.. Base pay offered may vary depending on various factors, including, but not limited to: job-related knowledge; skills; experience; and other eligibility factors such as geographic location. The Total Rewards package includes competitive base pay and an opportunity to enroll in a variety of benefit programs, generally including health insurance, flexible spending accounts, health savings accounts, retirement savings plans, life and disability insurance programs, and several programs that provide for both paid and unpaid time away from work.",
-   "season": "ok",
-   "company": "Fortive",
-   "src": "Fortive",
-   "score": {
-    "total": 17,
-    "base": 17,
-    "fit": 4,
-    "loc": 0,
-    "traj": 13,
-    "pay": 0,
-    "rate": [
-     20.0,
-     40.0
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 27.6,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: inventor",
-      4
-     ],
-     [
-      "pay $30/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-01T02:23:37+00:00"
-  },
-  {
    "id": "ef:fortive.com:11627",
    "title": "Service Intern",
    "location": "SG",
@@ -62927,6 +62950,45 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ef:fortive.com:10915",
+   "title": "Contracts Management Intern",
+   "location": "Everett, WA, US",
+   "url": "https://fortive.eightfold.ai/careers/job/893397902177",
+   "posted": "2026-12-01",
+   "body": "Fluke is seeking a highly motivated Contracts Management Intern to support the Commercial Law Team on a strategic legal operations initiative for summer 2027. This role will provide hands-on exposure to commercial contracting, legal operations, project management, and cross-functional collaboration across a global technology organization. Working closely with legal, commercial, product, sales, and operational stakeholders, the intern will assist in efforts to support consistency, scalability, and business objectives. Key Responsibilities Support the planning, coordination, and execution of a strategic legal operations project. Collect, organize, and analyze contractual and business-related documentation from multiple functions and business units. Develop inventories, process maps, dashboards, reports, and other project-management tools to track progress and findings. Conduct legal and business research to support decision-making and operational improvements. Prepare presentations, summaries, and recommendations for legal and business stakeholders. Contribute to the development of process enhancements, standardization initiatives, and other operational improvements identified through the project. Collaborate effectively with cross-functional teams while managing multiple priorities and deadlines. Qualifications Pursuing a bachelor's degree or graduate degree in Law, Business, Legal Operations, or a related discipline, graduating December 2027 or later. Strong analytical, organizational, and project management skills. Excellent written and verbal communication abilities. Demonstrated ability to work independently while collaborating effectively with diverse stakeholders. Proficiency with Microsoft 365 applications, including Excel, PowerPoint, and Teams. Demonstrated ability to thoughtfully leverage AI tools to organize information, analyze large data sets, improve efficiency, and support business decision-making is a plus. Basic understanding of contract law concepts is helpful and preferred. Prior experience in sales, procurement, commercial operations, legal operations, contract administration, or project management is a plus. Fortive Corporation Overview Fortive's essential technology makes the world safer and more productive. We accelerate transformation in high-impact fields like workplace safety, build environments, and healthcare. We are a global industrial technology innovator with a startup spirit. Our forward-looking companies lead the way in healthcare sterilization, industrial safety, predictive maintenance, and other mission-critical solutions. We're a force for progress, working alongside our customers and partners to solve challenges on a global scale, from workplace safety in the most demanding conditions to advanced technologies that help providers focus on exceptional patient care. We are a diverse team 10,000 strong, united by a dynamic, inclusive culture and energized by limitless learning and growth. We use the proven Fortive Business System (FBS) to accelerate our positive impact. At Fortive, we believe in you. We believe in your potential\u2014your ability to learn, grow, and make a difference. At Fortive, we believe in us. We believe in the power of people working together to solve problems no one could solve alone. At Fortive, we believe in growth. We're honest about what's working and what isn't, and we never stop improving and innovating. Fortive: For you, for us, for growth. About Fluke Fluke is leading the world in creating software, test tools and technology that will support customers today and in the future. We are a customer-obsessed market leader with a strong reputation for reliability, quality and safety.A wholly owned subsidiary of Fortive Corporation (www.fortive.com), Fluke is a global corporation headquartered in the greater Seattle area. Driven by the successful Fortive Business System, Fluke offers the passion of a startup with the resources of a Fortune 500 company. We are focused on the growth of our individual employees, teams and the Fluke brand. We Are an Equal Opportunity Employer. Fortive Corporation and all Fortive Companies are proud to be equal opportunity employers. We value and encourage diversity and solicit applications from all qualified applicants without regard to race, color, national origin, religion, sex, age, marital status, disability, veteran status, sexual orientation, gender identity or expression, or other characteristics protected by law. Fortive and all Fortive Companies are also committed to providing reasonable accommodations for applicants with disabilities. Individuals who need a reasonable accommodation because of a disability for any part of the employment application process, please contact us at applyassistance@fortive.com. Pay Range The hourly range for this position (in local currency) is $20-$40/hour.. Base pay offered may vary depending on various factors, including, but not limited to: job-related knowledge; skills; experience; and other eligibility factors such as geographic location. The Total Rewards package includes competitive base pay and an opportunity to enroll in a variety of benefit programs, generally including health insurance, flexible spending accounts, health savings accounts, retirement savings plans, life and disability insurance programs, and several programs that provide for both paid and unpaid time away from work.",
+   "season": "ok",
+   "company": "Fortive",
+   "src": "Fortive",
+   "score": {
+    "total": 17,
+    "base": 17,
+    "fit": 4,
+    "loc": 0,
+    "traj": 13,
+    "pay": 0,
+    "rate": [
+     20.0,
+     40.0
+    ],
+    "rate_src": "stated",
+    "fresh": 0,
+    "age": 27.6,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "pay $30/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-01T02:23:37+00:00"
   },
   {
    "id": "ef:fortive.com:11036",
@@ -63370,7 +63432,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:24078",
@@ -63417,7 +63480,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42619",
@@ -66265,7 +66329,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1450306500",
@@ -67177,7 +67242,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T20:19:48+00:00"
+   "first_seen": "2026-12-17T20:19:48+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394338",
@@ -80823,97 +80889,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Aviation Management Intern",
-   "location": "Lexington, KY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Non-Technical - N3",
-   "location": "Sunnyvale, CA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical",
-   "location": "Herndon, VA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Jupiter, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Greenville, SC, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478567870",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Eagan, MN, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Orlando, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478430354",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Contracts Intern",
-   "location": "Sunnyvale, CA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Electrical Engineering (Electronics) Intern",
-   "location": "Orlando, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Global Supply Chain - Intern",
-   "location": "Colorado Springs, CO, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012760",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Multifunctional IS Analyst - Intern",
-   "location": "Eielson AFB, AK, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Subcontract Administrator - Intern",
-   "location": "Owego, NY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Technical Engineering - Intern",
-   "location": "Beaufort, SC, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477103414",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Lucid Motors",
    "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
    "location": "Newark, CA",
@@ -81135,13 +81110,6 @@
    "title": "Construction Project Management INTERN",
    "location": "Santiago de Quer\u00e9taro, Qro., MX",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
    "reason": "non-ME discipline"
   },
   {
