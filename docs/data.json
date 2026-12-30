@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T02:19:19+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52661749625",
- "scanned": 30748,
+ "generated": "2026-12-30T02:39:24+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52664508299",
+ "scanned": 30674,
  "boards": 388,
  "errors": [
   {
@@ -249,6 +249,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 3
+  },
+  {
+   "company": "Dell Technologies",
+   "board": "oracle",
+   "error": "failed after 3 tries: <urlopen error timed out>",
+   "kept": 0
   },
   {
    "company": "Dexcom",
@@ -549,6 +555,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 25
+  },
+  {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
   },
   {
    "company": "Moog",
@@ -894,14 +906,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 221,
-  "non-ME discipline": 729,
-  "not a student req": 27094,
-  "no Summer/Fall 2027": 225,
-  "outside the US": 322,
-  "software / data / AI role": 703,
-  "off-target season in title": 185,
-  "master's/PhD only": 379
+  "no mechanical signal": 213,
+  "non-ME discipline": 723,
+  "not a student req": 27096,
+  "no Summer/Fall 2027": 219,
+  "outside the US": 314,
+  "software / data / AI role": 717,
+  "off-target season in title": 177,
+  "master's/PhD only": 323
  },
  "jobs": [
   {
@@ -7991,65 +8003,6 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
-   "id": "sf:careers.yazaki.com:1379129455",
-   "title": "Intern, General Engineer, Product Design",
-   "location": "",
-   "url": "https://careers.yazaki.com/job/Canton-Intern%2C-General-Engineer%2C-Product-Design-MI/1379129455/",
-   "posted": "2026-12-29",
-   "body": "> Yazaki is a global leader in the research, development, and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer globally, and we've strived to maintain strategic and stable growth throughout our 84-year history. Today, we're looking for energetic people with the potential to perform and the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Location: Canton, MI, USA Company Description Yazaki is a global leader in the research, development and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer in the world, and we've strived to maintain strategic and stable growth throughout our 83-year history. Today, we're on the lookout for energetic people with the potential to perform, as well as the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Yazaki Culture Here at Yazaki, we foster a culture that embodies the Yazaki Spirit: Fortitude, Service Mindset and Foresight. We are goal driven with a high level of perseverance and ability to adapt as we engage with each other and our customers. We connect with each other to help our partners succeed while holding ourselves and others accountable. We work to make the complex simple seeing around corners to anticipate the needs of our internal and external customers. What we are looking for: Yazaki is looking for a motivated Summer Intern to join our Product Design team in Canton, MI. The ideal candidate thrives in a collaborative, results-oriented environment and is eager to make meaningful contributions to the organization. This internship runs full-time from May 10, 2027 to August 13, 2027. What you will be doing: Project Work : As a Product Design Intern, you will contribute to a variety of hands-on and analytical projects. The summer project for 2027 will be supporting design efficiency improvement through bookshelf expansion. This includes creating a tool for lessons learned checklist and possibly design change impact assessment process. Other tasks may include benchmarking studies, creating hand-modified or 3D-printed mock-ups, developing CAD models and drawings, conducting Instron mechanical testing, or supporting validation activities. Success Metrics: Your internship will be considered successful if you actively integrate into the team, demonstrate initiative in understanding project requirements, and effectively communicate your design solutions. By the end of the summer, you should have completed the creation of the lessons learned checklist, including training on how to utilize the tool. We expect you to have gained skills, knowledge or experience in the following areas: Visualizing and portraying your ideas to others. Industry-standard CAD software and engineering design practices. Mechanical design principles, GD&T, engineering drawings, and documentation control processes. Product development lifecycle, from concept through validation and release. Cross-functional engineering environment. Collaboration: You will be part of the Mechanical Design team and collaborate closely with cross-functional groups including Electrical Design, Program Management, Systems Design, Software Design, and Validation teams. What you will bring to the table: Education: Enrollment in a 4-year degree program at an accredited institution during the internship period. Relevant Background: Degree/experience related to the position (e.g., [Mechanical, Electrical, Material Science, Aerospace]). Mechanical Engineering is preferred. Academic Standing: A minimum cumulative GPA of 3.0. Commitment : Availability to work full-time (40 hours per week) for at least 10 weeks between May 10, 2027, and August 13, 2027 Technical Skills : Proficiency in Microsoft Office suite. At least some exposure to 3D CAD. Catia or Solidworks is preferred. Understanding of engineering drawings. Some experience with drafting. Effective visualization, and communication skills. Problem-Solving Skills : Strong analytical and critical-thinking abilities. What we can provide you: A glimpse into your full potential Hands-on, practical experience Direct exposure to and mentorship from industry experts Opportunities to expand and strengthen your professional network A supportive and safe environment to learn and grow Competitive pay Yazaki North America is committed to providing equal employment opportunities for all persons regardless of race, color, religion, sex, age, marital status, national origin, disability, handicap, veteran status, or other legally protected status or characteristic. Equal opportunity extends to all aspects of the employment relationship. Yazaki North America complies with federal and state equal employment opportunity laws and strives to keep the workplace free from all forms of harassment. <span",
-   "season": "ok",
-   "company": "Yazaki",
-   "src": "Yazaki",
-   "score": {
-    "total": 64,
-    "base": 52,
-    "fit": 41,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 12,
-    "age": 1.1,
-    "age_basis": "posted",
-    "tier": "A",
-    "why": [
-     [
-      "title: product design",
-      14
-     ],
-     [
-      "body: gd&t",
-      8
-     ],
-     [
-      "body: engineering drawings",
-      6
-     ],
-     [
-      "body: product design",
-      6
-     ],
-     [
-      "body: solidworks",
-      4
-     ],
-     [
-      "body: drawings",
-      3
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "sf:corningjobs.corning.com:1459066100",
    "title": "Process Engineer Intern, OCS Shanghai",
    "location": "",
@@ -9917,7 +9870,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:592206",
@@ -28497,6 +28451,65 @@
    "stale": true
   },
   {
+   "id": "ef:qualcomm.com:3100898",
+   "title": "Mixed Signal Mask Layout Engineering Intern",
+   "location": "Tijuana, B.C., MX",
+   "url": "https://careers.qualcomm.com/careers/job/446722688335",
+   "posted": "2026-12-14",
+   "body": "Company: QUALCOMM SEMICONDUCTORES Y SISTEMAS AVANZADOS DE BAJA CALIFORNIA Job Area: Interns Group, Interns Group > Interim Intern Qualcomm Overview: Qualcomm is a company of inventors that unlocked 5G ushering in an age of rapid acceleration in connectivity and new possibilities that will transform industries, create jobs, and enrich lives. But this is just the beginning. It takes inventive minds with diverse skills, backgrounds, and cultures to transform 5Gs potential into world-changing technologies and products. This is the Invention Age - and this is where you come in. General Summary: About Qualcomm Qualcomm relentlessly innovates transforming businesses, enriching lives and fortifying societies. Our solutions are pivotal in crafting a smarter, interconnected world. Building on our nearly 40-year history of era-defining technology breakthroughs, we deliver leading-edge AI, high performance, lower-power computing, and unrivaled connectivity. We\u2019re proud to be the partner of choice to many of the world\u2019s largest enterprises. Together with our ecosystem partners, we enable next-generation digital transformation. At Qualcomm, we are engineering human progress. Join Us in Shaping the Future At Qualcomm, we're committed to engineering human progress by delivering intelligent computing everywhere. We're passionate about harnessing the power of technology to transform industries and improve lives. Our early career programs offer limitless opportunities for growth, mentorship, and meaningful work. By joining our team, you'll be part of a community that's pushing the boundaries of what's possible in AI, computing, and connectivity. With a global footprint spanning over 30 countries, you'll have the chance to collaborate with diverse talent and contribute to projects that are shaping the future of technology. Role Overview Develop block level layouts of advanced node custom Mixed-Signal analog IP designs for Smartphones, and other wireless consumer electronic devices. - Create, verify, and revise IP designs utilizing effective analog layout principals, such as device matching, minimization of parasitic, isolation techniques, and latchup. Proficiency in the use of Cadence VXL and Calibre verification tools. - Maintain layout database utilizing Design Management software. - Engage with the engineering design team to understand design concepts, constraints, and milestones. Concisely and accurately report design status to the layout and engineering team; track schedules. - Proactively and independently solve design and PDK issues; clearly communicate solutions to the layout and engineering team. - Demonstrate effective communication and teamwork; work efficiently as part of an international team. Minimum Qualifications Currently enrolled in a bachelor\u2019s degree program in computer engineering, computer science, electrical engineering, or a related field Preferred Qualifications: Academic and/or project experience Qualcomm\u2019s Internship Program Our interns join world-class teams to help define and build what is next for mobility and the world. You\u2019ll be paired with a mentor with visibility to your project and team, receive support from your manager, and have access to the entire Qualcomm employee community to ensure your success. To round out your summer internship, we host professional development workshops, social events, cross-functional speaker sessions, and an executive speaker series. In addition to competitive hourly pay and accrued vacation time, you will receive relocation coverage and furnished housing accommodations for the duration of your internship. Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail myhr.support@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers .",
+   "season": "unstated",
+   "company": "Qualcomm",
+   "src": "Qualcomm",
+   "score": {
+    "total": 38,
+    "base": 35,
+    "fit": 16,
+    "loc": 0,
+    "traj": 17,
+    "pay": 2,
+    "rate": [
+     26.25,
+     49.69
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 16.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: inventor",
+      4
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "est. pay $38/hr",
+      2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
    "id": "wd:globalhr:01889105",
    "title": "Systems Engineering Intern (Summer 2027) - Onsite",
    "location": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105, United States of America",
@@ -34374,7 +34387,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01873971",
@@ -36994,6 +37008,69 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:21703",
+   "title": "College Student - Technical - N3",
+   "location": "Eagan, MN, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620",
+   "posted": "2026-12-17",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. We place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Our people are some of the greatest minds in the industry and they make Lockheed Martin a great place to work. We provide diverse career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life in and outside of work. Are you an emerging engineering generalist? As a Research Engineer Intern at Spectrum Systems Laboratory (SSL) in Eagan, MN, your day-to-day responsibilities vary based on the needs of our programs. We pride ourselves in the flexibility we give to our engineers to pursue research that is of interest to them and give opportunities for engineers to grow and learn about what others in the lab are doing. Interested candidates must have ability to obtain a security clearance. Based on our current needs, your skills and the skills you wish to acquire, you could be tasked with any of the following: \u2022 The design, code and test of software for digital and RF/analog advanced state-of-the-art receivers, transmitters, and antennas \u2022 Architecting and implementing data engineering pipelines in support of automated analysis of machine learning, sensor processing, and target tracking research prototypes over large data sets. \u2022 Utilize fundamentals to analyze, debug, and integrate RF processing and target tracking software. \u2022 Lead and/or support research projects to innovate and provide new/novel solutions for novel problems. \u2022 Participate in large-scale field tests where our systems are tested on the ground, at sea, and in the air on commercial or military assets. Basic Qualifications \u2022 Pursuing a degree in aerospace engineering, electrical engineering, computer science, physics, or equivalent \u2022 Experience in one or more of the following areas: - Software development or scientific computing (Python and/or C/C++ preferred) - Data analysis and visualization (MATLAB, Python, Excel, or similar tools) - CAD, rapid prototyping, microcontrollers, or experimental hardware - Digital signal processing, FPGA development, or digital design \u2022 Good team working, communication, and collaboration skills Desired Skills Desired skills could include the following: Software/Algorithms \u2022 Python or MATLAB for data analysis, automation, modeling, or visualization \u2022 Familiarity with machine learning algorithms, sensor processing, or data pipelines \u2022 Interest in modern wireless communication techniques and protocols Embedded/Hardware \u2022 CAD design and prototyping experience (e.g., SolidWorks, 3D printing, or related tools) \u2022 Experience with experimental hardware, laboratory measurements, or test equipment \u2022 Familiarity with microcontrollers, embedded C/C++, software-defined radios, RF test equipment, or RF circuit design \u2022 Background in physics, materials characterization, aerospace systems, or related hands-on research Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 32,
+    "base": 29,
+    "fit": 20,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 13.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: rapid prototyping",
+      5
+     ],
+     [
+      "body: 3d printing",
+      4
+     ],
+     [
+      "body: prototype",
+      4
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
    "id": "wd:micron:JR114108",
@@ -41816,6 +41893,61 @@
     ]
    },
    "first_seen": "2026-11-19T17:30:39+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:28679",
+   "title": "College Student - Technical - Summer Intern",
+   "location": "Huntsville, AL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478265895",
+   "posted": "2026-12-18",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. As a student intern, you will perform assignments/tasks associated with Mechanical Engineering Design during summer term while enrolled in an accredited degree program. Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications Pursuing a Bachelor degree in Engineering or Technical related discipline. Proficient with Microsoft Office Suite Must be US Citizen Ability to obtain DoD Secret Clearance. However, not required to start. Desired Skills Knowledgeable of general mechanical design principles Proficiency or experience with AutoCAD, CREO, Solid Works, or other related CAD software. Knowledgeable of engineering materials Ability to interpret complex engineering drawings Basic Knowledge of Geometric Dimensioning Tolerancing (GD&T) Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 29,
+    "base": 26,
+    "fit": 17,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 12.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: gd&t",
+      8
+     ],
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "body: creo",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-18T08:25:41+00:00"
   },
   {
    "id": "sf:careers.ll.mit.edu:1440808500",
@@ -59409,6 +59541,45 @@
    "first_seen": "2026-12-29T09:57:39+00:00"
   },
   {
+   "id": "ef:lockheedmartin.com:31298",
+   "title": "College Student - Technical - N3",
+   "location": "Greenville, SC, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478567870",
+   "posted": "2026-12-16",
+   "body": "Standard Job Description At Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. This is a place for engineers, scientists, and problem-solvers who are ready to engage deeply, think critically, and build with purpose. You will not just launch a career. You will be part of something bigger. This is where the best are built. Lockheed Martin Aeronautics is seeking a 2027 Summer Intern Quality Engineer. In this role, you will support the Supplier Quality Management organization by performing root cause corrective action activities, and driving continuous improvement initiatives across the supply base to address supplier quality issues. The successful candidate will have experience and/or knowledge of of root cause corrective action methods, and/or other quality science tools. Must be a US Citizen. This position is located at a facility that requires special access. Basic Qualifications Pursuing a Bachelor's degree in Systems Engineering, Mechanical Engineering, Industrial Engineering or related Engineering discipline. Experience and/or knowledge of root cause corrective action methods, and/or other quality science tools. Experience and/or knowledge in blueprint/specifications reading and interpretation. Excellent written and verbal communication skills. Proficiency with Microsoft Office. Desired Skills Experience with manufacturing processes or facilities. Familiar with aerospace industry practices, production environments, and engineering processes. Ability to work in a collaborative and team-based environment. Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "ok",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 19,
+    "base": 16,
+    "fit": 7,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 14.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: root cause",
+      7
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
    "id": "sf:careers.ll.mit.edu:1441840000",
    "title": "Summer Research Program Intern 2027, Laser Technology & Applications (Group 08-82)",
    "location": "",
@@ -62989,7 +63160,7 @@
     "traj": 13,
     "pay": -2,
     "rate": [
-     20.15,
+     20.14,
      31.67
     ],
     "rate_src": "company",
@@ -63004,6 +63175,53 @@
      ],
      [
       "est. pay $26/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:24078",
+   "title": "College Student - Technical - Intern",
+   "location": "Mt Laurel Township, NJ, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477727966",
+   "posted": "2026-12-17",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Facilities Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Typically considered a Senior.By bringing together people that use their passion for purposeful innovation, at Lockheed Martin we keep people safe and solve the world's most complex challenges. Our people are some of the greatest minds in the industry and truly make Lockheed Martin a great place to work. With our employees as our priority, we provide diverse career opportunities designed to propel development and boost agility. Our flexible schedules, competitive pay, and comprehensive benefits enable our employees to live a healthy, fulfilling life at and outside of work. At Lockheed Martin, we place an emphasis on empowering our employees by fostering innovation, integrity, and exemplifying the epitome of corporate responsibility. Your Mission is Ours. Lockheed Martin Rotary & Mission Systems is seeking a System Engineer (Combat) - Intern.In this role you will contribute to design, analysis, implementation, test and integration of mission critical software. The successful candidate will have knowledge or experience in System Engineering of Weapons Control Systems product supporting Ballistic Missile Defense (BMD) and Anti-Air Warfare (AAW) programs to meet cost and schedule. In this role you will, develop fire control, track filtering, guidance, engagement planning, and coordinate system alignment algorithms by performing design trades and simulating algorithms. Responsible for development of requirements using SysML diagrams and constructs. Must be a US Citizen. This position will require a government security clearance. This position is located at a facility that requires special access. Basic Qualifications \u2022 Pursuing a Bachelor's degree in System Engineering, Electrical Engineering, Aerospace Engineering, Mechanical Engineering, Computer Science, Computer Engineering, Mathematics, Physics or equivalent. Experience with use of Unix/Linux, C++, Java, MATLAB, and/or Python \u2022 Must be a US Citizen.; This position will require a government security clearance. Desired Skills \u2022 Experience Git and/or GitLab \u2022 Experience in Model Based Engineering (MBSE) and associated tools (e.g., Rhapsody, Cameo) \u2022 Demonstrate strong analytical and problem solving skills through the understanding and use of math and physics \u2022 Experience in Agile workflow environment Pay Information Full-Time Salary Range: $22.66 - $31.67 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 17,
+    "base": 14,
+    "fit": 3,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     22.66,
+     31.67
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 13.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $27/hr",
       -2
      ],
      [
@@ -64340,49 +64558,6 @@
     ]
    },
    "first_seen": "2026-11-20T21:40:55+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:31474",
-   "title": "Systems Safety Engineer Intern",
-   "location": "Grand Prairie, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478573697",
-   "posted": "2026-12-17",
-   "body": "",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 16,
-    "base": 13,
-    "fit": 2,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     20.15,
-     31.67
-    ],
-    "rate_src": "company",
-    "fresh": 3,
-    "age": 13.1,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "est. pay $26/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T20:19:48+00:00"
   },
   {
    "id": "sf:careers.ll.mit.edu:1437408800",
@@ -66614,11 +66789,11 @@
   },
   {
    "id": "lv:hermeus:9229aa88-f54d-4ecd-85ee-b31f53b4207d",
-   "title": "Mission Systems Engineering Intern - Spring/Summer 2027",
+   "title": "Mission Systems Engineering Intern - Summer 2027",
    "location": "Atlanta, GA",
    "url": "https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d",
    "posted": "2026-09-03",
-   "body": "Hermeus is a venture-backed defense aviation company reclaiming the lost art of rapid iterative prototyping to build the fastest aircraft in the world today. By prioritizing relentless hardware iteration, we deliver high-speed systems at the pace of the modern battlefield. We work with the Department of War to provide the high-speed capabilities our nation and its allies need to maintain a durable, asymmetric advantage. About the Team: The Mission Systems Engineering Team develops and integrates the hardware and software that enable Hermeus aircraft to execute missions. As a Mission Systems Engineering Intern, you will work across avionics, software, communications, and system integration to help build, test, and troubleshoot mission capabilities. This role is ideal for someone with a strong mix of hands-on hardware experience and software development skills. Spring: Around 16 weeks (January - April) Summer: Around 12 weeks (May - August)",
+   "body": "Hermeus is a venture-backed defense aviation company reclaiming the lost art of rapid iterative prototyping to build the fastest aircraft in the world today. By prioritizing relentless hardware iteration, we deliver high-speed systems at the pace of the modern battlefield. We work with the Department of War to provide the high-speed capabilities our nation and its allies need to maintain a durable, asymmetric advantage. About the Team: The Mission Systems Engineering Team develops and integrates the hardware and software that enable Hermeus aircraft to execute missions. As a Mission Systems Engineering Intern, you will work across avionics, software, communications, and system integration to help build, test, and troubleshoot mission capabilities. This role is ideal for someone with a strong mix of hands-on hardware experience and software development skills. Summer: Around 12 weeks (May - August)",
    "season": "ok",
    "company": "Hermeus",
    "src": "Hermeus",
@@ -66746,6 +66921,49 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "ef:lockheedmartin.com:31474",
+   "title": "Systems Safety Engineer Intern",
+   "location": "Grand Prairie, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478573697",
+   "posted": "2026-12-17",
+   "body": "Standard Job Description Performs assignments in technical/engineering organizations (e.g., Electronics Engineering, Software Engineering, Systems Engineering, Manufacturing Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program. Basic Qualifications \u2022 Pursuing Bachelor\u2019s degree from an accredited college in an engineering discipline with a preference in systems engineering \u2022 Strong written and oral communication skills \u2022 Ability to make formal presentations to groups \u2022 Interacts well in a team atmosphere with engineers, suppliers, program managers and customers \u2022 Ability to obtain a DoD Secret security clearance Desired Skills \u2022 Experienced with MS Office applications including high level of proficiency with Access and Excel \u2022 Candidate should be a self-starter capable of performing tasks with little direction \u2022 Effective analytical problem solving skills, the ability to perform detail-oriented work with a high degree of accuracy \u2022 Able to learn and work with System Safety specific software tools \u2022 Familiarity with System Safety hazard analyses or Human Factors analyses Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 14,
+    "base": 11,
+    "fit": 2,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 13.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T20:19:48+00:00"
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394338",
@@ -68153,6 +68371,49 @@
     ]
    },
    "first_seen": "2026-12-21T13:28:08+00:00"
+  },
+  {
+   "id": "ef:lockheedmartin.com:30223",
+   "title": "College Student - Technical - N3",
+   "location": "Jupiter, FL, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
+   "posted": "2026-12-17",
+   "body": "Standard Job Description Software Intern with Network Administration Capability We are looking for a highly motivated intern to support the development and maintenance of the Sikorsky Flight Test environment. Partnering closely with senior engineers, the intern will obtain hands\u2011on experience building and maintaining flight\u2011critical software and the supporting infrastructure that ensures safe, repeatable test operations. Key Responsibilities Assist in the design, development, and testing of flight\u2011test applications, data\u2011acquisition tools, and real\u2011time monitoring systems. Contribute to documentation, configuration management, and version\u2011control activities for flight\u2011test software releases. Perform routine maintenance, debugging, and updates to software and hardware. Support test\u2011day operations by troubleshooting issues, and monitoring system health. This internship offers a unique opportunity to contribute to cutting\u2011edge flight\u2011test technology while developing the technical expertise required for a career in software engineering. Basic Qualifications Currently pursuing a bachelor\u2019s degree in Computer Science, Computer/Software Engineering, Network Engineering, Information Technology or a related field. Solid programming fundamentals (C/C++, Java, or Python) and standard software development lifecycle practices. Familiarity with networking concepts, operating systems. Strong analytical abilities, attention to detail, and effective written/oral communication skills. Desired Skills Familiarity with containerization. Experience (academic projects or personal work) with web, desktop, or low-level packet processing software development and tools. Knowledge of version\u2011control systems (e.g., Git) and collaborative development workflows. Exposure to Windows and Linux/UNIX. Pay Information Full-Time Salary Range: $20.14 - $28.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 13,
+    "base": 10,
+    "fit": 1,
+    "loc": 0,
+    "traj": 13,
+    "pay": -4,
+    "rate": [
+     20.14,
+     28.15
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 13.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: python",
+      4
+     ],
+     [
+      "season not stated",
+      -3
+     ],
+     [
+      "pay $24/hr",
+      -4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "gh:lucidmotors:5306660007",
@@ -80284,44 +80545,9 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "College Student - Technical - Intern",
-   "location": "Mt Laurel Township, NJ, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477727966",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Jupiter, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Greenville, SC, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478567870",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Eagan, MN, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "College Student - Technical - N3",
    "location": "Orlando, FL, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478430354",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - Summer Intern",
-   "location": "Huntsville, AL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478265895",
    "reason": "no mechanical signal"
   },
   {
@@ -80344,6 +80570,13 @@
    "location": "Eielson AFB, AK, US",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
    "reason": "no mechanical signal"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Subcontract Administrator - Intern",
+   "location": "Owego, NY, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
+   "reason": "non-ME discipline"
   },
   {
    "company": "Lockheed Martin",
@@ -80553,48 +80786,6 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
@@ -80917,6 +81108,13 @@
    "title": "FY27 Intern - Business Development/Sales intern - Colombia Remote",
    "location": "CO; Remote",
    "url": "https://careers.qualcomm.com/careers/job/446719378698",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
+   "location": "Tijuana, B.C., MX",
+   "url": "https://careers.qualcomm.com/careers/job/446722688529",
    "reason": "non-ME discipline"
   },
   {
@@ -82052,13 +82250,6 @@
    "location": "New York",
    "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
    "reason": "non-ME discipline"
-  },
-  {
-   "company": "Wabtec",
-   "title": "Intern",
-   "location": "Shanghai, SD, cn",
-   "url": "https://jobs.smartrecruiters.com/wabtec/3743990017617266",
-   "reason": "no mechanical signal"
   },
   {
    "company": "Wabtec",
