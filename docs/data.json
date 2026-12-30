@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T15:49:54+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52784711899",
- "scanned": 30660,
+ "generated": "2026-12-30T16:09:44+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52788330837",
+ "scanned": 30743,
  "boards": 388,
  "errors": [
   {
@@ -551,12 +551,6 @@
    "kept": 25
   },
   {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 2
-  },
-  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -900,14 +894,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 212,
-  "non-ME discipline": 722,
+  "no mechanical signal": 214,
+  "non-ME discipline": 730,
   "not a student req": 27058,
-  "no Summer/Fall 2027": 225,
+  "no Summer/Fall 2027": 229,
   "outside the US": 324,
-  "software / data / AI role": 717,
+  "software / data / AI role": 709,
   "off-target season in title": 185,
-  "master's/PhD only": 324
+  "master's/PhD only": 398
  },
  "jobs": [
   {
@@ -9960,7 +9954,7 @@
     ],
     "rate_src": "stated",
     "fresh": 0,
-    "age": 29.6,
+    "age": 29.7,
     "age_basis": "posted",
     "tier": "B",
     "why": [
@@ -9986,8 +9980,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "wd:philips:592206",
@@ -34473,7 +34466,7 @@
     ],
     "rate_src": "company",
     "fresh": 6,
-    "age": 9.6,
+    "age": 9.7,
     "age_basis": "posted",
     "tier": "C",
     "why": [
@@ -34491,8 +34484,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "wd:globalhr:01873971",
@@ -38770,6 +38762,57 @@
    },
    "first_seen": "2026-10-14T01:17:06+00:00",
    "stale": true
+  },
+  {
+   "id": "or:fa-euwp-saasfaprod1:397857",
+   "title": "Intern-Undergraduate",
+   "location": "Rochester, MN, United States",
+   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397857",
+   "posted": "2026-12-30",
+   "body": "The primary purpose of the Undergraduate Internship is to provide an intern with relevant field experiences in their chosen field of study. One or more mentors will be assigned to the intern to provide instruction, guidance and to assess performance. The intern is responsible for observing the functions and processes of the assigned work unit. In addition, the intern may be given selected work assignments to reinforce the learning experience, to assess the performance levels and to provide benefit to the work unit. The intern will be responsible for completing all internship-related assignments and reports for both Mayo and the participating educational facility. The duration and timing of the internship will be arranged with the intern and the sponsoring educational facility. Placement in our internship program does not provide financial assistance with relocation, housing, or transportation. Interns must pass a pre-employment drug test and criminal background check. This is a 12-week summer program with a target start date of May 24th The incumbent must be enrolled in an undergraduate degree program from an accredited college or university and actively registered for coursework in the current or academic term. Proof of enrollment in classes (e.g., enrollment verification, class schedule, or official documentation from the institution) is required and will be verified prior to the start date. The internship would occur after the student has taken most of the courses required by the degree program. This internship is open to individuals who are authorized to work in the United States and can remain authorized throughout the internship without the need for Mayo Clinic sponsorship now or in the future, such as U.S. citizens, U.S. nationals, lawful permanent residents, refugees, or asylees.",
+   "season": "unstated",
+   "company": "Mayo Clinic",
+   "src": "Mayo Clinic",
+   "score": {
+    "total": 31,
+    "base": 19,
+    "fit": 8,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.7,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "wd:ngc:R10262501",
@@ -46893,12 +46936,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "gh:rocketlab:7990272003",
+   "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
-   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Chantilly, Virginia, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
+   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Tuscon, Arizona, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
    "season": "ok",
    "company": "Rocket Lab",
    "src": "Rocket Lab",
@@ -46952,12 +46995,12 @@
    "first_seen": "2026-10-13T02:04:57+00:00"
   },
   {
-   "id": "gh:rocketlab:7990270003",
+   "id": "gh:rocketlab:7990272003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
-   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Tuscon, Arizona, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
+   "body": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. As a Systems Engineering Intern based at Rocket Lab\u2019s site in Chantilly, Virginia, you will have the opportunity to support subsystem/system development testing and verification. This Systems Engineering team helps develop and execute to the technical baseline across all programs. WHAT YOU\u2019LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your knowledge and grow your skills both technically and professionally Work with a fast-paced group of professionals to apply engineering and industry concepts to solve real challenges Attend frequent 1:1\u2019s with mentors and supervisors to facilitate success and learning while providing progress updates Enjoy tech talks and network with other interns and employees through social and professional events YOU\u2019LL BRING THESE QUALIFICATIONS Ideal candidates will thrive in ambiguity and are excited to work in small, high-performing teams that are focused on continued learning and growth. Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects without supervision, and your ability to successfully collaborate across teams to deliver results. Must be enrolled in a bachelor\u2019s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one semester of school remaining post internship GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) THESE QUALIFICATIONS WOULD BE NICE TO HAVE GPA of 3.5 or above 6+ months of applied engineering experience (internship, laboratory, and personal/team project experience is applicable) Familiarity with optics Solidworks experience Cameo experience JAMA experience Proficient with Microsoft Office (Excel) ADDITIONAL REQUIREMENTS Able to work full-time, on-site for a minimum of 12 consecutive weeks beginning May or June 2027 COMPENSATION AND OTHER BENEFITS Pay Rate: $25.00 USD Hourly You may be eligible for a stipend to subsidize relocation costs WHAT TO EXPECT We\u2019re on a mission to unlock the potential of space to improve life on Earth, but that\u2019s not an easy task. It takes hard work, determination, relentless innovation, teamwork, grit, and an unwavering commitment to achieving what others often deem impossible. Our people out-think, out-work, and out-pace. We pride ourselves on having each other\u2019s backs, checking our egos at the door, and rolling up our sleeves on all tasks big and small. We thrive under pressure, work to tight deadlines, and our focus is always on how we can deliver, rather than dwelling on the challenges that stand in the way. Important information: FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State and/or the U.S. Department of Commerce, as applicable. Learn more about ITAR here . Rocket Lab provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment at Rocket Lab, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. Applicants requiring a reasonable accommodation for the application/interview process for a job in the United States should contact Giulia Johnson at g.biow@rocketlabusa.com. This dedicated resource is intended solely to assist job seekers with disabilities whose disability prevents them from being able to apply/interview. Only messages left for this purpose will be considered. A response to your request may take up to two business days. FOR CANDIDATES SEEKING TO WORK IN NEW ZEALAND OFFICES ONLY: For security reasons, background checks will be undertaken prior to any employment offers being made to an applicant. These checks will include nationality checks as it is a requirement of this position that you be eligible to access equipment and data regulated by the United States' International Traffic in Arms Regulations. Under these Regulations, you may be ineligible for this role if you do not hold citizenship of Australia, Japan, New Zealand, Switzerland, the European Union, or a country that is part of NATO, or if you hold ineligible dual citizenship or nationality. For more information on these Regulations, click here ITAR Regulations.",
    "season": "ok",
    "company": "Rocket Lab",
    "src": "Rocket Lab",
@@ -49660,57 +49703,6 @@
     ]
    },
    "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
-   "id": "or:fa-euwp-saasfaprod1:398480",
-   "title": "Intern-Undergraduate",
-   "location": "Rochester, MN, United States",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398480",
-   "posted": "2026-12-22",
-   "body": "The primary purpose of the Undergraduate Internship is to provide an intern with relevant field experiences in their chosen field of study. One or more mentors will be assigned to the intern to provide instruction, guidance and to assess performance. The intern is responsible for observing the functions and processes of the assigned work unit. In addition, the intern may be given selected work assignments to reinforce the learning experience, to assess the performance levels and to provide benefit to the work unit. The intern will be responsible for completing all internship-related assignments and reports for both Mayo and the participating educational facility. The duration and timing of the internship will be arranged with the intern and the sponsoring educational facility. Placement in our internship program does not provide financial assistance with relocation, housing, or transportation. Interns must pass a pre-employment drug test and criminal background check. The position requires very strong oral and written personal and interpersonal communication skills. Should possess the ability to interact effectively with customers and understand their needs. Must be able to work well independently as well as part of a team. Must demonstrate ability to function in a self-directed manner in a multi-task environment. Should be able to spend a portion of each day on the phone with customers, while also managing a shared email inbox and ticket queue. Handles all work with a strong sense of positive customer service. Requires documentation of all customer interactions within the ticketing system. Should be comfortable with different technologies, especially education technologies. Ideal candidate would have background in customer service. The Education Technology Center is looking for up to two interns for 9-12 month internships. These interns will work directly with the Education Systems Coordinators to solve technical customer issues via phone or tickets. They will also be involved with projects in one or more of the 35+ Education Applications. This position is 100% remote work; can work from anywhere in the U.S. **Visa sponsorship is not available for this position. Also, Mayo Clinic DOES NOT participate in the F-1 STEM OPT extension program. The incumbent must be enrolled in an undergraduate degree program from an accredited college or university and actively registered for coursework in the current or academic term. Proof of enrollment in classes (e.g., enrollment verification, class schedule, or official documentation from the institution) is required and will be verified prior to the start date. The internship would occur after the student has taken most of the courses required by the degree program. Please include the following in your application: * A complete resume * A cover letter that includes : - Career objectives - Pertinent experiences you have had that might interest those considering your application - Hours required for your internship (if getting credit at school) - Anticipated graduation date * A letter of reference from a Faculty Advisor (optional but encouraged) * Transcripts (a photocopy is acceptable) from all colleges attended This internship is open to individuals who are authorized to work in the United States and can remain authorized throughout the internship without the need for Mayo Clinic sponsorship now or in the future, such as U.S. citizens, U.S. nationals, lawful permanent residents, refugees, or asylees.",
-   "season": "unstated",
-   "company": "Mayo Clinic",
-   "src": "Mayo Clinic",
-   "score": {
-    "total": 25,
-    "base": 19,
-    "fit": 8,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 6,
-    "age": 8.7,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: verification",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "body: doe",
-      3
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-22T21:53:10+00:00"
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42824",
@@ -72660,12 +72652,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "sf:careers.hubbell.com:1427575300",
-   "title": "2027 Summer Intern: Engineering - Utility Automation",
+   "id": "sf:careers.hubbell.com:1427562300",
+   "title": "2027 Summer Intern: Operations - PLM",
    "location": "",
-   "url": "https://careers.hubbell.com/job/Boonton-2027-Summer-Intern-Engineering-Utility-Automation-NJ-07005/1427575300/",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-PLM-MO-63146/1427562300/",
    "posted": "2026-12-04",
-   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on validating and improving the performance of Utility Automation (UA) Distribution Automation products within the Smart Lateral and Grid Optimization portfolios. Responsibilities include executing ADO test cases, performing functional product testing, documenting and reporting defects, preparing test reports, and supporting S1 test report development to ensure product quality and reliability. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour. Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
+   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on supporting the development, standardization, and implementation of quality management processes within the 2027 PLM/Windchill rollout. Responsibilities include creating procedures, standard work documentation, and data structures to support successful PLM deployment while gaining hands-on experience with Quality Management Systems (QMS) and product lifecycle management tools. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour ($46,800\u2013$60,320 annualized equivalent). Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
    "season": "ok",
    "company": "Hubbell",
    "src": "Hubbell",
@@ -72695,12 +72687,12 @@
    "first_seen": "2026-12-26T21:46:55+00:00"
   },
   {
-   "id": "sf:careers.hubbell.com:1427562300",
-   "title": "2027 Summer Intern: Operations - PLM",
+   "id": "sf:careers.hubbell.com:1427575300",
+   "title": "2027 Summer Intern: Engineering - Utility Automation",
    "location": "",
-   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-PLM-MO-63146/1427562300/",
+   "url": "https://careers.hubbell.com/job/Boonton-2027-Summer-Intern-Engineering-Utility-Automation-NJ-07005/1427575300/",
    "posted": "2026-12-04",
-   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on supporting the development, standardization, and implementation of quality management processes within the 2027 PLM/Windchill rollout. Responsibilities include creating procedures, standard work documentation, and data structures to support successful PLM deployment while gaining hands-on experience with Quality Management Systems (QMS) and product lifecycle management tools. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour ($46,800\u2013$60,320 annualized equivalent). Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
+   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on validating and improving the performance of Utility Automation (UA) Distribution Automation products within the Smart Lateral and Grid Optimization portfolios. Responsibilities include executing ADO test cases, performing functional product testing, documenting and reporting defects, preparing test reports, and supporting S1 test report development to ensure product quality and reliability. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour. Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
    "season": "ok",
    "company": "Hubbell",
    "src": "Hubbell",
@@ -80799,6 +80791,48 @@
    "reason": "non-ME discipline"
   },
   {
+   "company": "Microsoft",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "Santiago de Quer\u00e9taro, Qro., MX",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Cairo, Cairo Governorate, EG",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
+   "reason": "non-ME discipline"
+  },
+  {
    "company": "Muon Space",
    "title": "Electrical Engineering Intern (Summer 2027)",
    "location": "San Jose, CA",
@@ -81746,6 +81780,13 @@
   {
    "company": "Rocket Lab",
    "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Supply Chain Intern Summer 2027",
    "location": "Silver Spring, MD",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003",
    "reason": "non-ME discipline"
@@ -81755,13 +81796,6 @@
    "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "reason": "non-ME discipline"
   },
   {
