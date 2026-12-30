@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T16:09:44+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52788330837",
- "scanned": 30743,
+ "generated": "2026-12-30T16:29:45+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52792011244",
+ "scanned": 30611,
  "boards": 388,
  "errors": [
   {
@@ -515,6 +515,12 @@
    "kept": 2
   },
   {
+   "company": "Lockheed Martin",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 18
+  },
+  {
    "company": "MBDA",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -549,6 +555,12 @@
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 25
+  },
+  {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
   },
   {
    "company": "Moog",
@@ -894,14 +906,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 214,
-  "non-ME discipline": 730,
-  "not a student req": 27058,
-  "no Summer/Fall 2027": 229,
-  "outside the US": 324,
-  "software / data / AI role": 709,
+  "no mechanical signal": 205,
+  "non-ME discipline": 714,
+  "not a student req": 27054,
+  "no Summer/Fall 2027": 225,
+  "outside the US": 322,
+  "software / data / AI role": 708,
   "off-target season in title": 185,
-  "master's/PhD only": 398
+  "master's/PhD only": 321
  },
  "jobs": [
   {
@@ -9980,7 +9992,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:592206",
@@ -13440,7 +13453,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-23T20:01:52+00:00"
+   "first_seen": "2026-12-23T20:01:52+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5290820007",
@@ -22170,7 +22184,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR115379",
@@ -28959,6 +28974,50 @@
    "first_seen": "2026-12-17T16:10:43+00:00"
   },
   {
+   "id": "ls:e2ca2135-6d8b-40f8-bf39-defba60718e1",
+   "listing_only": true,
+   "company": "Lockheed Martin",
+   "title": "Engineering Intern - RMS Core",
+   "location": "Mt Laurel Township, NJ",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+   "posted": "2026-12-25",
+   "body": "Engineering Intern - RMS Core. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 38,
+    "base": 32,
+    "fit": 18,
+    "loc": 0,
+    "traj": 13,
+    "pay": 1,
+    "rate": [
+     36,
+     36
+    ],
+    "rate_src": "trajectory",
+    "fresh": 6,
+    "age": 5.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $36/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-25T20:33:38+00:00"
+  },
+  {
    "id": "wd:asml:J-00357416",
    "title": "Internship- Chandler CS DUV / EUV",
    "location": "Chandler, AZ, USA, United States of America",
@@ -31308,7 +31367,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5290790007",
@@ -34484,7 +34544,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:globalhr:01873971",
@@ -37166,7 +37227,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-12T00:33:22+00:00"
+   "first_seen": "2026-11-12T00:33:22+00:00",
+   "stale": true
   },
   {
    "id": "wd:micron:JR114108",
@@ -40418,7 +40480,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-21T17:08:32+00:00"
+   "first_seen": "2026-12-21T17:08:32+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1461051700",
@@ -42094,7 +42157,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T08:25:41+00:00"
+   "first_seen": "2026-12-18T08:25:41+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1440808500",
@@ -44486,7 +44550,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-22T16:04:42+00:00"
+   "first_seen": "2026-12-22T16:04:42+00:00",
+   "stale": true
   },
   {
    "id": "wd:magna:R00252065",
@@ -46594,7 +46659,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-22T16:04:42+00:00"
+   "first_seen": "2026-12-22T16:04:42+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1437696200",
@@ -53022,7 +53088,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-21T18:48:40+00:00"
+   "first_seen": "2026-12-21T18:48:40+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1437705000",
@@ -55132,7 +55199,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:29899",
@@ -55183,7 +55251,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:27826",
@@ -55226,7 +55295,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-18T05:25:20+00:00"
+   "first_seen": "2026-12-18T05:25:20+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:397066",
@@ -59661,7 +59731,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1441840000",
@@ -63271,7 +63342,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "ef:lockheedmartin.com:29912",
@@ -63314,7 +63386,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42619",
@@ -66127,7 +66200,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sf:careers.ll.mit.edu:1450306500",
@@ -67047,7 +67121,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T20:19:48+00:00"
+   "first_seen": "2026-12-17T20:19:48+00:00",
+   "stale": true
   },
   {
    "id": "or:fa-euwp-saasfaprod1:394338",
@@ -68497,7 +68572,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-17T16:02:25+00:00"
+   "first_seen": "2026-12-17T16:02:25+00:00",
+   "stale": true
   },
   {
    "id": "gh:lucidmotors:5306660007",
@@ -80525,69 +80601,6 @@
    "reason": "non-ME discipline"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Aerospace/Project Engineer - Intern",
-   "location": "Stratford, CT, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477644869",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Aviation Management Intern",
-   "location": "Lexington, KY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Non-Technical - N3",
-   "location": "Sunnyvale, CA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical",
-   "location": "Herndon, VA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "College Student - Technical - N3",
-   "location": "Orlando, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478430354",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Contracts Intern",
-   "location": "Sunnyvale, CA, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Electrical Engineering (Electronics) Intern",
-   "location": "Orlando, FL, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Subcontract Administrator - Intern",
-   "location": "Owego, NY, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Technical Engineering - Intern",
-   "location": "Beaufort, SC, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477103414",
-   "reason": "no mechanical signal"
-  },
-  {
    "company": "Lucid Motors",
    "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
    "location": "Newark, CA",
@@ -80788,48 +80801,6 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
