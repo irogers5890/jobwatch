@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T01:50:42+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52881679187",
- "scanned": 30625,
- "boards": 388,
+ "generated": "2026-12-31T02:10:52+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/52884222761",
+ "scanned": 30669,
+ "boards": 389,
  "errors": [
   {
    "company": "3M",
@@ -551,12 +551,6 @@
    "kept": 25
   },
   {
-   "company": "Microsoft",
-   "board": "eightfold",
-   "error": "failed after 3 tries: HTTP 429",
-   "kept": 2
-  },
-  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -827,6 +821,12 @@
    "kept": 5
   },
   {
+   "company": "Umbra",
+   "board": "workable",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 0
+  },
+  {
    "company": "Vermeer",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -900,14 +900,15 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 211,
-  "non-ME discipline": 724,
-  "not a student req": 27025,
-  "no Summer/Fall 2027": 224,
+  "no mechanical signal": 218,
+  "non-ME discipline": 732,
+  "not a student req": 26972,
+  "no Summer/Fall 2027": 225,
   "outside the US": 324,
-  "software / data / AI role": 720,
-  "off-target season in title": 183,
-  "master's/PhD only": 324
+  "software / data / AI role": 714,
+  "off-target season in title": 186,
+  "master's/PhD only": 403,
+  "degree-level blocker": 2
  },
  "jobs": [
   {
@@ -9986,8 +9987,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00",
-   "stale": true
+   "first_seen": "2026-12-01T08:04:13+00:00"
   },
   {
    "id": "wd:philips:592206",
@@ -24479,6 +24479,65 @@
    "first_seen": "2026-12-12T07:17:22+00:00"
   },
   {
+   "id": "or:elhe:2367",
+   "title": "Mechanical Solutions for Extreme Environments Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2367",
+   "posted": "2026-11-18",
+   "body": "Project Description The Hot Fuel Examination Facility (HFEF) at Idaho National Laboratory\u2019s Materials and Fuels Complex (MFC) is one of the nation\u2019s premier hot cell facilities for examining irradiated nuclear fuels and materials. Because work inside the hot cells is performed remotely, every fixture, tool, and test method must be designed for reliable operation in a highly radioactive environment. This internship offers the opportunity to contribute to the design and development of fixtures and systems that enable this remote work. The intern will collaborate closely with principal investigators, design engineers, and operations staff to create innovative fixtures and testing methods that enhance the facility\u2019s capabilities. These improvements will enable the handling and examination of new fuel types as well as the mechanical testing of unique specimens. The intern will also assist in research and development activities focused on advancing methods for the mechanical testing of nuclear fuels, including exploring ways to evaluate the performance and behavior of materials under extreme conditions in support of broader efforts to improve fuel reliability and safety. Reporting to the Fuels PIE team. This team works a 4x10s schedule onsite at our Materials and Fuels Complex. Start date and duration of internship vary based on project and student availability. You may be eligible for course credit for this internship if approved by your university. Minimum Qualifications Enrolled full time in a Undergraduate Junior/Senior level degree program, or Masters degree program at an accredited college/university studying Mechanical Engineering, Nuclear Engineering, Materials Science and Engineering, Aerospace Engineering, Civil Engineering or closely related. A minimum overall 3.0 GPA Authorization to work in the U.S. (including CPT and OPT) Current Resume or CV Unofficial Transcripts (include current and completed degree programs) Current class schedule and number of credits Design Experience, Experience in CAD, Iterative Prototyping Experience The ideal candidate will posses Design and analysis tools: Experience with CAD and engineering analysis software such as Creo and MathCAD, and the ability to read and interpret engineering drawings. Mechanical testing: Experience with mechanical property or materials testing, including techniques such as Digital Image Correlation (DIC). Fabrication: Machining or hands-on fabrication experience. Radiological and remote environments: Experience with hot cell or remote operations, or working with irradiated or radioactive materials. Compensation and Benefits Undergraduate Internships ($26.94/hour - $32.41/hour) Masters Internships ($35.34/hour - $37.73/hour) Multi-Level: Internships are typically multi-level posting and you will be placed at the appropriate level dependent on degree field and level of education. Physical requirement While performing the duties of this classification, the employee is frequently required to stand, walk, sit, stoop, kneel, bend, use hands to handle materials, manipulate tools, type on a keyboard, reach with hands and arms, and operate job-related equipment. The employee must occasionally lift and/or move up to 35 pounds without assistance. Sufficient visual acuity and hearing capacity to perform the essential functions and interact with people is required. Reasonable accommodation may be made to enable individuals with disabilities to perform the essential functions.",
+   "season": "ok",
+   "company": "Idaho National Laboratory",
+   "src": "Idaho National Laboratory",
+   "score": {
+    "total": 41,
+    "base": 45,
+    "fit": 36,
+    "loc": 0,
+    "traj": 11,
+    "pay": -2,
+    "rate": [
+     26.94,
+     26.94
+    ],
+    "rate_src": "stated",
+    "fresh": -4,
+    "age": 43.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: mechanical",
+      12
+     ],
+     [
+      "body: fixture",
+      8
+     ],
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "body: machining",
+      4
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "body: creo",
+      3
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-31T02:10:52+00:00"
+  },
+  {
    "id": "gh:inversionspace:4743748005",
    "title": "Manufacturing Engineer - Summer Internship 2027",
    "location": "Playa Vista, California, United States",
@@ -26368,6 +26427,57 @@
    },
    "first_seen": "2026-11-12T04:13:50+00:00",
    "stale": true
+  },
+  {
+   "id": "sf:careers.yazaki.com:1379298755",
+   "title": "Intern, General Engineer, Yazaki Innovations Inc. (YII)",
+   "location": "",
+   "url": "https://careers.yazaki.com/job/Canton-Intern%2C-General-Engineer%2C-Yazaki-Innovations-Inc_-%28YII%29-MI/1379298755/",
+   "posted": "2026-12-31",
+   "body": "> Yazaki is a global leader in the research, development, and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer globally, and we've strived to maintain strategic and stable growth throughout our 84-year history. Today, we're looking for energetic people with the potential to perform and the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Location: Canton, MI, USA Company Description Yazaki is a global leader in the research, development and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer in the world, and we've strived to maintain strategic and stable growth throughout our 83-year history. Today, we're on the lookout for energetic people with the potential to perform, as well as the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Yazaki Culture Here at Yazaki, we foster a culture that embodies the Yazaki Spirit: Fortitude, Service Mindset and Foresight. We are goal driven with a high level of perseverance and ability to adapt as we engage with each other and our customers. We connect with each other to help our partners succeed while holding ourselves and others accountable. We work to make the complex simple seeing around corners to anticipate the needs of our internal and external customers. What we are looking for: Yazaki is looking for a motivated Summer Intern to join our YII Engineering team in Canton,MI. The ideal candidate thrives in a collaborative, results-oriented environment and is eager to make meaningful contributions to the organization. This internship runs full-time from May 10, 2027 to August 13, 2027. What you will be doing: Project Work : Support Engineering data analysis. Work under the guidance of engineers to support engineering deliverables, such as checking drawings, analyzing Bills of Materials (BOMs), assisting with troubleshooting, and creating PowerPoint presentations outlining issues and solutions. Explore new wire harness (W/H) needs and miscellaneous tasks. Shadow projects and support cross-functional teams (CFTs) with engineering-related activities. Support all DRE-related activities in alignment with the DRE/W/H Engineering job description. The main objective is to deliver monthly engineering lessons learned from his perspective and prepare him to support DRE responsibilities as needed. Success Metrics: Benchmark job description requirements related to connection systems, review engineering drawings, and identify errors or areas for improvement. Collaboration: Work closely with Directors, Managers, Senior Engineers, Project Leads, and cross-functional teams (CFTs) across other business units. What you will bring to the table: Education: Enrollment in a 4-year degree program at an accredited institution during the internship period. Relevant Background: Degree/experience related to the position Mechanical, Electrical, Computer Engineering or Data science. Academic Standing: A minimum cumulative GPA of 3.0. Commitment : Availability to work full-time (40 hours per week) for at least 10 weeks between May 10, 2027, and August 13, 2027 Technical Skills : Microsoft Office Proficiency (Advanced Excel, PowerPoint), Coding (Python, C++), CAD (SolidWorks), Wire Harness Manufacturing and Design Knowledge, Engineering Analysis, Communication, Diligence, Leadership, and Determination. [List any specific technical competencies required for the role as well as expected leadership/skills or attribute Problem-Solving Skills : Strong analytical and critical-thinking abilities. What we can provide you: A glimpse into your full potential Hands-on, practical experience Direct exposure to and mentorship from industry experts Opportunities to expand and strengthen your professional network A supportive and safe environment to learn and grow Competitive pay Yazaki North America is committed to providing equal employment opportunities for all persons regardless of race, color, religion, sex, age, marital status, national origin, disability, handicap, veteran status, or other legally protected status or characteristic. Equal opportunity extends to all aspects of the employment relationship. Yazaki North America complies with federal and state equal employment opportunity laws and strives to keep the workplace free from all forms of harassment. <span",
+   "season": "ok",
+   "company": "Yazaki",
+   "src": "Yazaki",
+   "score": {
+    "total": 40,
+    "base": 28,
+    "fit": 17,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "sf:careers.yazaki.com:1379127955",
@@ -32173,6 +32283,57 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "or:elhe:2544",
+   "title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544",
+   "posted": "2026-12-17",
+   "body": "Reporting to the Wireless Research team, you will be supporting the ASPECT 2.0 team to help build the next generation of spectrum testing at INL. ASPECT 2.0 is our next-generation automated spectrum testing framework. It is currently in the requirements, architecture, and planning phases, so this is a chance to contribute at the start of a significant software effort. Your work will support spectrum assessments that inform emerging spectrum policy. What You\u2019ll Do: Depending on team priorities, your project may include: \u2022 Developing software for instrument and hardware integration \u2022 Building test automation and campaign management tools \u2022 Creating data visualization and reporting capabilities \u2022 Developing user interfaces and dashboards \u2022 Building requirements, verification, and traceability tooling \u2022 Developing supporting infrastructure and engineering tools What You\u2019ll Gain: \u2022 Experience working on an early-stage system: requirements, architecture, and planning, then implementation \u2022 Exposure to software engineering for test and measurement systems \u2022 Mentorship from a team supporting federal spectrum work This team works a 9x80 schedule onsite at our Idaho Falls Campus. Start date and duration of internship vary based on project and student availability. Minimum Qualifications: \u2022 Proficiency with Python \u2022 Familiarity with Linux/Unix development \u2022 Undergraduate junior-senior enrolled full time at an accredited college/university studying Computer Science, Software Engineering, or a closely related field. \u2022 A minimum overall 3.0 GPA \u2022 Authorization to work in the U.S. \u2022 Current Resume or CV \u2022 Unofficial Transcripts (include current and completed degree programs) \u2022 Current class schedule and number of credits \u2022 Applicants are subject to the requirements of DOE O 142.3B, Unclassified Foreign National Access Program. The ideal candidate will possess: \u2022 Related coursework projects, prior internships, or personal and open-source work \u2022 Interest in building tools that engineers and testers rely on \u2022 Flexibility to take on a project that is shaped as the architecture matures \u2022 Good communication and teamwork habits, including documentation and code review \u2022 No RF or spectrum background is required. Compensation: \u2022 Undergraduate Internships ($26.94/hour - $32.41/hour) \u2022 Multi-Level: Internships are typically multi-level postings and you will be placed at the appropriate level dependent on degree field and level of education. Physical Requirements: While performing the duties of this classification, the employee is frequently required to stand, walk, sit, stoop, kneel, bend, use hands to handle materials, manipulate tools, type on a keyboard, reach with hands and arms, and operate job-related equipment. The employee must occasionally lift and/or move up to 35 pounds without assistance. Sufficient visual acuity and hearing capacity to perform the essential functions and interact with people is required. Reasonable accommodation may be made to enable individuals with disabilities to perform the essential functions.",
+   "season": "ok",
+   "company": "Idaho National Laboratory",
+   "src": "Idaho National Laboratory",
+   "score": {
+    "total": 35,
+    "base": 32,
+    "fit": 23,
+    "loc": 0,
+    "traj": 11,
+    "pay": -2,
+    "rate": [
+     26.94,
+     26.94
+    ],
+    "rate_src": "stated",
+    "fresh": 3,
+    "age": 14.1,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: test",
+      12
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "body: doe",
+      3
+     ],
+     [
+      "pay $27/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-31T02:10:52+00:00"
   },
   {
    "id": "ls:2c162b91-d86c-4bad-8755-e98d41eb49ac",
@@ -38560,8 +38721,7 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00",
-   "stale": true
+   "first_seen": "2026-12-12T07:57:20+00:00"
   },
   {
    "id": "wd:ngc:R10262501",
@@ -44477,57 +44637,6 @@
    "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
-   "id": "sf:careers.yazaki.com:1379298755",
-   "title": "Intern, General Engineer, Yazaki Innovations Inc. (YII)",
-   "location": "",
-   "url": "https://careers.yazaki.com/job/Canton-Intern%2C-General-Engineer%2C-Yazaki-Innovations-Inc_-%28YII%29-MI/1379298755/",
-   "posted": "2026-12-02",
-   "body": "> Yazaki is a global leader in the research, development, and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer globally, and we've strived to maintain strategic and stable growth throughout our 84-year history. Today, we're looking for energetic people with the potential to perform and the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Location: Canton, MI, USA Company Description Yazaki is a global leader in the research, development and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer in the world, and we've strived to maintain strategic and stable growth throughout our 83-year history. Today, we're on the lookout for energetic people with the potential to perform, as well as the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Yazaki Culture Here at Yazaki, we foster a culture that embodies the Yazaki Spirit: Fortitude, Service Mindset and Foresight. We are goal driven with a high level of perseverance and ability to adapt as we engage with each other and our customers. We connect with each other to help our partners succeed while holding ourselves and others accountable. We work to make the complex simple seeing around corners to anticipate the needs of our internal and external customers. What we are looking for: Yazaki is looking for a motivated Summer Intern to join our YII Engineering team in Canton,MI. The ideal candidate thrives in a collaborative, results-oriented environment and is eager to make meaningful contributions to the organization. This internship runs full-time from May 10, 2027 to August 13, 2027. What you will be doing: Project Work : Support Engineering data analysis. Work under the guidance of engineers to support engineering deliverables, such as checking drawings, analyzing Bills of Materials (BOMs), assisting with troubleshooting, and creating PowerPoint presentations outlining issues and solutions. Explore new wire harness (W/H) needs and miscellaneous tasks. Shadow projects and support cross-functional teams (CFTs) with engineering-related activities. Support all DRE-related activities in alignment with the DRE/W/H Engineering job description. The main objective is to deliver monthly engineering lessons learned from his perspective and prepare him to support DRE responsibilities as needed. Success Metrics: Benchmark job description requirements related to connection systems, review engineering drawings, and identify errors or areas for improvement. Collaboration: Work closely with Directors, Managers, Senior Engineers, Project Leads, and cross-functional teams (CFTs) across other business units. What you will bring to the table: Education: Enrollment in a 4-year degree program at an accredited institution during the internship period. Relevant Background: Degree/experience related to the position Mechanical, Electrical, Computer Engineering or Data science. Academic Standing: A minimum cumulative GPA of 3.0. Commitment : Availability to work full-time (40 hours per week) for at least 10 weeks between May 10, 2027, and August 13, 2027 Technical Skills : Microsoft Office Proficiency (Advanced Excel, PowerPoint), Coding (Python, C++), CAD (SolidWorks), Wire Harness Manufacturing and Design Knowledge, Engineering Analysis, Communication, Diligence, Leadership, and Determination. [List any specific technical competencies required for the role as well as expected leadership/skills or attribute Problem-Solving Skills : Strong analytical and critical-thinking abilities. What we can provide you: A glimpse into your full potential Hands-on, practical experience Direct exposure to and mentorship from industry experts Opportunities to expand and strengthen your professional network A supportive and safe environment to learn and grow Competitive pay Yazaki North America is committed to providing equal employment opportunities for all persons regardless of race, color, religion, sex, age, marital status, national origin, disability, handicap, veteran status, or other legally protected status or characteristic. Equal opportunity extends to all aspects of the employment relationship. Yazaki North America complies with federal and state equal employment opportunity laws and strives to keep the workplace free from all forms of harassment. <span",
-   "season": "ok",
-   "company": "Yazaki",
-   "src": "Yazaki",
-   "score": {
-    "total": 28,
-    "base": 28,
-    "fit": 17,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 0,
-    "age": 29.1,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: engineering drawings",
-      6
-     ],
-     [
-      "body: solidworks",
-      4
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: drawings",
-      3
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "ls:7176271b-fd47-4350-8b25-2cf17d5dede4",
    "listing_only": true,
    "company": "Parsons",
@@ -48385,6 +48494,45 @@
     ]
    },
    "first_seen": "2026-10-14T01:17:06+00:00"
+  },
+  {
+   "id": "sf:careers.yazaki.com:1379407455",
+   "title": "Intern, Quality Assurance Methods",
+   "location": "",
+   "url": "https://careers.yazaki.com/job/Canton-Intern%2C-Quality-Assurance-Methods-MI/1379407455/",
+   "posted": "2026-12-31",
+   "body": "> Yazaki is a global leader in the research, development, and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer globally, and we've strived to maintain strategic and stable growth throughout our 84-year history. Today, we're looking for energetic people with the potential to perform and the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Location: Canton, MI, USA Company Description Yazaki is a global leader in the research, development and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer in the world, and we've strived to maintain strategic and stable growth throughout our 83-year history. Today, we're on the lookout for energetic people with the potential to perform, as well as the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Yazaki Culture Here at Yazaki, we foster a culture that embodies the Yazaki Spirit: Fortitude, Service Mindset and Foresight. We are goal driven with a high level of perseverance and ability to adapt as we engage with each other and our customers. We connect with each other to help our partners succeed while holding ourselves and others accountable. We work to make the complex simple seeing around corners to anticipate the needs of our internal and external customers. What we are looking for: Yazaki is looking for a motivated Summer Intern to join our Quality Business Management System (BMS)Team team in Canton, MI. The ideal candidate thrives in a collaborative, results-oriented environment and is eager to make meaningful contributions to the organization. This internship runs full-time from May 10, 2027 to August 13, 202 . What you will be doing: Project Work : Process improvement through digital tools & documentation for Quality audits: Support process improvement by populating data sets & developing and improving online tools to optimize department or process metrics & key performance indicators (KPIs). Support document & record management including writing & editing process documents and populating process diagram platform. Support process auditing activities by shadowing and observing auditors, and assisting in pre-audit planning and research, audit document preparation, and closure of corrective actions. Success Metrics: Metrics will be determined at the beginning of the internship based on the skill set of the selected intern. Examples of success metrics may include completing migration of TISAX data, creating audit process diagrams, etc. Collaboration: Work most directly with Ingrid Peterson & the BMS Data Team. What you will bring to the table: Education: Enrollment in a 4-year degree program at an accredited institution during the internship period. Relevant Background: Degree/experience related to the position business, computer science, organizational studies, social studies, Spanish, information science or related field. Academic Standing: A minimum cumulative GPA of 3.0. Commitment : Availability to work full-time (40 hours per week) for at least 10 weeks between May 12, 2025, and August 15, 2025 Technical Skills : Preference for Spanish language skills, exposure to SharePoint or project management tools. Problem-Solving Skills : Strong analytical and critical-thinking abilities. What we can provide you: A glimpse into your full potential Hands-on, practical experience Direct exposure to and mentorship from industry experts Opportunities to expand and strengthen your professional network A supportive and safe environment to learn and grow Competitive pay Yazaki North America is committed to providing equal employment opportunities for all persons regardless of race, color, religion, sex, age, marital status, national origin, disability, handicap, veteran status, or other legally protected status or characteristic. Equal opportunity extends to all aspects of the employment relationship. Yazaki North America complies with federal and state equal employment opportunity laws and strives to keep the workplace free from all forms of harassment. <span",
+   "season": "ok",
+   "company": "Yazaki",
+   "src": "Yazaki",
+   "score": {
+    "total": 26,
+    "base": 14,
+    "fit": 3,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 12,
+    "age": 0.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "sf:careers.agcocorp.com:1257794000",
@@ -62836,6 +62984,49 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "ef:lockheedmartin.com:29912",
+   "title": "Contracts Mgmt Asc - Intern",
+   "location": "Fort Worth, TX, US",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
+   "posted": "2026-12-15",
+   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+   "season": "unstated",
+   "company": "Lockheed Martin",
+   "src": "Lockheed Martin",
+   "score": {
+    "total": 17,
+    "base": 14,
+    "fit": 3,
+    "loc": 0,
+    "traj": 13,
+    "pay": -2,
+    "rate": [
+     20.15,
+     31.67
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 16.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "body: dfa",
+      6
+     ],
+     [
+      "est. pay $26/hr",
+      -2
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
    "id": "ef:lockheedmartin.com:24078",
    "title": "College Student - Technical - Intern",
    "location": "Mt Laurel Township, NJ, US",
@@ -62872,49 +63063,6 @@
      ],
      [
       "pay $27/hr",
-      -2
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
-  },
-  {
-   "id": "ef:lockheedmartin.com:29912",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted": "2026-12-15",
-   "body": "Standard Job Description Performs assignments in the Contracts Management and Finance and Business Operations organizations while enrolled in an accredited degree program. Basic Qualifications Currently enrolled in a bachelor\u2019s program (or graduate program) \u2014 majoring in Business Administration, Finance, Law, Supply Chain Management, Public Administration, or a related field. Expected graduation date within the next 12\u201118 months. Ability to interpret simple contract clauses and terms. Strong attention to detail and ability to review documents for accuracy and compliance. Excellent written and verbal communication. U.S. citizenship Desired Skills Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Basic understanding of government\u2011contracting fundamentals (FAR/DFARS) or commercial contract principles. Demonstrated ability to work collaboratively in a fast\u2011paced environment. Microsoft Office Suite (Word, Excel, PowerPoint) \u2013 especially Excel for tracking and reporting. Ability to obtain Security Clearance Pay Information Full-Time Salary Range: $14.10 - $21.15 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow\u2014both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
-   "season": "unstated",
-   "company": "Lockheed Martin",
-   "src": "Lockheed Martin",
-   "score": {
-    "total": 17,
-    "base": 14,
-    "fit": 3,
-    "loc": 0,
-    "traj": 13,
-    "pay": -2,
-    "rate": [
-     20.15,
-     31.67
-    ],
-    "rate_src": "company",
-    "fresh": 3,
-    "age": 16.1,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "body: dfa",
-      6
-     ],
-     [
-      "est. pay $26/hr",
       -2
      ],
      [
@@ -67384,45 +67532,6 @@
    "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
-   "id": "sf:careers.yazaki.com:1379407455",
-   "title": "Intern, Quality Assurance Methods",
-   "location": "",
-   "url": "https://careers.yazaki.com/job/Canton-Intern%2C-Quality-Assurance-Methods-MI/1379407455/",
-   "posted": "2026-12-02",
-   "body": "> Yazaki is a global leader in the research, development, and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer globally, and we've strived to maintain strategic and stable growth throughout our 84-year history. Today, we're looking for energetic people with the potential to perform and the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Location: Canton, MI, USA Company Description Yazaki is a global leader in the research, development and delivery of vehicle power and data solutions. Yazaki works with virtually every major auto manufacturer in the world, and we've strived to maintain strategic and stable growth throughout our 83-year history. Today, we're on the lookout for energetic people with the potential to perform, as well as the ability to strengthen - and thrive in - the positive work environment we pride ourselves on. Yazaki Culture Here at Yazaki, we foster a culture that embodies the Yazaki Spirit: Fortitude, Service Mindset and Foresight. We are goal driven with a high level of perseverance and ability to adapt as we engage with each other and our customers. We connect with each other to help our partners succeed while holding ourselves and others accountable. We work to make the complex simple seeing around corners to anticipate the needs of our internal and external customers. What we are looking for: Yazaki is looking for a motivated Summer Intern to join our Quality Business Management System (BMS)Team team in Canton, MI. The ideal candidate thrives in a collaborative, results-oriented environment and is eager to make meaningful contributions to the organization. This internship runs full-time from May 10, 2027 to August 13, 202 . What you will be doing: Project Work : Process improvement through digital tools & documentation for Quality audits: Support process improvement by populating data sets & developing and improving online tools to optimize department or process metrics & key performance indicators (KPIs). Support document & record management including writing & editing process documents and populating process diagram platform. Support process auditing activities by shadowing and observing auditors, and assisting in pre-audit planning and research, audit document preparation, and closure of corrective actions. Success Metrics: Metrics will be determined at the beginning of the internship based on the skill set of the selected intern. Examples of success metrics may include completing migration of TISAX data, creating audit process diagrams, etc. Collaboration: Work most directly with Ingrid Peterson & the BMS Data Team. What you will bring to the table: Education: Enrollment in a 4-year degree program at an accredited institution during the internship period. Relevant Background: Degree/experience related to the position business, computer science, organizational studies, social studies, Spanish, information science or related field. Academic Standing: A minimum cumulative GPA of 3.0. Commitment : Availability to work full-time (40 hours per week) for at least 10 weeks between May 12, 2025, and August 15, 2025 Technical Skills : Preference for Spanish language skills, exposure to SharePoint or project management tools. Problem-Solving Skills : Strong analytical and critical-thinking abilities. What we can provide you: A glimpse into your full potential Hands-on, practical experience Direct exposure to and mentorship from industry experts Opportunities to expand and strengthen your professional network A supportive and safe environment to learn and grow Competitive pay Yazaki North America is committed to providing equal employment opportunities for all persons regardless of race, color, religion, sex, age, marital status, national origin, disability, handicap, veteran status, or other legally protected status or characteristic. Equal opportunity extends to all aspects of the employment relationship. Yazaki North America complies with federal and state equal employment opportunity laws and strives to keep the workplace free from all forms of harassment. <span",
-   "season": "ok",
-   "company": "Yazaki",
-   "src": "Yazaki",
-   "score": {
-    "total": 14,
-    "base": 14,
-    "fit": 3,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 0,
-    "age": 29.1,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: quality",
-      3
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "sf:careers.agcocorp.com:1431781800",
    "title": "Gleaner Tech Van Operations Intern - Summer 2027",
    "location": "",
@@ -70922,45 +71031,6 @@
    "stale": true
   },
   {
-   "id": "sf:careers.yazaki.com:977892555",
-   "title": "Intern, General Engineering",
-   "location": "",
-   "url": "https://careers.yazaki.com/job/Tuapi-Intern%2C-General-Engineering-LE/977892555/",
-   "posted": "2026-12-21",
-   "body": "> Yazaki es el l\u00edder mundial en la investigaci\u00f3n, desarrollo y suministro de soluciones de poder y datos de la Industria Automotriz. Yazaki trabaja con cada una de las armadoras de veh\u00edculos m\u00e1s importantes del mundo y siempre nos hemos esforzado por mantener un crecimiento estrat\u00e9gico y estable durante nuestros 83 a\u00f1os de historia. Actualmente buscamos talento con fuerte potencial de desempe\u00f1o y energ\u00eda capaz de fortalecer y generar el ambiente de trabajo positivo que nos enorgullece. Intern, General Engineering Declaraci\u00f3n de igualdad de oportunidades de empleo. Yazaki est\u00e1 comprometido con ofrecer igualdad de oportunidades de trabajo para todos sin importar raza, color, religi\u00f3n, sexo, edad, estado civil, nacionalidad de origen, discapacidad, capacidades diferentes o cualquier otra caracter\u00edstica legalmente protegida. La igualdad de oportunidades se extiende a todos los aspectos de la relaci\u00f3n de trabajo. Yazaki cumple cabalmente con la ley estatal y federal de igualdad de oportunidades de empleo y se esfuerza por mantener el lugar de trabajo libre de cualquier tipo de acoso. <span",
-   "season": "unstated",
-   "company": "Yazaki",
-   "src": "Yazaki",
-   "score": {
-    "total": 11,
-    "base": 8,
-    "fit": -3,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 3,
-    "age": 10.1,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "est. pay $32/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "sf:careers.yazaki.com:1379570555",
    "title": "Intern, Government Relations",
    "location": "",
@@ -73969,6 +74039,45 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "sf:careers.yazaki.com:1136494055",
+   "title": "Intern, General Engineering",
+   "location": "",
+   "url": "https://careers.yazaki.com/job/San-Nicolas-De-Los-Garza-Intern%2C-General-Engineering-NLE/1136494055/",
+   "posted": "2026-12-06",
+   "body": "> Yazaki es el l\u00edder mundial en la investigaci\u00f3n, desarrollo y suministro de soluciones de poder y datos de la Industria Automotriz. Yazaki trabaja con cada una de las armadoras de veh\u00edculos m\u00e1s importantes del mundo y siempre nos hemos esforzado por mantener un crecimiento estrat\u00e9gico y estable durante nuestros 83 a\u00f1os de historia. Actualmente buscamos talento con fuerte potencial de desempe\u00f1o y energ\u00eda capaz de fortalecer y generar el ambiente de trabajo positivo que nos enorgullece. Tendr\u00e1 la responsabilidad de brindar soporte en diversas actividades al departamento de Producci\u00f3n Moldeo y de sus procesos. Incluyendo estar a cargo de un proyecto de mejora contin\u00faa asignado por el jefe de departamento. Implementaci\u00f3n de m\u00e9todos de producci\u00f3n eficientes y seguros para el personal de Producci\u00f3n. Mejora continua a procesos de producci\u00f3n. Generar estrategias en base a los indicadores de producci\u00f3n Implementaci\u00f3n de acciones preventivas y correctivas eficientemente Participaci\u00f3n en pizarrones 5W. Negociaci\u00f3n con miembros de CFT (Ingenier\u00eda, Mantenimiento, Calidad etc). Degree Requirements: Cursando Licenciatura en Ingenier\u00eda. Career for Engineering Area: - Moldeo : Ing. Mecanico Administrador / Ing. Industrial Previous Experience: No Travel Requirements: No Language: Ingles Avanzado (60%) Software: Conocimiento de Word, PowerPoint y Excel Intermedio . Others Manejo de herramientas estad\u00edsticas b\u00e1sicas. Facilidad de palabra Availability to work 8am \u00e0 3:30pm Declaraci\u00f3n de igualdad de oportunidades de empleo. Yazaki est\u00e1 comprometido con ofrecer igualdad de oportunidades de trabajo para todos sin importar raza, color, religi\u00f3n, sexo, edad, estado civil, nacionalidad de origen, discapacidad, capacidades diferentes o cualquier otra caracter\u00edstica legalmente protegida. La igualdad de oportunidades se extiende a todos los aspectos de la relaci\u00f3n de trabajo. Yazaki cumple cabalmente con la ley estatal y federal de igualdad de oportunidades de empleo y se esfuerza por mantener el lugar de trabajo libre de cualquier tipo de acoso. <span",
+   "season": "unstated",
+   "company": "Yazaki",
+   "src": "Yazaki",
+   "score": {
+    "total": 8,
+    "base": 8,
+    "fit": -3,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 25.1,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "est. pay $32/hr",
+      0
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "sr:AveryDennison:744000146050790",
@@ -80213,6 +80322,48 @@
    "reason": "no mechanical signal"
   },
   {
+   "company": "Idaho National Laboratory",
+   "title": "Gamma/Neutron Imaging Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Idaho National Laboratory",
+   "title": "NRIC SI Solutions Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Idaho National Laboratory",
+   "title": "Nuclear Materials Ultrasonic Analysis Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2538",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Idaho National Laboratory",
+   "title": "Pyrochemical Science Internship - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2467",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Idaho National Laboratory",
+   "title": "Research Excellence Student Programs Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2573",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Idaho National Laboratory",
+   "title": "Special Activities Office Intern - Summer 2027",
+   "location": "Idaho Falls, ID, United States",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2463",
+   "reason": "no mechanical signal"
+  },
+  {
    "company": "Impulse Space",
    "title": "Avionics Engineering Intern (Summer 2027)",
    "location": "Redondo Beach, California",
@@ -80714,6 +80865,48 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Sciences INTERN",
+   "location": "IN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "SP,BR",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "Santiago de Quer\u00e9taro, Qro., MX",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Solution Area Specialists: Student Worker Opportunities",
+   "location": "Z\u00fcrich, ZH, CH",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Cairo, Cairo Governorate, EG",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
