@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01T17:19:22+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/53172179411",
- "scanned": 30597,
+ "generated": "2027-01-01T17:39:26+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/53174651706",
+ "scanned": 30516,
  "boards": 390,
  "errors": [
   {
@@ -551,6 +551,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -894,14 +900,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 209,
-  "non-ME discipline": 727,
+  "no mechanical signal": 207,
+  "non-ME discipline": 719,
   "not a student req": 26959,
-  "no Summer/Fall 2027": 229,
+  "no Summer/Fall 2027": 225,
   "outside the US": 317,
-  "software / data / AI role": 698,
+  "software / data / AI role": 706,
   "off-target season in title": 183,
-  "master's/PhD only": 401,
+  "master's/PhD only": 327,
   "degree-level blocker": 2
  },
  "jobs": [
@@ -9918,7 +9924,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:592206",
@@ -38835,7 +38842,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -48702,6 +48710,45 @@
    "url": "https://jobs.baesystems.com/us/en/job/131670BR",
    "posted": "2026-12-26",
    "body": "Join our team as an Industrial Engineering Intern II, supporting the Electronic Combat Solutions group at BAE Systems. Collaborate with experienced engineers to analyze and optimize complex processes in a high-stakes production environment. Ideal for students in business or engineering with strong problem-solving and communication skills.",
+   "season": "ok",
+   "company": "BAE Systems",
+   "src": "BAE Systems",
+   "score": {
+    "total": 25,
+    "base": 19,
+    "fit": 4,
+    "loc": 4,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 6,
+    "age": 6.7,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "ph:jobs.baesystems.com:131671BR",
+   "title": "Industrial Engineering Intern II, Summer 2027 - Austin, TX",
+   "location": "Austin, Texas, United States",
+   "url": "https://jobs.baesystems.com/us/en/job/131671BR",
+   "posted": "2026-12-26",
+   "body": "We are currently hiring an Industrial Engineering Intern for Summer 2027 to support our Countermeasure & Electromagnetic Attack Solutions group in Austin, TX. Collaborate with experienced engineers to analyze and optimize complex processes in a high-stakes production environment. Ideal for students in business or engineering seeking hands-on experience in the aerospace and defense sector.",
    "season": "ok",
    "company": "BAE Systems",
    "src": "BAE Systems",
@@ -79908,48 +79955,6 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
