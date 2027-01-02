@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T04:42:50+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/53249642336",
- "scanned": 30589,
+ "generated": "2027-01-02T05:02:36+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/53251601343",
+ "scanned": 30574,
  "boards": 390,
  "errors": [
   {
@@ -647,6 +647,12 @@
    "kept": 40
   },
   {
+   "company": "Ralliant",
+   "board": "oracle",
+   "error": "failed after 3 tries: HTTP 503",
+   "kept": 8
+  },
+  {
    "company": "Regal Rexnord",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -894,14 +900,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 208,
-  "non-ME discipline": 724,
-  "not a student req": 26954,
+  "no mechanical signal": 210,
+  "non-ME discipline": 723,
+  "not a student req": 26948,
   "no Summer/Fall 2027": 229,
   "outside the US": 317,
-  "software / data / AI role": 698,
-  "off-target season in title": 183,
-  "master's/PhD only": 401,
+  "software / data / AI role": 704,
+  "off-target season in title": 179,
+  "master's/PhD only": 399,
   "degree-level blocker": 2
  },
  "jobs": [
@@ -4393,69 +4399,6 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
-  },
-  {
-   "id": "sf:jobs.l3harris.com:1458250500",
-   "title": "Intern, Tool Design Engineer",
-   "location": "Huntsville, AL, US, 35824",
-   "url": "https://jobs.l3harris.com/job/Huntsville-Intern%2C-Tool-Design-Engineer-AL-35824/1458250500/",
-   "posted": "2026-12-14",
-   "body": "> Job Title: Intern, Tool Design Engineer \u2013 Mechanical Engineering Job Code: 49082 Job Location: Huntsville, AL Job Schedule: 4/10: Employees work 10 hour days, 4 days a week Job Description: L3Harris is seeking an Intern to join our Tool Engineering team at our growing AMF facilities in Huntsville, AL. Manual and semi-automated tooling such as jigs, fixtures, molds, mandrels, and lifting devices are all required in the fabrication and assembly of solid fuel rocket motors. Tool Engineers are responsible to define all of these items. The role of Tool Engineering is mixture of design, structural analysis, project management and hands on manufacturing. In this role, the selected individual will be responsible to work with Tool Engineers to complete the following tasks: \u2022 Work with cross functional teams define tool requirements \u2022 Design using PTC Creo and Windchill in accordance with principles of Design for Manufacturability \u2022 Conduct design reviews with cross functional teams to obtain approval of tool designs \u2022 Oversee procurement/fabrication of tooling \u2022 Work with manufacturing engineers to perform functional evaluations and acceptance of the tooling \u2022 Perform liaison support for tool maintenance by identification of tool problems, design of repairs and implementation of modifications Qualifications: \u2022 Must be pursuing a Bachelor\u2019s or Graduate degree in Mechanical Engineering, Aerospace Engineering, or related field at an accredited university. Preferred Additional Skills: \u2022 Experience in mechanical design using CAD tools with exposure to PLM tools \u2022 Experience in analysis of structures and mechanisms in order to predict internal stresses and structural instabilities, preferably with exposure to finite element analysis (FEA) methodologies \u2022 Working knowledge of Microsoft Office Suite \u2022 Experience in PTC CREO and/or Siemens NX is a plus \u2022 Experience with ANSYS is a plus \u2022 Fabrication experience is a plus \u2022 Familiarity with GD&T and system tolerance analysis is a plus \u2022 Familiarity with principles of design for manufacturability is a plus <span",
-   "season": "unstated",
-   "company": "L3Harris Technologies",
-   "src": "L3Harris Technologies",
-   "score": {
-    "total": 71,
-    "base": 68,
-    "fit": 57,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     25.0,
-     36.5
-    ],
-    "rate_src": "company",
-    "fresh": 3,
-    "age": 19.2,
-    "age_basis": "posted",
-    "tier": "A",
-    "why": [
-     [
-      "title: design engineer",
-      12
-     ],
-     [
-      "body: tolerance analysis",
-      9
-     ],
-     [
-      "body: fixture",
-      8
-     ],
-     [
-      "body: gd&t",
-      8
-     ],
-     [
-      "body: mechanism",
-      7
-     ],
-     [
-      "body: tolerance",
-      4
-     ],
-     [
-      "body: finite element",
-      4
-     ],
-     [
-      "body: creo",
-      3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "gh:pacificfusion:4515017009",
@@ -16781,7 +16724,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-6892",
@@ -17616,7 +17560,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "wd:rockwellautomation:R26-8461",
@@ -20050,6 +19995,54 @@
     ]
    },
    "first_seen": "2026-12-17T16:10:43+00:00"
+  },
+  {
+   "id": "ls:b3494712-a43c-4332-988a-29ccb4df689d",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "Hardware Engineer Intern",
+   "location": "Beaverton, OR",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206",
+   "posted": "2026-12-07",
+   "body": "Hardware Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 45,
+    "base": 45,
+    "fit": 34,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 26.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware engineer",
+      12
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T09:18:03+00:00"
   },
   {
    "id": "gh:andurilindustries:5257690007",
@@ -23278,7 +23271,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:17:22+00:00"
+   "first_seen": "2026-12-12T07:17:22+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000159812539",
@@ -24740,7 +24734,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:7990138003",
@@ -26337,6 +26332,58 @@
     ]
    },
    "first_seen": "2026-12-26T21:27:04+00:00"
+  },
+  {
+   "id": "ls:4beffbcd-b583-4c3f-b07f-414684404061",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "Hardware Verification Engineer Co-op",
+   "location": "Solon, OH",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491",
+   "posted": "2026-11-16",
+   "body": "Hardware Verification Engineer Co-op. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 40,
+    "base": 44,
+    "fit": 33,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -4,
+    "age": 47.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: hardware",
+      8
+     ],
+     [
+      "title: verification",
+      7
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-16T23:47:20+00:00"
   },
   {
    "id": "gh:andurilindustries:5153218007",
@@ -31439,7 +31486,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-30T21:47:27+00:00"
+   "first_seen": "2026-11-30T21:47:27+00:00",
+   "stale": true
   },
   {
    "id": "gh:rocketlab:8237280003",
@@ -32341,53 +32389,6 @@
      [
       "rising senior",
       -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
-   "id": "sf:careers.ll.mit.edu:1437460500",
-   "title": "Summer Research Program Intern 2027, Space Surveillance Systems (Group 09-92)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Surveillance-Systems-%28Group-09-92%29-MA-02420/1437460500/",
-   "posted": "2027-01-01",
-   "body": "> The nation\u2019s satellites perform important civil, scientific, and national defense functions such as navigation, communications, weather forecasting, astronomical observations, and surveillance. As space becomes increasingly congested and contested, maintaining awareness of all man-made objects around the Earth is critical for ensuring the safe and effective operation of U.S. satellites. The Advanced Sensors and Techniques Group develops and operates sensors and resilient space systems critical to maintaining this awareness of the space domain. Summer 2027 opportunities are available at MIT Lincoln Laboratory\u2019s main campus in Lexington, MA, where we design, support, and operate some of the world\u2019s most exquisite radar and optical systems. Job Description The Advanced Sensors and Techniques Group is seeking a summer intern to help design, build, and test the next generation of advanced radar systems for space surveillance in support of national security. Assignments may require radar system analysis, RF test and measurement, data analysis, software development and testing, signal processing, and algorithm development. Requirements Current enrollment in a degree program in Engineering, Computer Science, Physics, or other relevant technical field. Completion of at least 2 years of coursework at time of employment All degree levels considered (undergraduate, Master\u2019s, PhD) Coursework / experience with at least one of the following areas: Signal processing and algorithm development, including ML / AI techniques Software development (C/C++) Radar systems analysis Orbital dynamics and space systems analysis Antenna, RF / microwave theory and testing techniques Data analysis using scientific programming languages (MATLAB, Python, or similar) Compensation Hourly pay rates below are effective January 2026 \u2013 December 2026 and will be reviewed again for Summer 2027. Rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret-level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43442 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 35,
-    "base": 23,
-    "fit": 11,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.0,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 12,
-    "age": 1.2,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $34/hr",
-      1
      ]
     ]
    },
@@ -37512,6 +37513,54 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
+   "id": "ls:d5e85bac-e66d-4ac0-9624-4882e3634ade",
+   "listing_only": true,
+   "company": "Ralliant",
+   "title": "System Level Verification Engineer Intern",
+   "location": "United States",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168",
+   "posted": "2026-11-19",
+   "body": "System Level Verification Engineer Intern. Term: Summer 2027. Listed on Simplify; full description on the company site.",
+   "season": "ok",
+   "src": "Internship feed (boards down)",
+   "score": {
+    "total": 32,
+    "base": 36,
+    "fit": 25,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": -4,
+    "age": 44.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "description not fetched",
+      14
+     ],
+     [
+      "title: verification",
+      7
+     ],
+     [
+      "body: verification",
+      4
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-12-19T09:18:03+00:00"
+  },
+  {
    "id": "ls:e55aaa90-b753-4297-92ee-e5b2204a1c52",
    "listing_only": true,
    "company": "Saab",
@@ -40075,61 +40124,6 @@
    "stale": true
   },
   {
-   "id": "sf:careers.ll.mit.edu:1439633800",
-   "title": "Summer Research Program Intern 2027, Systems & Analysis (Group 10-09)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&amp;-Analysis-%28Group-10-09%29-MA-02420/1439633800/",
-   "posted": "2026-12-10",
-   "body": "> The Systems and Analysis group evaluates concepts vital to maintaining the technological advantage of the United States Air Force. Our recommendations inform government decision-makers and impact future military acquisitions and current day missions. Our independent assessments rely on modeling and simulation at the right fidelity, backed by ground and flight testing performed by our partner group, Tactical Defense Systems. We work on a broad range of topics critical to Air Force missions: Survivability of aircraft against air defenses \u2013 today and into the future (strike bombers, fighter jets, reconnaissance aircraft, and aerial refueling tankers) Enabling fighter technologies and air combat tactics Tactical sensor performance across the electromagnetic spectrum \u2013 radar to infrared Impact of radar jamming and electronic protection techniques Advanced air-to-air missile and air-to-surface weapon capabilities Myth-busting of unconventional technologies for military applications Position Overview As a summer intern, you will: Learn systems analysis skills. Our staff excel at approaching large, complex problems by breaking them down into their basic components, evaluating what matters at the appropriate fidelity, and explaining key drivers to non-technical audiences. Conduct a summer project with guidance from a full-time staff mentor. Projects typically revolve around developing physics-based models and data analysis tools to support group assessments (spanning a range of focus areas). Specific summer project assignments may be tailored to the interest / background of the intern. Collaborate with full-time staff mentor to research and compile relevant technical information and participate in bi-weekly status meetings with the group. Run small-scale simulations and investigate technical topics using the models and data analysis tools created over the summer. Deliver an end-of-summer presentation to interns and staff summarizing your internship project. This includes working with a team of professional graphic artists to build clear, concise, and technically accurate slides suitable for a wide range of audiences. Have the opportunity to flex technical skills beyond group project by participating in a friendly laboratory-wide internship competition to pitch a new technique or device to solve a current-day problem. Desired Skills Given the wide range of focus areas in our group, we seek the following attributes: Our staff members come from a wide range of academic backgrounds, including physics, astronomy, chemistry, engineering, computer science, mathematics, and economics. We will consider candidates that have completed at least 2 years towards a degree (BS/BA/MS/PhD) in any technical field within science, math, or engineering. Ability to program in a technical environment (e.g., MATLAB, Python, C++, Java, etc.). Strong technical skills, intellectual curiosity, and eagerness to tackle open-ended problems Demonstrated ability to communicate complex technical information to a broad audience. Interest in modeling and simulation. Our group is software-focused, but we do collaborate with other hardware-focused groups to validate our models with test data. We are committed to building an inclusive and well-rounded workplace with diverse backgrounds and skillsets. We encourage any interested candidate to apply to our team even if your past experience doesn't align with every job responsibility included in this role. You may be just the right candidate for this or other roles. Summer Research Program The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates below are effective January 2026 \u2013 December 2026 and will be reviewed again for Summer 2027. Rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43463 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 30,
-    "base": 30,
-    "fit": 18,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.0,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 23.2,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "body: doe",
-      3
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $34/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "wd:micron:JR114110",
    "title": "Intern - CMOS Process Integration",
    "location": "Boise, ID - ID1, United States of America",
@@ -40981,12 +40975,12 @@
    "first_seen": "2026-12-20T04:27:32+00:00"
   },
   {
-   "id": "ph:jobs.baesystems.com:131043BR",
-   "title": "Quality Engineering Intern III (Summer 2027) San Diego, CA",
+   "id": "ph:jobs.baesystems.com:131046BR",
+   "title": "Program Quality Engineering Intern III (Summer 2027), San Diego, CA",
    "location": "San Diego, California, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/131043BR",
+   "url": "https://jobs.baesystems.com/us/en/job/131046BR",
    "posted": "2026-12-26",
-   "body": "Join our team as a Quality Engineering Intern III, where you will analyze quality data, identify improvement opportunities, and collaborate with cross-functional teams to enhance product and process quality. Ideal for candidates pursuing a technical degree with strong analytical and communication skills.",
+   "body": "We are seeking a Program Quality Engineering Intern to support software development and hardware production, ensuring products meet quality standards. You will apply lean strategies and collaborate with cross-functional teams. Ideal for candidates transitioning into junior or senior years with a technical background and strong analytical and communication skills.",
    "season": "ok",
    "company": "BAE Systems",
    "src": "BAE Systems",
@@ -41024,12 +41018,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ph:jobs.baesystems.com:131046BR",
-   "title": "Program Quality Engineering Intern III (Summer 2027), San Diego, CA",
+   "id": "ph:jobs.baesystems.com:131043BR",
+   "title": "Quality Engineering Intern III (Summer 2027) San Diego, CA",
    "location": "San Diego, California, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/131046BR",
+   "url": "https://jobs.baesystems.com/us/en/job/131043BR",
    "posted": "2026-12-26",
-   "body": "We are seeking a Program Quality Engineering Intern to support software development and hardware production, ensuring products meet quality standards. You will apply lean strategies and collaborate with cross-functional teams. Ideal for candidates transitioning into junior or senior years with a technical background and strong analytical and communication skills.",
+   "body": "Join our team as a Quality Engineering Intern III, where you will analyze quality data, identify improvement opportunities, and collaborate with cross-functional teams to enhance product and process quality. Ideal for candidates pursuing a technical degree with strong analytical and communication skills.",
    "season": "ok",
    "company": "BAE Systems",
    "src": "BAE Systems",
@@ -48532,12 +48526,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ph:jobs.baesystems.com:131670BR",
-   "title": "Industrial Engineering Intern II, Summer 2027 - Nashua, NH",
-   "location": "Nashua, New Hampshire, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/131670BR",
+   "id": "ph:jobs.baesystems.com:131045BR",
+   "title": "Continuous Improvement Engineering Intern III (Summer 2027) Merrimac, NH",
+   "location": "Merrimack, New Hampshire, United States",
+   "url": "https://jobs.baesystems.com/us/en/job/131045BR",
    "posted": "2026-12-26",
-   "body": "Join our team as an Industrial Engineering Intern II, supporting the Electronic Combat Solutions group at BAE Systems. Collaborate with experienced engineers to analyze and optimize complex processes in a high-stakes production environment. Ideal for students in business or engineering with strong problem-solving and communication skills.",
+   "body": "We are recruiting a Continuous Improvement Engineering Intern III to support advanced electronics projects at BAE Systems, Inc. Collaborate with experienced engineers, apply lean strategies, and contribute to quality management. Ideal for students in their junior or senior year pursuing a technical degree, eager to gain hands-on experience in a dynamic, mission-driven environment.",
    "season": "ok",
    "company": "BAE Systems",
    "src": "BAE Systems",
@@ -48571,12 +48565,12 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ph:jobs.baesystems.com:131045BR",
-   "title": "Continuous Improvement Engineering Intern III (Summer 2027) Merrimac, NH",
-   "location": "Merrimack, New Hampshire, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/131045BR",
+   "id": "ph:jobs.baesystems.com:131670BR",
+   "title": "Industrial Engineering Intern II, Summer 2027 - Nashua, NH",
+   "location": "Nashua, New Hampshire, United States",
+   "url": "https://jobs.baesystems.com/us/en/job/131670BR",
    "posted": "2026-12-26",
-   "body": "We are recruiting a Continuous Improvement Engineering Intern III to support advanced electronics projects at BAE Systems, Inc. Collaborate with experienced engineers, apply lean strategies, and contribute to quality management. Ideal for students in their junior or senior year pursuing a technical degree, eager to gain hands-on experience in a dynamic, mission-driven environment.",
+   "body": "Join our team as an Industrial Engineering Intern II, supporting the Electronic Combat Solutions group at BAE Systems. Collaborate with experienced engineers to analyze and optimize complex processes in a high-stakes production environment. Ideal for students in business or engineering with strong problem-solving and communication skills.",
    "season": "ok",
    "company": "BAE Systems",
    "src": "BAE Systems",
@@ -49523,57 +49517,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "sf:jobs.l3harris.com:1330385100",
-   "title": "Materials & Processes Engineering Intern (Orange, VA)",
-   "location": "Orange, VA, US, 22701-8963",
-   "url": "https://jobs.l3harris.com/job/Orange-Materials-&amp;-Processes-Engineering-Intern-%28Orange%2C-VA%29-VA-22701-8963/1330385100/",
-   "posted": "2026-12-27",
-   "body": "> Job Title : Intern, Materials & Processes Engineering Job ID : 29384 Job Location : Virginia Job Schedule : 9/80 \u2013 9 hours Monday \u2013 Thursday, 8 hours every other Friday Job Description : The Energetic & Propellant Development classification is responsible for performing chemical research and analysis tasks to support propellant and compound synthesis and characterization, combustion and diagnostics, chemical synthesis and characterization, material qualification and compatibility, environmental compliance and remediation activities, and manufacturing processes. Conceives, organizes, promotes and executes ideas and plans to improve energetics, propulsion and warhead systems in a timely and cost efficient manner. Develops research proposals to provide a technically and economically sound basis for developing and evaluating new or improved products, synthetic methods, processes and analytical and physical testing techniques. Recommends utilization of the results or changes in the scope of work or termination of a project. Knowledge of: Pertinent codes, rules, and regulations related to areas of assignments Principles of Good Laboratory Practices and Protocols Use of chemical laboratory process and test equipment, specialized analytical equipment, and various computer/software systems Environmental Protection Agency (EPA) or other specialized testing protocols Principles of chemistry, mathematics, statistics, mechanics, and physics, and the ability to relate these to laboratory assignments Quality assurance protocols and general laboratory safety Safety and health standards (OSHA and CALOSHA Laboratory Standard) related to laboratory testing procedures and practices Computers and applicable software Ability to: Effectively communicate clearly and concisely both verbally and in writing Conduct laboratory testing in accordance with approved work instructions Analyze and interpret results of laboratory testing, keep records, and prepare accurate reports of laboratory activities Interpret and apply specific cases, provisions of laws, rules, or regulations encountered at work Establish and maintain cooperative working relationships with others Independently develop and administer unique testing and research techniques and methods Independently develop novel concepts and technical approaches for the purpose of improving/creating opportunities Maintain a variety of test and research records Qualifications: Candidates must be in enrolled in Chemical Engineering discipline or similar major, and be returning to school upon the completion of their internship In compliance with pay transparency requirements, the salary range for this role is $22/hr-$40.50/hrThis is not a guarantee of compensation or salary, as final offer amount may vary based on factors including but not limited to experience and geographic location. L3Harris also offers a variety of benefits, including relocation stipend, 401(k), EAP, and company-paid holidays. The specific programs and options available to an employee may vary depending on date of hire, schedule type, and the applicability of collective bargaining agreements. <span",
-   "season": "unstated",
-   "company": "L3Harris Technologies",
-   "src": "L3Harris Technologies",
-   "score": {
-    "total": 25,
-    "base": 19,
-    "fit": 8,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     22.0,
-     40.5
-    ],
-    "rate_src": "stated",
-    "fresh": 6,
-    "age": 6.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "title: process",
-      3
-     ],
-     [
-      "pay $31/hr",
-      0
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-11-12T00:33:22+00:00"
-  },
-  {
    "id": "sr:LLNL:3743990017471976",
    "title": "Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027",
    "location": "Livermore, CA, us",
@@ -50015,7 +49958,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-05T07:38:20+00:00"
+   "first_seen": "2026-12-05T07:38:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:regalrexnord:R26_06208",
@@ -50556,49 +50500,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "ph:jobs.baesystems.com:131044BR",
-   "title": "Quality Engineering Intern III (Summer 2027) Endicott, NY",
-   "location": "Endicott, New York, United States",
-   "url": "https://jobs.baesystems.com/us/en/job/131044BR",
-   "posted": "2026-12-02",
-   "body": "We are currently hiring a Quality Engineering Intern III to support product disposition activities and documentation, analyze quality data, and collaborate on process improvement projects. Ideal for students in their junior or senior year or pursuing a technical degree, this role offers hands-on experience in a dynamic aerospace environment.",
-   "season": "ok",
-   "company": "BAE Systems",
-   "src": "BAE Systems",
-   "score": {
-    "total": 24,
-    "base": 24,
-    "fit": 7,
-    "loc": 6,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     32,
-     32
-    ],
-    "rate_src": "trajectory",
-    "fresh": 0,
-    "age": 31.2,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "title: quality",
-      3
-     ],
-     [
-      "est. pay $32/hr",
-      0
-     ]
-    ]
-   },
-   "first_seen": "2026-11-17T14:21:07+00:00"
-  },
-  {
    "id": "ph:jobs.baesystems.com:131041BR",
    "title": "Quality Engineering Intern II (Summer 2027) Cedar Rapids, IA",
    "location": "Cedar Rapids, Iowa, United States",
@@ -50640,6 +50541,49 @@
     ]
    },
    "first_seen": "2026-11-12T00:33:22+00:00"
+  },
+  {
+   "id": "ph:jobs.baesystems.com:131044BR",
+   "title": "Quality Engineering Intern III (Summer 2027) Endicott, NY",
+   "location": "Endicott, New York, United States",
+   "url": "https://jobs.baesystems.com/us/en/job/131044BR",
+   "posted": "2026-12-02",
+   "body": "We are currently hiring a Quality Engineering Intern III to support product disposition activities and documentation, analyze quality data, and collaborate on process improvement projects. Ideal for students in their junior or senior year or pursuing a technical degree, this role offers hands-on experience in a dynamic aerospace environment.",
+   "season": "ok",
+   "company": "BAE Systems",
+   "src": "BAE Systems",
+   "score": {
+    "total": 24,
+    "base": 24,
+    "fit": 7,
+    "loc": 6,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     32,
+     32
+    ],
+    "rate_src": "trajectory",
+    "fresh": 0,
+    "age": 31.2,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "title: quality",
+      3
+     ],
+     [
+      "est. pay $32/hr",
+      0
+     ]
+    ]
+   },
+   "first_seen": "2026-11-17T14:21:07+00:00"
   },
   {
    "id": "sf:careers.bwxt.com:1452136500",
@@ -52782,6 +52726,49 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "sf:jobs.l3harris.com:1458250500",
+   "title": "Intern, Tool Design Engineer",
+   "location": "Huntsville, AL, US, 35824",
+   "url": "https://jobs.l3harris.com/job/Huntsville-Intern%2C-Tool-Design-Engineer-AL-35824/1458250500/",
+   "posted": "",
+   "body": "",
+   "season": "unstated",
+   "company": "L3Harris Technologies",
+   "src": "L3Harris Technologies",
+   "score": {
+    "total": 23,
+    "base": 20,
+    "fit": 9,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     25.0,
+     36.5
+    ],
+    "rate_src": "company",
+    "fresh": 3,
+    "age": 15.5,
+    "age_basis": "found",
+    "tier": "B",
+    "why": [
+     [
+      "title: design engineer",
+      12
+     ],
+     [
+      "est. pay $31/hr",
+      0
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
    "id": "sf:jobs.l3harris.com:1428462000",
@@ -55150,7 +55137,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-19T22:29:07+00:00"
+   "first_seen": "2026-11-19T22:29:07+00:00",
+   "stale": true
   },
   {
    "id": "wd:sierraspace:R26562",
@@ -61017,8 +61005,8 @@
    "title": "Material Process Engineering Intern",
    "location": "Huntsville, AL, US, 35806",
    "url": "https://jobs.l3harris.com/job/Huntsville-Material-Process-Engineering-Intern-AL-35806/1460099700/",
-   "posted": "2026-12-18",
-   "body": "> Job Title: Material Process Engineer Intern Job Code: 38275 Job Location: Huntsville, AL Job Schedule: 9/80: Employees work 9 out of every 14 days \u2013 totaling 80 hours worked, and have every other Friday off Job Description: This position will work in the Advanced Manufacturing Facility\u2019s (AMF) Materials and Process Engineering Laboratory and will be responsible for supporting the lab\u2019s functions of conducting tests to support material acceptance testing, material shelf-life extension testing, and inert materials characterization. This position will also aid in laboratory operations such as 5S+1, workflow maximization, and equipment management. This position will report to the Materials and Processes Engineering AMF Laboratory Manager in Huntsville, AL. Essential Functions: Test non-metallic materials using a variety of measurement instruments and equipment such as balances, universal testing machines, ovens, hotplates, hydraulic presses, thermal testing equipment and SEM. Fabricate, cure, and inspect non-metallic materials test panels as needed, utilizing equipment such as ovens, caul plates, hydraulic presses, and autoclaves. Assist chemists with general wet chemistry processes. Conduct testing according to ASTM/MIL/ISO etc standards, standard work documents, and custom work requests. Measure specific properties and record the data, performing calculations to generate a report, according to material specification requirements. Assist investigations in production and development programs, suggesting specific relevant testing, and carefully presenting the extent of information gained. Assist in optimization of new laboratory set up. Communicate with members from other teams and departments to facilitate work and assist with enterprise test efforts. Maintain laboratory readiness and cleanliness through 5S+1, kitting, and continuous improvement initiatives Qualifications: To be eligible, applicants must be pursuing a bachelor\u2019s degree in Materials Engineering, Mechanical Engineering, Chemical Engineering, or appropriate discipline. Preferred Additional Skills: Basic knowledge of polymeric materials Working knowledge of Microsoft Software applications (Excel, Word, PowerPoint) <span",
+   "posted": "",
+   "body": "",
    "season": "unstated",
    "company": "L3Harris Technologies",
    "src": "L3Harris Technologies",
@@ -61035,8 +61023,8 @@
     ],
     "rate_src": "company",
     "fresh": 3,
-    "age": 15.2,
-    "age_basis": "posted",
+    "age": 14.3,
+    "age_basis": "found",
     "tier": "B",
     "why": [
      [
@@ -62839,49 +62827,6 @@
     ]
    },
    "first_seen": "2026-12-28T15:39:24+00:00"
-  },
-  {
-   "id": "sf:careers.ll.mit.edu:1439640600",
-   "title": "Summer Research Program Intern 2027, - RF, Radar, and Signal Processing (Group 10-07)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-RF%2C-Radar%2C-and-Signal-Processing-%28Group-10-07%29-MA-02420/1439640600/",
-   "posted": "2026-12-10",
-   "body": "> The Advanced Capabilities and Systems Group is an agile, innovative, multi-disciplinary team developing novel system and technology concepts that address the nation\u2019s critical security challenges. The group leverages focused analysis to understand solutions to defense and intelligence problems and then develops the solutions in a fast cycle of experimentation and prototyping. The group supports the Army, Air Force, Navy, Special Operations Forces, the Intelligence Community, and other government agencies in a wide variety of prototyping efforts principally focused on radio frequency systems, EO/IR sensors, and Unmanned Aerial System (UAS). The Group consists of talented technical staff with expertise in electromagnetics, signal processing, radio frequency systems, antenna design, statistics, optimization, machine learning, autonomous control, aero design, software engineering, and embedded systems. Job Description The Advanced Capabilities & Systems Group is seeking summer internship candidates to conduct research and analyze advanced wireless communication, radar, and electronic warfare techniques and signal processing algorithms both in the laboratory and in the field. Strong candidates will have experience with signal processing theory, which may include digital communications, RF propagation phenomena, modulation and coding, medium access control, and/or multiple access techniques. In addition to the above topics, there are other potential summer internship opportunities with the group, and we will broadly consider candidates meeting the position requirements below. Position Requirements Pursuing a BS, MS, or PhD in Electrical Engineering, Computer Science, Physics, Applied Mathematics, or similar field. Demonstrated excellence in communication skills and the ability to convey technical concepts in a clear, concise manner to a wide spectrum of audiences. Desired Skills Experience in signal processing techniques, data analysis tools (e.g. MATLAB), and C or C++ programming is strongly desired. Compensation Hourly pay rates below are effective January 2026 \u2013 December 2026 and will be reviewed again for Summer 2027. Rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour At MIT Lincoln Laboratory, our exceptional career opportunities include many outstanding benefits to help you stay healthy, feel supported, and enjoy a fulfilling work-life balance. Benefits offered to employees include: Comprehensive health, dental, and vision plans MIT-funded pension Matching 401K Paid leave (including vacation, sick, parental, military, etc.) Tuition reimbursement and continuing education programs Mentorship programs A range of work-life balance options ... and much more! Please visit our Benefits page for more information. As an employee of MIT, you can also take advantage of other voluntary benefits, discounts and perks . Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43362 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 17,
-    "base": 17,
-    "fit": 5,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.0,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 23.2,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: process",
-      3
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $34/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "or:fa-evmr-saasfaprod1:42619",
@@ -65127,8 +65072,8 @@
     "traj": 10,
     "pay": -2,
     "rate": [
-     25.0,
-     30.0
+     26.0,
+     28.5
     ],
     "rate_src": "company",
     "fresh": 0,
@@ -65145,7 +65090,7 @@
       4
      ],
      [
-      "est. pay $28/hr",
+      "est. pay $27/hr",
       -2
      ],
      [
@@ -73898,7 +73843,8 @@
      ]
     ]
    },
-   "first_seen": "2026-11-17T13:01:19+00:00"
+   "first_seen": "2026-11-17T13:01:19+00:00",
+   "stale": true
   },
   {
    "id": "sr:BoschGroup:744000167690021",
@@ -79818,13 +79764,6 @@
   },
   {
    "company": "MIT Lincoln Laboratory",
-   "title": "Summer Research Program Intern 2027, Communications Networks & Analysis (Group 06-65)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Communications-Networks-&amp;-Analysis-%28Group-06-65%29-MA-02420/1438265400/",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "MIT Lincoln Laboratory",
    "title": "Summer Research Program Intern 2027, Electric Grid Communications Security, Energy Systems (Gr 47)",
    "location": "",
    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Electric-Grid-Communications-Security%2C-Energy-Systems-%28Gr-47%29-MA-02420/1444706900/",
@@ -79853,10 +79792,17 @@
   },
   {
    "company": "MIT Lincoln Laboratory",
-   "title": "Summer Research Program Intern 2027, Tactical Edge Communications (Group 06-62)",
+   "title": "Summer Research Program Intern 2027, Space Surveillance Systems (Group 09-92)",
    "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Edge-Communications-%28Group-06-62%29-MA-02420/1437454900/",
-   "reason": "non-ME discipline"
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Surveillance-Systems-%28Group-09-92%29-MA-02420/1437460500/",
+   "reason": "no mechanical signal"
+  },
+  {
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern 2027, Systems & Analysis (Group 10-09)",
+   "location": "",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&amp;-Analysis-%28Group-10-09%29-MA-02420/1439633800/",
+   "reason": "no mechanical signal"
   },
   {
    "company": "MIT Lincoln Laboratory",
@@ -79952,6 +79898,13 @@
   {
    "company": "Microsoft",
    "title": "Construction Project Management INTERN",
+   "location": "ON,CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Construction Project Management INTERN",
    "location": "Santiago de Quer\u00e9taro, Qro., MX",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
    "reason": "non-ME discipline"
@@ -79961,13 +79914,6 @@
    "title": "Construction Project Management INTERN",
    "location": "SP,BR",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
    "reason": "non-ME discipline"
   },
   {
@@ -80357,6 +80303,13 @@
   },
   {
    "company": "Qualcomm",
+   "title": "Mobile/OEM Account Sales Intern (Sao Paolo)",
+   "location": "S\u00e3o Paulo, SP, BR",
+   "url": "https://careers.qualcomm.com/careers/job/446723040248",
+   "reason": "non-ME discipline"
+  },
+  {
+   "company": "Qualcomm",
    "title": "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
    "location": "San Diego, CA, US; Tempe, AZ, US; Irvine, CA, US; Santa Clara, CA, US",
    "url": "https://careers.qualcomm.com/careers/job/446720740912",
@@ -80389,13 +80342,6 @@
    "location": "North Kingstown, Rhode Island, USA",
    "url": "https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3",
    "reason": "no mechanical signal"
-  },
-  {
-   "company": "Ralliant",
-   "title": "Supply Chain & Procurement Intern - Summer 2027",
-   "location": "Plainville, CT, United States",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10679",
-   "reason": "non-ME discipline"
   },
   {
    "company": "Reliable Robotics",
