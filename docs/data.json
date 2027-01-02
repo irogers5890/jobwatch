@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-02T07:42:46+00:00",
- "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/53267676895",
- "scanned": 30563,
+ "generated": "2027-01-02T08:03:08+00:00",
+ "run_url": "https://github.com/irogers5890/jobwatch/actions/runs/53269657717",
+ "scanned": 30478,
  "boards": 390,
  "errors": [
   {
    "company": "3M",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 3
   },
   {
@@ -37,7 +37,7 @@
   {
    "company": "Abbott",
    "board": "workday",
-   "error": "failed after 3 tries: Expecting value: line 1 column 1 (char 0)",
+   "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
    "kept": 2
   },
   {
@@ -551,6 +551,12 @@
    "kept": 25
   },
   {
+   "company": "Microsoft",
+   "board": "eightfold",
+   "error": "failed after 3 tries: HTTP 429",
+   "kept": 2
+  },
+  {
    "company": "Moog",
    "board": "workday",
    "error": "Workday is refusing this network (HTTP 429); skipped, last postings kept",
@@ -894,14 +900,14 @@
   }
  ],
  "dropped": {
-  "no mechanical signal": 207,
-  "non-ME discipline": 722,
-  "not a student req": 26945,
-  "no Summer/Fall 2027": 229,
+  "no mechanical signal": 205,
+  "non-ME discipline": 713,
+  "not a student req": 26944,
+  "no Summer/Fall 2027": 225,
   "outside the US": 317,
-  "software / data / AI role": 696,
-  "off-target season in title": 178,
-  "master's/PhD only": 400,
+  "software / data / AI role": 704,
+  "off-target season in title": 177,
+  "master's/PhD only": 326,
   "degree-level blocker": 2
  },
  "jobs": [
@@ -1665,6 +1671,69 @@
     ]
    },
    "first_seen": "2026-12-17T16:02:25+00:00"
+  },
+  {
+   "id": "sf:careers.ll.mit.edu:1391103300",
+   "title": "CAD Design Specialist CO-OP | Group 07-71 |  June - November 2027",
+   "location": "",
+   "url": "https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2027-MA-02420/1391103300/",
+   "posted": "2027-01-02",
+   "body": "> The Mechanical Engineering Group provides innovative mechanical solutions for a wide range of advanced technologies. Our work has been in the areas of laser communication, high-energy lasers, telescopes, biomechanical materials, hypersonics, and radars, for systems deployed on ground, maritime, air- and space-borne platforms. We have expertise in precision engineering, opto-mechanisms, electronics packaging, large structures, composite materials, and additive manufacturing. We are the Engineering Division's center for3Ddesign and data management, and are involved in every step of a program's execution from conceptual design to system integration and test. Position Description The group seeks a program intern to assist specialist and technical staff members with cutting-edge CAD modeling to aid research and program execution in the Mechanical/Aerospace engineering. This role will provide hands-on experience in 3D modeling, drafting, and design documentation while contributing to real-world mechanical design projects. The intern will gain exposure to the full design process, from concept generation through detailed CAD modeling and drawing release. Duties could include : Create and update 3D CAD models and 2D drawings of mechanical components and assemblies using SolidWorks. Assist in preparing detailed design documentation, including engineering drawings, bills of materials (BOMs),and revision updates. Support engineers in developing prototypes by providing accurate CAD data for manufacturing procurement. Conduct tolerance stack-up analyses, design for manufacturability (DFM) reviews, and drawing quality checks under supervision. Collaborate with cross-functional teams (engineering, analyst, procurement, manufacturing) to ensure designs meet requirements and standards. Participate in design reviews and incorporate feedback into models and drawings. Maintain CAD file organization, version control, and data management within the PLM system. In addition to specific technical tasks, an employment experience at Lincoln Laboratory offers: The opportunity to generate real-world impact to national security and broader society through your work on challenging technology problems. Exposure to a broad and deep range of technologies, expertise, and senior government stakeholders. A strong culture of team success through individual growth. This includes technical and professional development courses, and mentorship opportunities to continue your career journey. A diverse workplace with an emphasis on work-life balance, employee resource groups, and other exciting opportunities. A successful candidate : Will be enrolled in a degree program of study in Mechanical Engineering, Aeronautics/Astronautics, Aerospace Engineering, Civil Engineering, or Physics. Have completed classes or strong familiarity with 3D CAD modeling utilizing SolidWorks. Basic understanding of mechanical design principles, materials, and manufacturing processes. Strong attention to detail and ability to create accurate, clear engineering drawings. Good communication skills and willingness to work in a collaborative environment. Ability to manage multiple tasks and meet deadlines. Preferred Skills (nice to have): Experience with Geometric Dimensioning & Tolerancing (GD&T). Exposure to simulation tools (FEA, CFD) or rapid prototyping. Knowledge of CAD data management systems (ARAS Innovator). Compensation: $25.00 - $32.00 per hour depending on years of education completed. Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 42981 <span",
+   "season": "ok",
+   "company": "MIT Lincoln Laboratory",
+   "src": "MIT Lincoln Laboratory",
+   "score": {
+    "total": 81,
+    "base": 69,
+    "fit": 60,
+    "loc": 0,
+    "traj": 11,
+    "pay": -2,
+    "rate": [
+     25.0,
+     32.0
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "A",
+    "why": [
+     [
+      "body: tolerance stack",
+      9
+     ],
+     [
+      "body: gd&t",
+      8
+     ],
+     [
+      "body: mechanism",
+      7
+     ],
+     [
+      "body: dfm",
+      7
+     ],
+     [
+      "body: engineering drawings",
+      6
+     ],
+     [
+      "body: rapid prototyping",
+      5
+     ],
+     [
+      "body: tolerance",
+      4
+     ],
+     [
+      "body: prototype",
+      4
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "ab:reliable-robotics:bac27e34-c847-42f7-96d6-2bbd42df649c",
@@ -5343,69 +5412,6 @@
    "first_seen": "2026-12-28T20:19:49+00:00"
   },
   {
-   "id": "sf:careers.ll.mit.edu:1391103300",
-   "title": "CAD Design Specialist CO-OP | Group 07-71 |  June - November 2027",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2027-MA-02420/1391103300/",
-   "posted": "2026-12-04",
-   "body": "> The Mechanical Engineering Group provides innovative mechanical solutions for a wide range of advanced technologies. Our work has been in the areas of laser communication, high-energy lasers, telescopes, biomechanical materials, hypersonics, and radars, for systems deployed on ground, maritime, air- and space-borne platforms. We have expertise in precision engineering, opto-mechanisms, electronics packaging, large structures, composite materials, and additive manufacturing. We are the Engineering Division's center for3Ddesign and data management, and are involved in every step of a program's execution from conceptual design to system integration and test. Position Description The group seeks a program intern to assist specialist and technical staff members with cutting-edge CAD modeling to aid research and program execution in the Mechanical/Aerospace engineering. This role will provide hands-on experience in 3D modeling, drafting, and design documentation while contributing to real-world mechanical design projects. The intern will gain exposure to the full design process, from concept generation through detailed CAD modeling and drawing release. Duties could include : Create and update 3D CAD models and 2D drawings of mechanical components and assemblies using SolidWorks. Assist in preparing detailed design documentation, including engineering drawings, bills of materials (BOMs),and revision updates. Support engineers in developing prototypes by providing accurate CAD data for manufacturing procurement. Conduct tolerance stack-up analyses, design for manufacturability (DFM) reviews, and drawing quality checks under supervision. Collaborate with cross-functional teams (engineering, analyst, procurement, manufacturing) to ensure designs meet requirements and standards. Participate in design reviews and incorporate feedback into models and drawings. Maintain CAD file organization, version control, and data management within the PLM system. In addition to specific technical tasks, an employment experience at Lincoln Laboratory offers: The opportunity to generate real-world impact to national security and broader society through your work on challenging technology problems. Exposure to a broad and deep range of technologies, expertise, and senior government stakeholders. A strong culture of team success through individual growth. This includes technical and professional development courses, and mentorship opportunities to continue your career journey. A diverse workplace with an emphasis on work-life balance, employee resource groups, and other exciting opportunities. A successful candidate : Will be enrolled in a degree program of study in Mechanical Engineering, Aeronautics/Astronautics, Aerospace Engineering, Civil Engineering, or Physics. Have completed classes or strong familiarity with 3D CAD modeling utilizing SolidWorks. Basic understanding of mechanical design principles, materials, and manufacturing processes. Strong attention to detail and ability to create accurate, clear engineering drawings. Good communication skills and willingness to work in a collaborative environment. Ability to manage multiple tasks and meet deadlines. Preferred Skills (nice to have): Experience with Geometric Dimensioning & Tolerancing (GD&T). Exposure to simulation tools (FEA, CFD) or rapid prototyping. Knowledge of CAD data management systems (ARAS Innovator). Compensation: $25.00 - $32.00 per hour depending on years of education completed. Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 42981 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 69,
-    "base": 69,
-    "fit": 60,
-    "loc": 0,
-    "traj": 11,
-    "pay": -2,
-    "rate": [
-     25.0,
-     32.0
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "A",
-    "why": [
-     [
-      "body: tolerance stack",
-      9
-     ],
-     [
-      "body: gd&t",
-      8
-     ],
-     [
-      "body: mechanism",
-      7
-     ],
-     [
-      "body: dfm",
-      7
-     ],
-     [
-      "body: engineering drawings",
-      6
-     ],
-     [
-      "body: rapid prototyping",
-      5
-     ],
-     [
-      "body: tolerance",
-      4
-     ],
-     [
-      "body: prototype",
-      4
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "or:fa-evmr-saasfaprod1:41816",
    "title": "Mechanical Design Intern",
    "location": "United States",
@@ -8546,6 +8552,69 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "sf:corningjobs.corning.com:1456053800",
+   "title": "Automation Engineering Intern",
+   "location": "",
+   "url": "https://corningjobs.corning.com/job/Apodaca-Automation-Engineering-Intern-NLE-66614/1456053800/",
+   "posted": "2027-01-02",
+   "body": "> Role Purpose: Support Regional Automation projects through equipment concept development and manufacturing process improvements. Responsibilities : Support projects from initial concept through equipment implementation. Assist with equipment concepts, layouts, process flows, and functional requirements. Identify opportunities to improve manufacturing processes and productivity. Collect process data and technical information for solution development. Prepare presentations, equipment documentation, project updates, and action tracking. Collaborate with engineering, manufacturing, and suppliers during concept reviews and project execution. Qualifications : Currently pursuing a bachelor\u2019s degree in Automation, Mechatronics, Electromechanical, Mechanical Engineering, or a related field. Available to complete an internship or professional residency program. Intermediate English and Spanish communication skills. Required Skills : Basic knowledge of automation systems, sensors, actuators, pneumatics, motors, and machine components. Ability to understand process flows, equipment functions, and basic technical drawings. Basic analytical, problem-solving, and technical documentation skills. Ability to organize assigned tasks and collaborate with engineering and manufacturing teams. Desired Skills : \u2022 Exposure to or basic knowledge of PLCs, robotics, machine vision, motion control, or industrial control systems. Ability to use 2D or 3D CAD software to develop concept designs and layouts for automated equipment. Interest in equipment design, manufacturing technology, and process improvement. Soft Skills : Clear communication and teamwork. Proactive, organized, and detail-oriented. Willingness to learn and take ownership of assigned tasks. <span",
+   "season": "unstated",
+   "company": "Corning",
+   "src": "Corning",
+   "score": {
+    "total": 61,
+    "base": 49,
+    "fit": 29,
+    "loc": 0,
+    "traj": 12,
+    "pay": 8,
+    "rate": [
+     40.88,
+     79.62
+    ],
+    "rate_src": "company",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "est. pay $60/hr",
+      8
+     ],
+     [
+      "body: machine vision",
+      7
+     ],
+     [
+      "body: actuator",
+      6
+     ],
+     [
+      "body: electromechanical",
+      6
+     ],
+     [
+      "body: mechatronics",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: drawings",
+      3
+     ],
+     [
+      "season not stated",
+      -3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-05T07:38:20+00:00"
+  },
+  {
    "id": "sf:corningjobs.corning.com:1446890900",
    "title": "Product Development Engineer Intern - Summer 2027",
    "location": "",
@@ -9855,7 +9924,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-01T08:04:13+00:00"
+   "first_seen": "2026-12-01T08:04:13+00:00",
+   "stale": true
   },
   {
    "id": "wd:philips:592206",
@@ -11110,6 +11180,69 @@
    },
    "first_seen": "2026-11-12T00:33:22+00:00",
    "stale": true
+  },
+  {
+   "id": "sf:jobs.l3harris.com:1456092900",
+   "title": "Manufacturing Engineering Intern",
+   "location": "Mason, OH, US, 45040",
+   "url": "https://jobs.l3harris.com/job/Mason-Manufacturing-Engineering-Intern-OH-45040/1456092900/",
+   "posted": "2027-01-02",
+   "body": "> Job Title: Manufacturing Engineer Intern Job Code: 38351 Job Location: Mason, OH Job Schedule: 9/80: Employees work 9 out of every 14 days \u2013 totaling 80 hours worked, and have every other Friday off Job Description: The Manufacturing Intern will assist in supporting the production of high-reliability electronic hardware for Tactical Satellite equipment, including SMT(Surface Mount Technology) solder assembly, mechanical integration, and environmental testing. Responsibilities include establishing work instructions, developing process procedures, qualifying new tools/equipment, overseeing non-conformance reviews, implementing engineering changes, maintaining labor standards, and process controls. Additionally, the engineer will assist senior engineers with new product introductions, root-cause investigations, and continuous improvement initiatives. Essential Functions: Implement and analyze manufacturing plans and projects. Design, develop, and transfer manufacturing and engineering tools, strategies, and systems. Develop manufacturing strategies for specific products and processes. Interface with engineering to coordinate the release of new products. Estimate manufacturing costs, determine time standards, and recommend tooling and process requirements for new or existing product lines. Maintain records and reporting systems to coordinate manufacturing operations. Work closely with cross-functional Integrated Product Teams (IPTs) to oversee the development and transfer of new products from Engineering to Production. Create work instructions, assembly routings, and establish labor/cycle time standards. Perform economic analyses to identify and address variances in planned labor and cycle times. Maintain manufacturing processes and oversee process equipment. Develop/procure manufacturing tooling and qualify materials required for new product introduction (NPI). Attend daily shift huddles and support product line key performance indicators (KPIs). Support root cause analyses and implement corrective actions to address product non-conformances. Qualifications: To be eligible, applicants must be pursuing a bachelor\u2019s degree in mechanical engineering, electrical Engineering, chemical Engineering, Industrial Engineering or related field Preferred Skills: Experience with soldering and/or basic electronic manufacturing processes Experience with basic CAD software (AutoCAD, SolidWorks, Creo, etc. etc.) Basic understanding of 3D Printing Lean Six Sigma (LSS) Yellow or Green Belt Experience with Minitab, JMP, or other statistical software <span",
+   "season": "unstated",
+   "company": "L3Harris Technologies",
+   "src": "L3Harris Technologies",
+   "score": {
+    "total": 57,
+    "base": 45,
+    "fit": 34,
+    "loc": 0,
+    "traj": 11,
+    "pay": 0,
+    "rate": [
+     25.0,
+     36.5
+    ],
+    "rate_src": "company",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "B",
+    "why": [
+     [
+      "body: root cause",
+      7
+     ],
+     [
+      "body: npi",
+      6
+     ],
+     [
+      "body: new product introduction",
+      6
+     ],
+     [
+      "title: engineering intern",
+      4
+     ],
+     [
+      "body: 3d printing",
+      4
+     ],
+     [
+      "body: solidworks",
+      4
+     ],
+     [
+      "title: manufacturing",
+      3
+     ],
+     [
+      "body: creo",
+      3
+     ]
+    ]
+   },
+   "first_seen": "2026-12-05T07:38:20+00:00"
   },
   {
    "id": "wd:rockwellautomation:R26-8372",
@@ -15441,69 +15574,6 @@
    "first_seen": "2026-12-17T16:02:25+00:00"
   },
   {
-   "id": "sf:corningjobs.corning.com:1456053800",
-   "title": "Automation Engineering Intern",
-   "location": "",
-   "url": "https://corningjobs.corning.com/job/Apodaca-Automation-Engineering-Intern-NLE-66614/1456053800/",
-   "posted": "2026-12-04",
-   "body": "> Role Purpose: Support Regional Automation projects through equipment concept development and manufacturing process improvements. Responsibilities : Support projects from initial concept through equipment implementation. Assist with equipment concepts, layouts, process flows, and functional requirements. Identify opportunities to improve manufacturing processes and productivity. Collect process data and technical information for solution development. Prepare presentations, equipment documentation, project updates, and action tracking. Collaborate with engineering, manufacturing, and suppliers during concept reviews and project execution. Qualifications : Currently pursuing a bachelor\u2019s degree in Automation, Mechatronics, Electromechanical, Mechanical Engineering, or a related field. Available to complete an internship or professional residency program. Intermediate English and Spanish communication skills. Required Skills : Basic knowledge of automation systems, sensors, actuators, pneumatics, motors, and machine components. Ability to understand process flows, equipment functions, and basic technical drawings. Basic analytical, problem-solving, and technical documentation skills. Ability to organize assigned tasks and collaborate with engineering and manufacturing teams. Desired Skills : \u2022 Exposure to or basic knowledge of PLCs, robotics, machine vision, motion control, or industrial control systems. Ability to use 2D or 3D CAD software to develop concept designs and layouts for automated equipment. Interest in equipment design, manufacturing technology, and process improvement. Soft Skills : Clear communication and teamwork. Proactive, organized, and detail-oriented. Willingness to learn and take ownership of assigned tasks. <span",
-   "season": "unstated",
-   "company": "Corning",
-   "src": "Corning",
-   "score": {
-    "total": 49,
-    "base": 49,
-    "fit": 29,
-    "loc": 0,
-    "traj": 12,
-    "pay": 8,
-    "rate": [
-     40.88,
-     79.62
-    ],
-    "rate_src": "company",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "est. pay $60/hr",
-      8
-     ],
-     [
-      "body: machine vision",
-      7
-     ],
-     [
-      "body: actuator",
-      6
-     ],
-     [
-      "body: electromechanical",
-      6
-     ],
-     [
-      "body: mechatronics",
-      6
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: drawings",
-      3
-     ],
-     [
-      "season not stated",
-      -3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-05T07:38:20+00:00"
-  },
-  {
    "id": "sf:corningjobs.corning.com:1458653400",
    "title": "Controls Engineering Intern - Summer 2027",
    "location": "",
@@ -19649,69 +19719,6 @@
    "first_seen": "2026-12-25T16:13:14+00:00"
   },
   {
-   "id": "sf:jobs.l3harris.com:1456092900",
-   "title": "Manufacturing Engineering Intern",
-   "location": "Mason, OH, US, 45040",
-   "url": "https://jobs.l3harris.com/job/Mason-Manufacturing-Engineering-Intern-OH-45040/1456092900/",
-   "posted": "2026-12-04",
-   "body": "> Job Title: Manufacturing Engineer Intern Job Code: 38351 Job Location: Mason, OH Job Schedule: 9/80: Employees work 9 out of every 14 days \u2013 totaling 80 hours worked, and have every other Friday off Job Description: The Manufacturing Intern will assist in supporting the production of high-reliability electronic hardware for Tactical Satellite equipment, including SMT(Surface Mount Technology) solder assembly, mechanical integration, and environmental testing. Responsibilities include establishing work instructions, developing process procedures, qualifying new tools/equipment, overseeing non-conformance reviews, implementing engineering changes, maintaining labor standards, and process controls. Additionally, the engineer will assist senior engineers with new product introductions, root-cause investigations, and continuous improvement initiatives. Essential Functions: Implement and analyze manufacturing plans and projects. Design, develop, and transfer manufacturing and engineering tools, strategies, and systems. Develop manufacturing strategies for specific products and processes. Interface with engineering to coordinate the release of new products. Estimate manufacturing costs, determine time standards, and recommend tooling and process requirements for new or existing product lines. Maintain records and reporting systems to coordinate manufacturing operations. Work closely with cross-functional Integrated Product Teams (IPTs) to oversee the development and transfer of new products from Engineering to Production. Create work instructions, assembly routings, and establish labor/cycle time standards. Perform economic analyses to identify and address variances in planned labor and cycle times. Maintain manufacturing processes and oversee process equipment. Develop/procure manufacturing tooling and qualify materials required for new product introduction (NPI). Attend daily shift huddles and support product line key performance indicators (KPIs). Support root cause analyses and implement corrective actions to address product non-conformances. Qualifications: To be eligible, applicants must be pursuing a bachelor\u2019s degree in mechanical engineering, electrical Engineering, chemical Engineering, Industrial Engineering or related field Preferred Skills: Experience with soldering and/or basic electronic manufacturing processes Experience with basic CAD software (AutoCAD, SolidWorks, Creo, etc. etc.) Basic understanding of 3D Printing Lean Six Sigma (LSS) Yellow or Green Belt Experience with Minitab, JMP, or other statistical software <span",
-   "season": "unstated",
-   "company": "L3Harris Technologies",
-   "src": "L3Harris Technologies",
-   "score": {
-    "total": 45,
-    "base": 45,
-    "fit": 34,
-    "loc": 0,
-    "traj": 11,
-    "pay": 0,
-    "rate": [
-     25.0,
-     36.5
-    ],
-    "rate_src": "company",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "B",
-    "why": [
-     [
-      "body: root cause",
-      7
-     ],
-     [
-      "body: npi",
-      6
-     ],
-     [
-      "body: new product introduction",
-      6
-     ],
-     [
-      "title: engineering intern",
-      4
-     ],
-     [
-      "body: 3d printing",
-      4
-     ],
-     [
-      "body: solidworks",
-      4
-     ],
-     [
-      "title: manufacturing",
-      3
-     ],
-     [
-      "body: creo",
-      3
-     ]
-    ]
-   },
-   "first_seen": "2026-12-05T07:38:20+00:00"
-  },
-  {
    "id": "gh:lucidmotors:5290822007",
    "title": "AME Intern - Powertrain",
    "location": "Phoenix, AZ",
@@ -21908,6 +21915,61 @@
     ]
    },
    "first_seen": "2026-11-19T17:30:39+00:00"
+  },
+  {
+   "id": "sf:careers.ll.mit.edu:1437798100",
+   "title": "Summer Research Program Intern 2027, Airborne Radar Systems and Techniques (Group 10-05)",
+   "location": "",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Airborne-Radar-Systems-and-Techniques-%28Group-10-05%29-MA-02420/1437798100/",
+   "posted": "2027-01-02",
+   "body": "> MIT Lincoln Laboratory is seeking a talented individual to join our dynamic team as a summer research intern. This is an exciting opportunity to work within our blended team on the design, development, and implementation of cutting-edge radar signal processing solutions. We're particularly interested in candidates with a background in Electrical Engineering, Computer Engineering, Mathematics, Computer Science, or a related field, who are interested in applying their skills and passion to real-world projects. As a member of the Airborne Radar Systems and Techniques group at MIT Lincoln Laboratory, you will work on high-performance sensor systems as part of a team with varied technical backgrounds. We prototype radar and imaging sensors for wide-area surveillance, and work to mature algorithms to detect small objects in challenging environments. Projects typically involve a mix of hardware and software development, as well as algorithm design. Teams work together to understand foundational physical principles, design and build one-of-a-kind sensor systems, architect and execute flight test data collections, develop and integrate novel processing techniques, and explore advanced countermeasures that degrade sensor performance. Staff projects typically partner with sponsors and industry performers to transition work onto platforms that operate around the globe, and perform impactful and relevant missions. Responsibilities Collaborate alongside experienced engineers to create and enhance radar signal processing algorithms that elevate target detection, tracking, and identification capabilities. Gain hands-on experience in analyzing radar data, extracting insights, and improving system performance. Participate in projects that involve the latest advancements in signal processing and radar technology. Develop and simulate signal processing algorithms, using tools like MATLAB, Python, or similar. Have the opportunity to explore real-time algorithm implementation on embedded platforms. Present your contributions and findings to your peers. Qualifications Enrollment in a degree program for Electrical Engineering, Physics, Mathematics, Computer Science, or a related field. Completed at least through sophomore year at time of employment. Enthusiasm for digital signal processing techniques, machine learning, or RF hardware. Basic programming skills in a language such as MATLAB, Python, C/C++. Familiarity or interest in radar systems and remote sensing concepts and challenges. Effective problem-solving skills, a collaborative mindset, and strong communication abilities. An eagerness to learn, innovate, and contribute to varied team environments. Summer Research Program Overview The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43410 <span",
+   "season": "ok",
+   "company": "MIT Lincoln Laboratory",
+   "src": "MIT Lincoln Laboratory",
+   "score": {
+    "total": 43,
+    "base": 31,
+    "fit": 19,
+    "loc": 0,
+    "traj": 11,
+    "pay": 1,
+    "rate": [
+     32.0,
+     36.5
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: prototype",
+      4
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $34/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "wd:micron:JR115379",
@@ -27285,6 +27347,57 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
+   "id": "sf:careers.ll.mit.edu:1437696200",
+   "title": "Summer Research Program Intern 2027, Energy Systems (Group 04-47)",
+   "location": "",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Energy-Systems-%28Group-04-47%29-MA-02420/1437696200/",
+   "posted": "2027-01-02",
+   "body": "> The Energy Systems Group at MIT Lincoln Laboratory develops technology solutions that enhance the resilience and efficiency of both civilian and defense energy systems. This includes developing advanced architectures and system designs to improve the resilience of power grids, developing new control techniques for microgrids and distributed energy resources, developing hardware and real-time simulation testbeds, and power improvements to make warfighter hardware more capable. We seek a summer intern to join a multi-disciplinary team that researches and develops power electronic circuitry, the controls that operate those devices, and the methods to increase performance. Experience in high frequency and RF design is desired. The candidate hired for this position will be tasked to understand existing power systems, their capabilities, drawbacks, risks, needs, and develop new power electronics designs. The outcome of this work will result in the rapid deployment of technology solutions to operators and will provide guidance to senior leaders in the U.S. government. Candidates who are in the process of earning a B.S., M.S., or Ph.D. in electrical engineering, mechanical engineering, physics, or other engineering discipline will be considered. Desired Skills: - Fluency with high-level programming languages (e.g., Python, Matlab) - Exposure to developing, implementing, testing, and evaluating new algorithms and concepts - Familiarity with power electronics simulation tools (e.g., Simulink, Ansys, spice, SABER) - Hands on skills in circuit design and testing in a lab environment - RF and high frequency hardware familiarity - Strong problem-solving skills - Detail oriented, able to multi-task, and have the ability to work autonomously for subsets of the summer - Effective written and oral communications skills in technical environments Summer Research Program Overview The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43413 <span",
+   "season": "ok",
+   "company": "MIT Lincoln Laboratory",
+   "src": "MIT Lincoln Laboratory",
+   "score": {
+    "total": 39,
+    "base": 27,
+    "fit": 15,
+    "loc": 0,
+    "traj": 11,
+    "pay": 1,
+    "rate": [
+     32.0,
+     36.5
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: python",
+      4
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $34/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
+  },
+  {
    "id": "wd:sbdinc:REQ-1000052665",
    "title": "Industrial Design Engineering Intern, 3D Surfacing - Summer 2027",
    "location": "Towson, MD, United States, United States of America",
@@ -32233,6 +32346,53 @@
    "stale": true
   },
   {
+   "id": "sf:careers.ll.mit.edu:1437705000",
+   "title": "Summer Research Program Intern 2027, ISR Systems & Architectures (Group 10-01)",
+   "location": "",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-ISR-Systems-&amp;-Architectures-%28Group-10-01%29-MA-02420/1437705000/",
+   "posted": "2027-01-02",
+   "body": "> The ISR Systems and Architectures group performs analysis and experimentation to develop concepts for filling critical gaps in U.S. Intelligence, Surveillance, and Reconnaissance (ISR) capabilities. This work includes evaluating mission needs by considering future operational scenarios, and developing options for addressing these needs through advanced technologies and novel system concepts. Studies within the group can cover a broad range of technical areas, including advanced sensor systems, new platforms, communications, navigation solutions, and data exploitation approaches. The analyses performed by the group can lead to experimental test campaigns to collect data to verify modeling results and have also generated opportunities for hardware and software prototyping at Lincoln Laboratory. The analysis topics and questions are typically posed by senior leaders in the Air Force and the work for the group is briefed out widely to help inform critical decisions and impact future acquisitions. Position Description The Intelligence, Surveillance and Reconnaissance (ISR) Systems and Architectures Group is seeking a summer intern to work on a project related to the modeling and analysis of ISR tactical systems. Specific areas of the study include sensor systems, communication systems, navigation systems, or aircraft studies. The summer project will include the development of mathematical models of system performance based on physical principles and engineering, and the implementation of the models on the MATLAB programming language. The work will build upon existing physics-based simulations, data analysis, and/or algorithm assessments within the group. The summer intern will create and demonstrate one or more new modeling capabilities, and will use the models to perform analysis to answer a mission-relevant question. With the Group\u2019s areas of study, summer projects can be adapted to match candidates\u2019 unique interests or skills. The summer intern will work closely with a mentor form the ISR Systems and Architecture Group Technical staff. The successful intern will be an undergraduate (sophomore year or higher) or graduate student (master\u2019s degree or PhD candidate) with a major in physics, mathematics, electrical engineering, mechanical engineering, aeronautics/astronautics, computer science, or software engineering. Experience with MATLAB or a similar programming language is required. Summer Research Program Overview The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.50/hour Sophomore year completed: $27.50/hour Junior year completed: $29.50/hour 4th year of 5-year program completed, no degree conferred: $32.50/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43441 <span",
+   "season": "ok",
+   "company": "MIT Lincoln Laboratory",
+   "src": "MIT Lincoln Laboratory",
+   "score": {
+    "total": 35,
+    "base": 23,
+    "fit": 11,
+    "loc": 0,
+    "traj": 11,
+    "pay": 1,
+    "rate": [
+     32.5,
+     36.5
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "body: matlab",
+      2
+     ],
+     [
+      "pay $34/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
+  },
+  {
    "id": "sf:careers.ll.mit.edu:1437449200",
    "title": "Summer Research Program Intern 2027, Secure Resilient Systems and Technology (Group 05-53)",
    "location": "",
@@ -35141,6 +35301,49 @@
     ]
    },
    "first_seen": "2026-12-12T07:17:22+00:00"
+  },
+  {
+   "id": "sf:careers.ll.mit.edu:1437796400",
+   "title": "Summer Research Program 2027, Graphic Artist Intern, ISR Systems & Architectures (Group 10-01)",
+   "location": "",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-2027%2C-Graphic-Artist-Intern%2C-ISR-Systems-&amp;-Architectures-%28Group-10-01%29-MA-02420/1437796400/",
+   "posted": "2027-01-02",
+   "body": "> The ISR Systems and Architectures group performs analysis and experimentation to develop concepts for filling critical gaps in U.S. Intelligence, Surveillance, and Reconnaissance (ISR) capabilities. This work includes evaluating mission needs by considering future operational scenarios, and developing options for addressing these needs through advanced technologies and novel system concepts. Studies within the group can cover a broad range of technical areas, including advanced sensor systems, new platforms, communications, navigation solutions, and data exploitation approaches. The analyses performed by the group can lead to experimental test campaigns to collect data to verify modeling results and have also generated opportunities for hardware and software prototyping at Lincoln Laboratory. The analysis topics and questions are typically posed by senior leaders in the Air Force and the work for the group is briefed out widely to help inform critical decisions and impact future acquisitions. Position Description The Intelligence, Surveillance, and Reconnaissance (ISR) Systems and Architectures Group is seeking a summer intern to work on graphics for projects related to the modeling and analysis of ISR and tactical systems. The graphic artist intern works on illustrative and graphic content for technical staff and technical interns in the ISR Systems and Architectures group. This work entails taking scientific and technical work and putting it in a format that is easier to understand when presented; ranging from layout design and typography, to representing data in the form of graphs, to illustrating scenarios that are taking place in different geographical landscapes. The intern will be responsible for following established workflows and managing deadlines. They will learn the Lincoln Laboratory and ISR Systems and Architectures Group\u2019s graphic style, how to effectively manage assets, and work with the group. The intern will have assignments-based training on the job with regular mentorship, as well as opportunities to work and network with other graphic artists at MIT Lincoln Laboratory. The intern will also receive guidance in other important practical skills, such as communication (with scientists, technical researchers, and peers). The intern will work onsite and will work closely with a supervisor from the Group\u2019s graphics team. Office space, a laptop, and relevant design software are provided. No permanent position is available at the conclusion of this internship, although candidates may be considered for available positions with an official application. The successful intern will be a student (undergraduate, graduate certificate, master\u2019s degree or PhD candidate) with a focus in scientific and educational graphics and communication. Experience with Adobe Illustrator and Microsoft PowerPoint is required. Requirements Qualifications for Internship Must still be a student (undergraduate or graduate) through Fall 2027 Competence in Adobe Illustrator and PowerPoint Attention to detail Demonstrated skill in the visual communication of ideas and messages Ability to collaborate or work independently A balance of creativity and pragmatism Internship Application Requirements Need to provide: Current Resume Portfolio containing 6-12 pieces of work in pdf format Link to website if applicable Two references Summer Research Program Overviw The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.50/hour Sophomore year completed: $27.50/hour Junior year completed: $29.50/hour 4th year of 5-year program completed, no degree conferred: $32.50/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43440 <span",
+   "season": "ok",
+   "company": "MIT Lincoln Laboratory",
+   "src": "MIT Lincoln Laboratory",
+   "score": {
+    "total": 33,
+    "base": 21,
+    "fit": 9,
+    "loc": 0,
+    "traj": 11,
+    "pay": 1,
+    "rate": [
+     32.5,
+     36.5
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "title: systems",
+      5
+     ],
+     [
+      "body: relocation",
+      4
+     ],
+     [
+      "pay $34/hr",
+      1
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "sf:careers.ll.mit.edu:1434252800",
@@ -38492,61 +38695,6 @@
    "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
-   "id": "sf:careers.ll.mit.edu:1437798100",
-   "title": "Summer Research Program Intern 2027, Airborne Radar Systems and Techniques (Group 10-05)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Airborne-Radar-Systems-and-Techniques-%28Group-10-05%29-MA-02420/1437798100/",
-   "posted": "2026-12-04",
-   "body": "> MIT Lincoln Laboratory is seeking a talented individual to join our dynamic team as a summer research intern. This is an exciting opportunity to work within our blended team on the design, development, and implementation of cutting-edge radar signal processing solutions. We're particularly interested in candidates with a background in Electrical Engineering, Computer Engineering, Mathematics, Computer Science, or a related field, who are interested in applying their skills and passion to real-world projects. As a member of the Airborne Radar Systems and Techniques group at MIT Lincoln Laboratory, you will work on high-performance sensor systems as part of a team with varied technical backgrounds. We prototype radar and imaging sensors for wide-area surveillance, and work to mature algorithms to detect small objects in challenging environments. Projects typically involve a mix of hardware and software development, as well as algorithm design. Teams work together to understand foundational physical principles, design and build one-of-a-kind sensor systems, architect and execute flight test data collections, develop and integrate novel processing techniques, and explore advanced countermeasures that degrade sensor performance. Staff projects typically partner with sponsors and industry performers to transition work onto platforms that operate around the globe, and perform impactful and relevant missions. Responsibilities Collaborate alongside experienced engineers to create and enhance radar signal processing algorithms that elevate target detection, tracking, and identification capabilities. Gain hands-on experience in analyzing radar data, extracting insights, and improving system performance. Participate in projects that involve the latest advancements in signal processing and radar technology. Develop and simulate signal processing algorithms, using tools like MATLAB, Python, or similar. Have the opportunity to explore real-time algorithm implementation on embedded platforms. Present your contributions and findings to your peers. Qualifications Enrollment in a degree program for Electrical Engineering, Physics, Mathematics, Computer Science, or a related field. Completed at least through sophomore year at time of employment. Enthusiasm for digital signal processing techniques, machine learning, or RF hardware. Basic programming skills in a language such as MATLAB, Python, C/C++. Familiarity or interest in radar systems and remote sensing concepts and challenges. Effective problem-solving skills, a collaborative mindset, and strong communication abilities. An eagerness to learn, innovate, and contribute to varied team environments. Summer Research Program Overview The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43410 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 31,
-    "base": 31,
-    "fit": 19,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.0,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: prototype",
-      4
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $34/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "wd:marvell:2604514",
    "title": "Functional Validation Intern, BS - Summer 2027",
    "location": "Westborough, MA, United States of America; Boise, ID; Santa Clara, CA",
@@ -38631,7 +38779,8 @@
      ]
     ]
    },
-   "first_seen": "2026-12-12T07:57:20+00:00"
+   "first_seen": "2026-12-12T07:57:20+00:00",
+   "stale": true
   },
   {
    "id": "wd:ngc:R10262501",
@@ -45934,57 +46083,6 @@
    "first_seen": "2026-12-21T17:08:32+00:00"
   },
   {
-   "id": "sf:careers.ll.mit.edu:1437696200",
-   "title": "Summer Research Program Intern 2027, Energy Systems (Group 04-47)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Energy-Systems-%28Group-04-47%29-MA-02420/1437696200/",
-   "posted": "2026-12-04",
-   "body": "> The Energy Systems Group at MIT Lincoln Laboratory develops technology solutions that enhance the resilience and efficiency of both civilian and defense energy systems. This includes developing advanced architectures and system designs to improve the resilience of power grids, developing new control techniques for microgrids and distributed energy resources, developing hardware and real-time simulation testbeds, and power improvements to make warfighter hardware more capable. We seek a summer intern to join a multi-disciplinary team that researches and develops power electronic circuitry, the controls that operate those devices, and the methods to increase performance. Experience in high frequency and RF design is desired. The candidate hired for this position will be tasked to understand existing power systems, their capabilities, drawbacks, risks, needs, and develop new power electronics designs. The outcome of this work will result in the rapid deployment of technology solutions to operators and will provide guidance to senior leaders in the U.S. government. Candidates who are in the process of earning a B.S., M.S., or Ph.D. in electrical engineering, mechanical engineering, physics, or other engineering discipline will be considered. Desired Skills: - Fluency with high-level programming languages (e.g., Python, Matlab) - Exposure to developing, implementing, testing, and evaluating new algorithms and concepts - Familiarity with power electronics simulation tools (e.g., Simulink, Ansys, spice, SABER) - Hands on skills in circuit design and testing in a lab environment - RF and high frequency hardware familiarity - Strong problem-solving skills - Detail oriented, able to multi-task, and have the ability to work autonomously for subsets of the summer - Effective written and oral communications skills in technical environments Summer Research Program Overview The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.00/hour Sophomore year completed: $27.00/hour Junior year completed: $29.00/hour 4th year of 5 year program completed, no degree conferred: $32.00/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43413 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 27,
-    "base": 27,
-    "fit": 15,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.0,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: python",
-      4
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $34/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "sf:careers.ll.mit.edu:1461051700",
    "title": "Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
    "location": "",
@@ -52725,53 +52823,6 @@
    "first_seen": "2026-11-30T23:07:31+00:00"
   },
   {
-   "id": "sf:careers.ll.mit.edu:1437705000",
-   "title": "Summer Research Program Intern 2027, ISR Systems & Architectures (Group 10-01)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-ISR-Systems-&amp;-Architectures-%28Group-10-01%29-MA-02420/1437705000/",
-   "posted": "2026-12-04",
-   "body": "> The ISR Systems and Architectures group performs analysis and experimentation to develop concepts for filling critical gaps in U.S. Intelligence, Surveillance, and Reconnaissance (ISR) capabilities. This work includes evaluating mission needs by considering future operational scenarios, and developing options for addressing these needs through advanced technologies and novel system concepts. Studies within the group can cover a broad range of technical areas, including advanced sensor systems, new platforms, communications, navigation solutions, and data exploitation approaches. The analyses performed by the group can lead to experimental test campaigns to collect data to verify modeling results and have also generated opportunities for hardware and software prototyping at Lincoln Laboratory. The analysis topics and questions are typically posed by senior leaders in the Air Force and the work for the group is briefed out widely to help inform critical decisions and impact future acquisitions. Position Description The Intelligence, Surveillance and Reconnaissance (ISR) Systems and Architectures Group is seeking a summer intern to work on a project related to the modeling and analysis of ISR tactical systems. Specific areas of the study include sensor systems, communication systems, navigation systems, or aircraft studies. The summer project will include the development of mathematical models of system performance based on physical principles and engineering, and the implementation of the models on the MATLAB programming language. The work will build upon existing physics-based simulations, data analysis, and/or algorithm assessments within the group. The summer intern will create and demonstrate one or more new modeling capabilities, and will use the models to perform analysis to answer a mission-relevant question. With the Group\u2019s areas of study, summer projects can be adapted to match candidates\u2019 unique interests or skills. The summer intern will work closely with a mentor form the ISR Systems and Architecture Group Technical staff. The successful intern will be an undergraduate (sophomore year or higher) or graduate student (master\u2019s degree or PhD candidate) with a major in physics, mathematics, electrical engineering, mechanical engineering, aeronautics/astronautics, computer science, or software engineering. Experience with MATLAB or a similar programming language is required. Summer Research Program Overview The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.50/hour Sophomore year completed: $27.50/hour Junior year completed: $29.50/hour 4th year of 5-year program completed, no degree conferred: $32.50/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43441 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 23,
-    "base": 23,
-    "fit": 11,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.5,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "body: matlab",
-      2
-     ],
-     [
-      "pay $34/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
-  },
-  {
    "id": "sf:careers.ll.mit.edu:1448624200",
    "title": "Human Health and Performance Systems Co-op (June - December 2027) - Group 02-24",
    "location": "",
@@ -55657,6 +55708,76 @@
    "first_seen": "2026-11-20T21:40:55+00:00"
   },
   {
+   "id": "sf:careers.hubbell.com:1427562300",
+   "title": "2027 Summer Intern: Operations - PLM",
+   "location": "",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-PLM-MO-63146/1427562300/",
+   "posted": "2027-01-02",
+   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on supporting the development, standardization, and implementation of quality management processes within the 2027 PLM/Windchill rollout. Responsibilities include creating procedures, standard work documentation, and data structures to support successful PLM deployment while gaining hands-on experience with Quality Management Systems (QMS) and product lifecycle management tools. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour ($46,800\u2013$60,320 annualized equivalent). Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
+   "season": "ok",
+   "company": "Hubbell",
+   "src": "Hubbell",
+   "score": {
+    "total": 21,
+    "base": 9,
+    "fit": 0,
+    "loc": 0,
+    "traj": 11,
+    "pay": -2,
+    "rate": [
+     22.5,
+     29.0
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "pay $26/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:46:55+00:00"
+  },
+  {
+   "id": "sf:careers.hubbell.com:1427575300",
+   "title": "2027 Summer Intern: Engineering - Utility Automation",
+   "location": "",
+   "url": "https://careers.hubbell.com/job/Boonton-2027-Summer-Intern-Engineering-Utility-Automation-NJ-07005/1427575300/",
+   "posted": "2027-01-02",
+   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on validating and improving the performance of Utility Automation (UA) Distribution Automation products within the Smart Lateral and Grid Optimization portfolios. Responsibilities include executing ADO test cases, performing functional product testing, documenting and reporting defects, preparing test reports, and supporting S1 test report development to ensure product quality and reliability. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour. Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
+   "season": "ok",
+   "company": "Hubbell",
+   "src": "Hubbell",
+   "score": {
+    "total": 21,
+    "base": 9,
+    "fit": 0,
+    "loc": 0,
+    "traj": 11,
+    "pay": -2,
+    "rate": [
+     22.5,
+     29.0
+    ],
+    "rate_src": "stated",
+    "fresh": 12,
+    "age": 0.3,
+    "age_basis": "posted",
+    "tier": "C",
+    "why": [
+     [
+      "pay $26/hr",
+      -2
+     ]
+    ]
+   },
+   "first_seen": "2026-12-26T21:46:55+00:00"
+  },
+  {
    "id": "wd:kla:2643395",
    "title": "Field Service Internship",
    "location": "Chandler, AZ, United States of America",
@@ -55794,49 +55915,6 @@
    },
    "first_seen": "2026-12-05T22:18:46+00:00",
    "stale": true
-  },
-  {
-   "id": "sf:careers.ll.mit.edu:1437796400",
-   "title": "Summer Research Program 2027, Graphic Artist Intern, ISR Systems & Architectures (Group 10-01)",
-   "location": "",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-2027%2C-Graphic-Artist-Intern%2C-ISR-Systems-&amp;-Architectures-%28Group-10-01%29-MA-02420/1437796400/",
-   "posted": "2026-12-04",
-   "body": "> The ISR Systems and Architectures group performs analysis and experimentation to develop concepts for filling critical gaps in U.S. Intelligence, Surveillance, and Reconnaissance (ISR) capabilities. This work includes evaluating mission needs by considering future operational scenarios, and developing options for addressing these needs through advanced technologies and novel system concepts. Studies within the group can cover a broad range of technical areas, including advanced sensor systems, new platforms, communications, navigation solutions, and data exploitation approaches. The analyses performed by the group can lead to experimental test campaigns to collect data to verify modeling results and have also generated opportunities for hardware and software prototyping at Lincoln Laboratory. The analysis topics and questions are typically posed by senior leaders in the Air Force and the work for the group is briefed out widely to help inform critical decisions and impact future acquisitions. Position Description The Intelligence, Surveillance, and Reconnaissance (ISR) Systems and Architectures Group is seeking a summer intern to work on graphics for projects related to the modeling and analysis of ISR and tactical systems. The graphic artist intern works on illustrative and graphic content for technical staff and technical interns in the ISR Systems and Architectures group. This work entails taking scientific and technical work and putting it in a format that is easier to understand when presented; ranging from layout design and typography, to representing data in the form of graphs, to illustrating scenarios that are taking place in different geographical landscapes. The intern will be responsible for following established workflows and managing deadlines. They will learn the Lincoln Laboratory and ISR Systems and Architectures Group\u2019s graphic style, how to effectively manage assets, and work with the group. The intern will have assignments-based training on the job with regular mentorship, as well as opportunities to work and network with other graphic artists at MIT Lincoln Laboratory. The intern will also receive guidance in other important practical skills, such as communication (with scientists, technical researchers, and peers). The intern will work onsite and will work closely with a supervisor from the Group\u2019s graphics team. Office space, a laptop, and relevant design software are provided. No permanent position is available at the conclusion of this internship, although candidates may be considered for available positions with an official application. The successful intern will be a student (undergraduate, graduate certificate, master\u2019s degree or PhD candidate) with a focus in scientific and educational graphics and communication. Experience with Adobe Illustrator and Microsoft PowerPoint is required. Requirements Qualifications for Internship Must still be a student (undergraduate or graduate) through Fall 2027 Competence in Adobe Illustrator and PowerPoint Attention to detail Demonstrated skill in the visual communication of ideas and messages Ability to collaborate or work independently A balance of creativity and pragmatism Internship Application Requirements Need to provide: Current Resume Portfolio containing 6-12 pieces of work in pdf format Link to website if applicable Two references Summer Research Program Overviw The Summer Research Program offers students the chance to apply their academic knowledge to real-world national security challenges while working alongside leading scientists and engineers. As an SRP intern, you\u2019ll engage in hands-on research, receive dedicated mentorship, and take part in professional development opportunities including workshops, tech talks, and networking events\u2014all while building connections within a vibrant community of peers. Internships are typically 10\u201312 weeks, with flexible start and end dates, typically May through early August. Housing support is available for eligible non-local interns, including access to discounted university housing in Boston and a one-time taxable relocation payment. Complimentary daily shuttle transportation is provided from Boston-based housing to and from the Lab. Learn more about the Summer Research Program at: https://www.ll.mit.edu/careers/student-opportunities/summer-research-program Compensation Hourly pay rates are based on the highest academic year or degree completed before the internship start date. Freshman year completed: $25.50/hour Sophomore year completed: $27.50/hour Junior year completed: $29.50/hour 4th year of 5-year program completed, no degree conferred: $32.50/hour Bachelors completed: $34.50/hour Bachelors + 1, one year of graduate study completed: $36.50/hour Bachelors + 2, two years of graduate study completed: $38.00/hour MS completed: $39.00/hour MS + 1, one year of graduate study completed after the MS: $41.00/hour MS + 2, two years of graduate study completed after the MS: $42.50/hour MS + 3, three years of graduate study completed after the MS: $43.50/hour Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance. MIT Lincoln Laboratory is an Equal Employment Opportunity (EEO) employer. All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, veteran status, disability status, or genetic information; U.S. citizenship is required. Requisition ID: 43440 <span",
-   "season": "ok",
-   "company": "MIT Lincoln Laboratory",
-   "src": "MIT Lincoln Laboratory",
-   "score": {
-    "total": 21,
-    "base": 21,
-    "fit": 9,
-    "loc": 0,
-    "traj": 11,
-    "pay": 1,
-    "rate": [
-     32.5,
-     36.5
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "title: systems",
-      5
-     ],
-     [
-      "body: relocation",
-      4
-     ],
-     [
-      "pay $34/hr",
-      1
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:27:04+00:00"
   },
   {
    "id": "wd:ngc:R10261601",
@@ -71528,76 +71606,6 @@
    "first_seen": "2026-11-12T00:33:22+00:00"
   },
   {
-   "id": "sf:careers.hubbell.com:1427562300",
-   "title": "2027 Summer Intern: Operations - PLM",
-   "location": "",
-   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-PLM-MO-63146/1427562300/",
-   "posted": "2026-12-04",
-   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on supporting the development, standardization, and implementation of quality management processes within the 2027 PLM/Windchill rollout. Responsibilities include creating procedures, standard work documentation, and data structures to support successful PLM deployment while gaining hands-on experience with Quality Management Systems (QMS) and product lifecycle management tools. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour ($46,800\u2013$60,320 annualized equivalent). Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
-   "season": "ok",
-   "company": "Hubbell",
-   "src": "Hubbell",
-   "score": {
-    "total": 9,
-    "base": 9,
-    "fit": 0,
-    "loc": 0,
-    "traj": 11,
-    "pay": -2,
-    "rate": [
-     22.5,
-     29.0
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "pay $26/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:46:55+00:00"
-  },
-  {
-   "id": "sf:careers.hubbell.com:1427575300",
-   "title": "2027 Summer Intern: Engineering - Utility Automation",
-   "location": "",
-   "url": "https://careers.hubbell.com/job/Boonton-2027-Summer-Intern-Engineering-Utility-Automation-NJ-07005/1427575300/",
-   "posted": "2026-12-04",
-   "body": "> Job Overview The Hubbell Internship Program is a 10 to 12-week program providing students the opportunity to gain corporate experience, learn about all aspects of our business, and prepare students with the kind of experience needed to have a rewarding career at Hubbell. This intern will focus on validating and improving the performance of Utility Automation (UA) Distribution Automation products within the Smart Lateral and Grid Optimization portfolios. Responsibilities include executing ADO test cases, performing functional product testing, documenting and reporting defects, preparing test reports, and supporting S1 test report development to ensure product quality and reliability. A Day In The Life Every day at Hubbell is different and you\u2019ll contribute in many ways. On any given day, you\u2019ll make a difference by: Applying skills and knowledge learned in the classroom to on-the-job experiences. Working on comprehensive, value-added projects. Working in teams and with colleagues in a professional environment. Developing technical skills specific to your major. Providing opportunities for professional development by building relationships and learning about other parts of the business. Providing a presentation to the local management team at the end of the program. Gaining knowledge of the industry as it pertains to the Hubbell business location. Gaining experience in planning and organizational skills. Working on challenging robust projects that will provide practical experience. Assisting with process improvement. Managing multiple projects with overlapping tasks and working independently with minimal supervision. Providing support and assistance to co-workers as appropriate. What will help you thrive in this role? Full-time enrollment in an accredited college or university throughout the internship program period (May-August 2027), pursuing a Bachelor's or Master's degree related to the internship (required) Minimum 3.0 GPA (required) Experience with Microsoft Office products preferred Familiarity with relevant software and systems Intern compensation is determined based on academic standing and expected graduation date. Hourly rates for this position range from $22.50 to $29.00 per hour. Hubbell Incorporated Hubbell creates critical infrastructure solutions that power our customers, communities, people and the planet. Our company is strategically aligned around enabling grid modernization and electrification. As more products plug in to an aging grid, Hubbell solutions enable the transition to a more reliable, resilient and efficient energy infrastructure. Founded in 1888 our innovation has made us a leading global manufacturer of high quality electrical and utility solutions enabling customers to operate critical infrastructure reliably and efficiently. The company operates in two segments. Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications and Hubbell Electrical Solutions (HES) are essential to managing power across a wide range of industries and applications. Our vertical market solutions can be applied to markets including Data Centers, Renewables, Commercial Buildings, Industrial, Telecom and Transportation. Supporting both of our business segments is our corporate and Hubbell Unified Business Solutions teams that provide consistent process, tools technologies across our businesses. We are committed to operating sustainably and ethically while promoting an inclusive and supportive culture for our people to grow and develop in their careers. Our employees proudly work and serve our communities from our headquarters in Shelton, CT, across the United States and around the globe. Hubbell Utility Solutions Hubbell Utility Solutions (HUS) enable the grid to conduct, communicate and control energy across utility applications. HUS provides the critical components that allow the grid to reliably transmit and distribute energy, as well as the communications and controls technologies to make the grid smarter and more flexible. Hubbell Incorporated, its subsidiaries and affiliates, is an EO Employer AA: M/F/Veteran/Disability. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender identity or any other protected class. The above summary of position responsibilities and requirements is not intended, and should not be construed, to be an exhaustive list of duties, skills, efforts, physical requirements, or working conditions associated with the position. It is intended to be an accurate reflection of those principal position elements essential for making decisions related to position performance, employee development, and compensation. <span",
-   "season": "ok",
-   "company": "Hubbell",
-   "src": "Hubbell",
-   "score": {
-    "total": 9,
-    "base": 9,
-    "fit": 0,
-    "loc": 0,
-    "traj": 11,
-    "pay": -2,
-    "rate": [
-     22.5,
-     29.0
-    ],
-    "rate_src": "stated",
-    "fresh": 0,
-    "age": 29.3,
-    "age_basis": "posted",
-    "tier": "C",
-    "why": [
-     [
-      "pay $26/hr",
-      -2
-     ]
-    ]
-   },
-   "first_seen": "2026-12-26T21:46:55+00:00"
-  },
-  {
    "id": "gh:lucidmotors:5306660007",
    "title": "Fleet Operations Intern",
    "location": "Amsterdam, NH",
@@ -79621,48 +79629,6 @@
    "title": "Optical Metrology Intern Summer 2027",
    "location": "Boston, MA",
    "url": "https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Sciences INTERN",
-   "location": "IN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "Santiago de Quer\u00e9taro, Qro., MX",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055359",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "SP,BR",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055360",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Construction Project Management INTERN",
-   "location": "ON,CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557133781",
-   "reason": "non-ME discipline"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Solution Area Specialists: Student Worker Opportunities",
-   "location": "Z\u00fcrich, ZH, CH",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557021004",
-   "reason": "no mechanical signal"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Cairo, Cairo Governorate, EG",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "reason": "non-ME discipline"
   },
   {
